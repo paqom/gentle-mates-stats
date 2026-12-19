@@ -21,7 +21,7 @@ const { j, taille = 'moyen' } = Astro.props;
 		flex: none;
 		overflow: hidden;
 		border-radius: 1.2rem;
-		background: radial-gradient(circle at 30% 20%, color-mix(in srgb, var(--eq) 55%, transparent), #00000080 75%), #15141a;
+		background: color-mix(in srgb, var(--eq, var(--accent)) 22%, var(--surface));
 		border: 2px solid color-mix(in srgb, var(--eq) 70%, transparent);
 	}
 	.portrait-petit {

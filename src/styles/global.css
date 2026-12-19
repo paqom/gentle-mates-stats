@@ -1,5 +1,8 @@
 /* Mise en page et composants. Les couleurs sont dans /theme.css (src/lib/theme.ts).
-   Style : noir profond, halos magenta, verre dépoli, titres en capitales serrées. */
+   Direction : le tableau de bord d'un staff esport, aux couleurs de Gentle Mates. Fond sombre uni,
+   surfaces opaques, rose réservé à l'action et à la sélection, couleurs d'équipe pour identifier
+   les équipes, chiffres en grand. Ni halo, ni verre sur le contenu (seulement la barre d'onglets
+   du téléphone, qui passe au-dessus de la page). Détails : DESIGN.md. */
 @import '@fontsource/barlow/latin-400.css';
 @import '@fontsource/barlow/latin-500.css';
 @import '@fontsource/barlow/latin-600.css';
@@ -25,15 +28,24 @@ body {
 	font: 400 1rem/1.5 'Barlow', system-ui, sans-serif;
 	min-height: 100dvh;
 }
-/* Halos de couleur fixes derrière tout le site (le verre les laisse deviner) */
-body::before {
-	content: '';
-	position: fixed;
-	inset: 0;
-	z-index: -1;
-	background:
-		radial-gradient(70rem 26rem at 20% -12%, #a3135f70, transparent 70%),
-		var(--fond);
+
+/* Échelles (8 pt) et formes : une décision, appliquée partout */
+:root {
+	--esp-1: 0.25rem;
+	--esp-2: 0.5rem;
+	--esp-3: 0.75rem;
+	--esp-4: 1rem;
+	--esp-5: 1.5rem;
+	--esp-6: 2rem;
+	--esp-7: 3rem;
+	--rayon-s: 8px;
+	--rayon-m: 12px;
+	--rayon-l: 16px;
+	--surface: #16151a;
+	--surface-2: #1f1e24;
+	--surface-creux: #0f0e12;
+	--filet: #ffffff17;
+	--filet-fort: #ffffff33;
 }
 
 a {
@@ -50,21 +62,33 @@ a {
 	border-radius: 6px;
 }
 
-/* Mise en page : barre latérale à gauche + contenu */
+/* Mise en page — trois tailles :
+   téléphone (< 760 px) : barre d'onglets en bas ; tablette (760–1199) : rail d'icônes à gauche ;
+   ordinateur (≥ 1200) : barre latérale avec les noms. */
+:root {
+	--largeur-nav: 0px;
+	--hauteur-onglets: 4.25rem;
+}
 .page {
 	margin-left: var(--largeur-nav);
-	max-width: calc(76rem + var(--largeur-nav));
-	padding: calc(1.25rem + env(safe-area-inset-top)) 1rem 2rem;
+	max-width: calc(78rem + var(--largeur-nav));
+	padding: var(--esp-4) max(var(--esp-4), env(safe-area-inset-right)) var(--esp-6) max(var(--esp-4), env(safe-area-inset-left));
 }
-:root {
-	--largeur-nav: 4.6rem;
-}
-@media (min-width: 900px) {
+@media (min-width: 760px) {
 	:root {
-		--largeur-nav: 15.5rem;
+		--largeur-nav: 5.25rem;
+		--hauteur-onglets: 0px;
 	}
 	.page {
-		padding: 2rem 2.25rem 3rem;
+		padding: calc(var(--esp-6) + env(safe-area-inset-top)) var(--esp-6) var(--esp-7);
+	}
+}
+@media (min-width: 1200px) {
+	:root {
+		--largeur-nav: 15rem;
+	}
+	.page {
+		padding: var(--esp-7) 3rem 4rem;
 	}
 }
 
@@ -77,16 +101,17 @@ h3,
 	font-weight: 800;
 	text-transform: uppercase;
 	letter-spacing: 0.01em;
-	line-height: 0.95;
+	line-height: 1;
 	margin: 0;
+	text-wrap: balance;
 }
 h1 {
 	font-size: clamp(2.2rem, 7vw, 3.6rem);
 }
 h2 {
 	font-size: clamp(1.5rem, 4vw, 2rem);
-	margin-top: 2.5rem;
-	margin-bottom: 1rem;
+	margin-top: var(--esp-7);
+	margin-bottom: var(--esp-4);
 }
 h3 {
 	font-size: 1.2rem;
@@ -96,7 +121,7 @@ h3 {
 	font-size: 0.78rem;
 	font-weight: 600;
 	text-transform: uppercase;
-	letter-spacing: 0.16em;
+	letter-spacing: 0.08em;
 	color: var(--texte-2);
 	margin: 0 0 0.35rem;
 }
@@ -113,41 +138,38 @@ h3 {
 	font-weight: 700;
 }
 
-/* Verre dépoli (remplace l'ancien relief) */
+/* Surfaces : une seule carte, opaque, filet fin, sans ombre (les cartes ne flottent pas).
+   « relief » et « verre » sont deux anciens noms de la même carte. */
 .relief,
 .verre {
-	background: #1b1a1fd9;
-	border: 1px solid #ffffff17;
-	border-radius: 1.6rem;
-	box-shadow: 0 10px 30px #00000059;
-	-webkit-backdrop-filter: blur(14px);
-	backdrop-filter: blur(14px);
+	background: var(--surface);
+	border: 1px solid var(--filet);
+	border-radius: var(--rayon-l);
 }
 .creux {
-	background: #00000059;
-	border: 1px solid #ffffff12;
-	border-radius: 1.1rem;
-	box-shadow: inset 0 2px 10px #00000080;
+	background: var(--surface-creux);
+	border: 1px solid var(--filet);
+	border-radius: var(--rayon-m);
 }
 .carte {
-	padding: 1.1rem 1.2rem;
+	padding: var(--esp-5);
 }
 a.relief,
 a.verre {
 	text-decoration: none;
 	transition:
-		transform 0.15s ease,
-		border-color 0.15s ease;
+		background-color 0.15s ease-out,
+		border-color 0.15s ease-out;
 }
 a.relief:hover,
 a.verre:hover {
-	border-color: #ffffff55;
-	transform: translateY(-2px);
+	background: var(--surface-2);
+	border-color: var(--filet-fort);
 }
 
 .grille {
 	display: grid;
-	gap: 1.1rem;
+	gap: var(--esp-4);
 	grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
 }
 
@@ -186,14 +208,26 @@ a.verre:hover {
 	margin: 1.1rem 0;
 }
 
-/* En-tête de page */
+/* En-tête de page : le titre d'abord, la précision juste en dessous */
 .entete {
 	display: flex;
 	align-items: flex-end;
 	justify-content: space-between;
-	gap: 1rem;
+	gap: var(--esp-4);
 	flex-wrap: wrap;
-	margin-bottom: 1.5rem;
+	margin-bottom: var(--esp-6);
+}
+.entete > div {
+	display: flex;
+	flex-direction: column;
+}
+.entete > div > .sur-titre {
+	order: 2;
+	margin: var(--esp-2) 0 0;
+	font-size: 0.95rem;
+	font-weight: 500;
+	text-transform: none;
+	letter-spacing: 0;
 }
 
 /* Badges : toujours un mot, jamais la couleur seule */
@@ -233,7 +267,7 @@ a.verre:hover {
 	min-width: 2.2rem;
 	height: 2.2rem;
 	padding: 0 0.4rem;
-	border-radius: 0.7rem;
+	border-radius: var(--rayon-s);
 	font: 800 1.15rem/1 'Barlow Condensed', sans-serif;
 	color: var(--fond);
 }
@@ -317,21 +351,26 @@ a.verre:hover {
 		width: 2.6rem;
 	}
 	.carte {
-		padding: 0.9rem;
+		padding: var(--esp-4);
 	}
 }
 
-/* Pied de page */
+/* Pied de page (au-dessus de la barre d'onglets sur téléphone) */
 .pied {
 	margin-left: var(--largeur-nav);
-	max-width: 76rem;
-	padding: 1rem 1rem calc(1.5rem + env(safe-area-inset-bottom));
-	font-size: 0.8rem;
+	max-width: 78rem;
+	padding: var(--esp-4) var(--esp-4) calc(var(--esp-5) + var(--hauteur-onglets) + env(safe-area-inset-bottom));
+	font-size: 0.85rem;
 	color: var(--texte-2);
 }
-@media (min-width: 900px) {
+@media (min-width: 760px) {
 	.pied {
-		padding: 1rem 2.25rem 2rem;
+		padding: var(--esp-4) var(--esp-6) var(--esp-6);
+	}
+}
+@media (min-width: 1200px) {
+	.pied {
+		padding: var(--esp-4) 3rem var(--esp-6);
 	}
 }
 
@@ -344,13 +383,6 @@ a.verre:hover {
 	white-space: nowrap;
 }
 
-/* Sans flou possible : verre plus opaque pour garder le contraste */
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-	.relief,
-	.verre {
-		background: var(--verre-opaque);
-	}
-}
 
 @media (prefers-reduced-motion: reduce) {
 	*,

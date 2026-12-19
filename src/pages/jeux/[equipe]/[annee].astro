@@ -192,12 +192,11 @@ const ISSUE: Record<string, string> = { Vainqueur: 'issue-or', Finaliste: 'issue
 		min-width: 4.2rem;
 		height: 4.2rem;
 		padding: 0 0.5rem;
-		border-radius: 1.1rem;
+		border-radius: var(--rayon-l);
 		background: var(--eq);
 		color: var(--fond);
 		font: italic 800 1.7rem/1 'Barlow Condensed', sans-serif;
 		text-transform: uppercase;
-		box-shadow: 0 0 40px color-mix(in srgb, var(--eq) 45%, transparent);
 	}
 	.haut {
 		margin-top: 1rem;
@@ -208,15 +207,15 @@ const ISSUE: Record<string, string> = { Vainqueur: 'issue-or', Finaliste: 'issue
 	}
 	.kpi {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(min(46%, 10.5rem), 1fr));
-		gap: 0.8rem;
+		grid-template-columns: repeat(auto-fill, minmax(min(46%, 11rem), 1fr));
+		gap: var(--esp-3);
 		margin: 0;
 	}
 	.kpi div {
 		display: flex;
 		flex-direction: column;
-		padding: 0.9rem 1rem;
-		border-radius: 1.1rem;
+		padding: var(--esp-4);
+		border-radius: var(--rayon-l);
 	}
 	.kpi dt {
 		font-size: 0.7rem;
@@ -227,6 +226,14 @@ const ISSUE: Record<string, string> = { Vainqueur: 'issue-or', Finaliste: 'issue
 	}
 	.kpi-large {
 		grid-column: span 2;
+	}
+	@media (min-width: 1200px) {
+		.kpi {
+			grid-template-columns: repeat(4, 1fr) 1.5fr;
+		}
+		.kpi-large {
+			grid-column: auto;
+		}
 	}
 	.dd-texte {
 		font-size: clamp(1.3rem, 4vw, 1.7rem) !important;

@@ -17,7 +17,7 @@ const e = equipe(m.equipe);
 const etat = m.etat === 'annule' ? 'annule' : m.etat.startsWith('forfait') ? 'forfait' : m.etat === 'a-venir' ? 'a-venir' : m.etat === 'en-cours' ? 'en-cours' : null;
 ---
 <li data-equipe={m.equipe}>
-	<a class:list={['ligne-match', 'verre', `eq-${m.equipe}`]} href={`/matchs/${m.id}/`}>
+	<a class:list={['ligne-match', `eq-${m.equipe}`]} href={`/matchs/${m.id}/`}>
 		<span class="lm-haut">
 			{avecEquipe && <span class="lm-eq">{abrege(e)}</span>}
 			<span class="discret chiffres">{m.etat === 'a-venir' ? dateHeure(m.date) : dateCourte(m.date)}</span>
@@ -36,25 +36,44 @@ const etat = m.etat === 'annule' ? 'annule' : m.etat.startsWith('forfait') ? 'fo
 	</a>
 </li>
 <style>
+	/* Les matchs d'une liste forment un seul bloc : des lignes séparées par un filet. */
+	:global(ul:has(> li > .ligne-match)) {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		background: var(--surface);
+		border: 1px solid var(--filet);
+		border-radius: var(--rayon-l);
+		overflow: hidden;
+	}
+	:global(ul:has(> li > .ligne-match) > li + li) {
+		border-top: 1px solid var(--filet);
+	}
 	.ligne-match {
 		position: relative;
 		display: grid;
 		grid-template-columns: 1fr auto auto;
 		grid-template-areas: 'haut haut haut' 'adv score res' 'evt evt evt' 'badges badges badges';
-		gap: 0.2rem 0.8rem;
+		gap: var(--esp-1) var(--esp-3);
 		align-items: center;
-		padding: 0.85rem 1rem 0.85rem 1.3rem;
-		margin-bottom: 0.75rem;
-		overflow: hidden;
-		border-radius: 1.1rem;
+		padding: var(--esp-3) var(--esp-4) var(--esp-3) calc(var(--esp-4) + 4px);
+		text-decoration: none;
+		background: none !important;
+		border: 0 !important;
+		border-radius: 0 !important;
 	}
+	.ligne-match:hover {
+		background: var(--surface-2) !important;
+	}
+	/* Le liseré porte une information : la couleur de l'équipe. */
 	.ligne-match::before {
 		content: '';
 		position: absolute;
 		left: 0;
-		top: 0;
-		bottom: 0;
-		width: 5px;
+		top: var(--esp-3);
+		bottom: var(--esp-3);
+		width: 4px;
+		border-radius: 0 4px 4px 0;
 		background: var(--eq);
 	}
 	.lm-haut {
@@ -62,11 +81,11 @@ const etat = m.etat === 'annule' ? 'annule' : m.etat.startsWith('forfait') ? 'fo
 		display: flex;
 		flex-wrap: wrap;
 		align-items: center;
-		gap: 0.4rem 0.9rem;
-		font-size: 0.82rem;
+		gap: var(--esp-1) var(--esp-3);
+		font-size: 0.85rem;
 	}
 	.lm-eq {
-		font: italic 800 0.9rem/1 'Barlow Condensed', sans-serif;
+		font: italic 800 0.95rem/1 'Barlow Condensed', sans-serif;
 		color: var(--eq);
 		text-transform: uppercase;
 	}
@@ -95,9 +114,26 @@ const etat = m.etat === 'annule' ? 'annule' : m.etat.startsWith('forfait') ? 'fo
 		grid-area: badges;
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.35rem;
+		gap: var(--esp-1);
+		margin-top: var(--esp-1);
 	}
 	.lm-badges:empty {
 		display: none;
+	}
+	/* Sur grand écran, une ligne horizontale : date · adversaire · tournoi · score · résultat */
+	@media (min-width: 900px) {
+		.ligne-match {
+			grid-template-columns: 7.5rem minmax(10rem, 1.2fr) minmax(0, 1.6fr) auto 2.6rem;
+			grid-template-areas: 'haut adv evt score res' 'haut adv badges score res';
+			column-gap: var(--esp-5);
+		}
+		.lm-haut {
+			flex-direction: column;
+			align-items: flex-start;
+			gap: var(--esp-1);
+		}
+		.lm-badges {
+			margin-top: 0;
+		}
 	}
 </style>
