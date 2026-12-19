@@ -35,6 +35,8 @@ export async function executer(o: {
 	resultats: SourceResultats;
 	details?: SourceDetails;
 	forcer?: boolean;
+	/** Reprise de l'historique : lire depuis cette date (AAAA-MM-JJ) au lieu des 14 derniers jours. */
+	depuis?: string;
 }): Promise<{ ecrits: string[]; journal: string[] }> {
 	const dossier = o.dossier ?? 'data';
 	const maintenant = o.maintenant ?? new Date();
@@ -45,21 +47,26 @@ export async function executer(o: {
 	if (!o.forcer && !doitTourner(maintenant, ouverts)) return { ecrits: [], journal };
 
 	const lu = maintenant.toISOString().slice(0, 10);
-	const depuis = new Date(maintenant.getTime() - 14 * JOUR).toISOString().slice(0, 10);
+	const depuis = o.depuis ?? new Date(maintenant.getTime() - 14 * JOUR).toISOString().slice(0, 10);
 	const matchs = new Map(donnees.matchs.map((m) => [m.id, m]));
 	const evenements = new Map(donnees.evenements.map((e) => [e.id, e]));
-	const actives = donnees.equipes.filter((e) => !e.fin || e.fin >= lu);
+	const actives = donnees.equipes.filter((e) => !e.fin || e.fin >= depuis);
+	// Une source peut rendre des matchs d'avant le rachat ou d'après le départ : seuls ceux de la période Gentle Mates comptent.
+	const dansPeriode = (e: Equipe, m: Match) => m.date.slice(0, 10) >= e.debut && (!e.fin || m.date.slice(0, 10) <= e.fin);
 
 	for (const equipe of actives) {
 		let collecte: Collecte;
 		try {
 			collecte = await o.resultats(equipe, depuis);
+			collecte = { ...collecte, matchs: collecte.matchs.filter((m) => dansPeriode(equipe, m)) };
 		} catch (e) {
 			journal.push(`${equipe.id} : lecture des résultats impossible (${(e as Error).message})`);
 			continue;
 		}
 		// Un événement déjà connu n'est jamais réécrit (son niveau est choisi à la main).
-		for (const evt of collecte.evenements) if (!evenements.has(evt.id)) evenements.set(evt.id, evt);
+		// Seulement les événements où un match gardé a eu lieu.
+		const utiles = new Set(collecte.matchs.map((m) => m.evenement));
+		for (const evt of collecte.evenements) if (utiles.has(evt.id) && !evenements.has(evt.id)) evenements.set(evt.id, evt);
 
 		let autres: Match[] = [];
 		if (equipe.jeu === 'lol' && equipe.ids.leaguepedia) {

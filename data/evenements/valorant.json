@@ -1,0 +1,186 @@
+[
+  {
+    "id": "ps-s5843",
+    "jeu": "valorant",
+    "nom": "VCL France: Revolution Split 2 2023",
+    "debut": "2023-04-08",
+    "fin": "2023-06-10",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s6065",
+    "jeu": "valorant",
+    "nom": "VCL Ascension: EMEA 2023",
+    "debut": "2023-06-30",
+    "fin": "2023-07-16",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7178",
+    "jeu": "valorant",
+    "nom": "VCT EMEA Kickoff 2024",
+    "debut": "2024-02-20",
+    "fin": "2024-03-01",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7385",
+    "jeu": "valorant",
+    "nom": "VCT EMEA Stage 1 2024",
+    "debut": "2024-04-03",
+    "fin": "2024-05-12",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7658",
+    "jeu": "valorant",
+    "nom": "VCT EMEA Stage 2 2024",
+    "debut": "2024-06-18",
+    "fin": "2024-07-20",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s8798",
+    "jeu": "valorant",
+    "nom": "VCT EMEA Kickoff 2025",
+    "debut": "2025-01-15",
+    "fin": "2025-02-09",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9114",
+    "jeu": "valorant",
+    "nom": "VCT EMEA Stage 1 2025",
+    "debut": "2025-03-26",
+    "fin": "2025-05-18",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9335",
+    "jeu": "valorant",
+    "nom": "Esports World Cup EMEA Qualifier 2025",
+    "debut": "2025-05-16",
+    "fin": "2025-05-25",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9379",
+    "jeu": "valorant",
+    "nom": "BtcTurk GameFest 2025",
+    "debut": "2025-06-02",
+    "fin": "2025-06-29",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9441",
+    "jeu": "valorant",
+    "nom": "VCT EMEA Stage 2 2025",
+    "debut": "2025-07-16",
+    "fin": "2025-08-31",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9891",
+    "jeu": "valorant",
+    "nom": "Monsters Reloaded 2025",
+    "debut": "2025-11-22",
+    "fin": "2025-11-23",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9923",
+    "jeu": "valorant",
+    "nom": "Project Blender Phase 3 2025",
+    "debut": "2025-12-03",
+    "fin": "2025-12-14",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10014",
+    "jeu": "valorant",
+    "nom": "VCT EMEA Kickoff 2026",
+    "debut": "2026-01-20",
+    "fin": "2026-02-15",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10161",
+    "jeu": "valorant",
+    "nom": "VCT Game Changers EMEA Stage 1 2026",
+    "debut": "2026-01-26",
+    "fin": "2026-02-22",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10243",
+    "jeu": "valorant",
+    "nom": "VCT Masters Santiago 2026",
+    "debut": "2026-02-28",
+    "fin": "2026-03-15",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10330",
+    "jeu": "valorant",
+    "nom": "VCT EMEA Stage 1 2026",
+    "debut": "2026-04-01",
+    "fin": "2026-05-17",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10543",
+    "jeu": "valorant",
+    "nom": "VCT Game Changers EMEA Stage 2 2026",
+    "debut": "2026-04-27",
+    "fin": "2026-05-24",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10603",
+    "jeu": "valorant",
+    "nom": "Esports World Cup EMEA Qualifier 2026",
+    "debut": "2026-05-11",
+    "fin": "2026-05-31",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10741",
+    "jeu": "valorant",
+    "nom": "Esports World Cup 2026",
+    "debut": "2026-07-02",
+    "fin": "2026-07-12",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10775",
+    "jeu": "valorant",
+    "nom": "VCT EMEA Stage 2 2026",
+    "debut": "2026-07-14",
+    "fin": "2026-08-30",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10798",
+    "jeu": "valorant",
+    "nom": "VCT Game Changers EMEA Stage 3 2026",
+    "debut": "2026-07-20",
+    "fin": "2026-08-30",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s11121",
+    "jeu": "valorant",
+    "nom": "VCT Game Changers Championship 2026",
+    "debut": "2026-10-22",
+    "fin": "2026-11-01",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s11274",
+    "jeu": "valorant",
+    "nom": "Project Blender Phase 3 2026",
+    "debut": "2026-12-18",
+    "fin": "2026-12-20",
+    "niveau": "autre"
+  }
+]

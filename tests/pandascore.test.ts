@@ -39,7 +39,8 @@ test('à venir, en cours, annulé, forfait', () => {
 	assert.equal(un(103)!.match.score, undefined);
 	assert.equal(un(105)!.match.etat, 'en-cours');
 	assert.deepEqual(un(105)!.match.score, [1, 0]);
-	assert.equal(un(104), null); // annulé sans date : rien à afficher
+	assert.equal(un(104), null); // annulé : souvent une case de tableau jamais jouée, rien à afficher
+	assert.equal(convertir({ ...brut.find((m: { id: number }) => m.id === 104), begin_at: '2026-03-02T18:00:00Z' }, equipe, LU), null);
 	assert.equal(un(106)!.match.etat, 'forfait-adv');
 	assert.equal(un(107), null); // adversaire pas encore connu
 });
@@ -65,4 +66,17 @@ test('lecture : jeton en en-tête, jamais dans l’adresse ; erreur HTTP signal�
 test('réponse inattendue : refusée plutôt que mal lue', async () => {
 	const bizarre = async () => new Response(JSON.stringify({ pas: 'une liste' }));
 	await assert.rejects(lireResultatsPandaScore(equipe, '2026-07-01', 'X', bizarre as typeof fetch), /inattendue/);
+});
+
+test('plus de 100 matchs : toutes les pages sont lues', async () => {
+	const pages: string[] = [];
+	const fetchFn = async (url: string | URL) => {
+		const p = new URL(String(url)).searchParams.get('page')!;
+		pages.push(p);
+		const lot = p === '1' ? Array.from({ length: 100 }, (_, i) => ({ ...brut[0], id: 1000 + i })) : [{ ...brut[0], id: 5000 }];
+		return new Response(JSON.stringify(lot));
+	};
+	const c = await lireResultatsPandaScore(equipe, '2023-04-01', 'X', fetchFn as typeof fetch, new Date('2026-12-19T00:00:00Z'));
+	assert.deepEqual(pages, ['1', '2']);
+	assert.equal(c.matchs.length, 101);
 });

@@ -83,3 +83,18 @@ test('lecture : User-Agent identifié, deux requêtes espacées, limite détect�
 	const limite = async () => new Response(JSON.stringify({ error: { code: 'ratelimited', info: 'too fast' } }));
 	await assert.rejects(lireGamesLeaguepedia('Gentle Mates', '2025-10-01', '2025-10-31', limite as typeof fetch, async () => {}), /limite/i);
 });
+
+test('beaucoup de games : joueurs lus par paquets de 40 games, avec une pause entre chaque', async () => {
+	const games = Array.from({ length: 90 }, (_, i) => ({ ...lp.games[0], GameId: `G_${i}`, MatchId: `M_${i}` }));
+	const requetes: string[] = [];
+	let n = 0;
+	const fetchFn = async (url: string | URL) => {
+		requetes.push(new URL(String(url)).searchParams.get('where')!);
+		return new Response(JSON.stringify({ cargoquery: (n++ === 0 ? games : []).map((title) => ({ title })) }));
+	};
+	const attentes: number[] = [];
+	await lireGamesLeaguepedia('Gentle Mates', '2024-01-01', '2025-12-31', fetchFn as typeof fetch, async (ms) => void attentes.push(ms));
+	assert.equal(requetes.length, 4); // 1 pour les games + 3 paquets (40 + 40 + 10)
+	assert.equal(attentes.length, 3);
+	assert.ok(requetes.slice(1).every((w) => w.split(' OR ').length <= 40));
+});

@@ -50,16 +50,22 @@ export async function lireGamesLeaguepedia(
 		fetchFn,
 	);
 	if (!games.length) return { games, joueurs: [] };
-	await attendre(PAUSE_MS);
+	// Joueurs par paquets de 40 games (10 lignes chacune, sous la limite de 500 lignes par réponse).
 	const ids = [...new Set(games.map((g) => g.GameId))];
-	const joueurs = await cargo(
-		{
-			tables: 'ScoreboardPlayers=SP',
-			fields: 'SP.Link,SP.Team,SP.Champion,SP.Kills,SP.Deaths,SP.Assists,SP.CS,SP.Gold,SP.DamageToChampions,SP.GameId,SP.Role',
-			where: ids.map((id) => `SP.GameId='${sur(id)}'`).join(' OR '),
-		},
-		fetchFn,
-	);
+	const joueurs: Ligne[] = [];
+	for (let i = 0; i < ids.length; i += 40) {
+		await attendre(PAUSE_MS);
+		joueurs.push(
+			...(await cargo(
+				{
+					tables: 'ScoreboardPlayers=SP',
+					fields: 'SP.Link,SP.Team,SP.Champion,SP.Kills,SP.Deaths,SP.Assists,SP.CS,SP.Gold,SP.DamageToChampions,SP.GameId,SP.Role',
+					where: ids.slice(i, i + 40).map((id) => `SP.GameId='${sur(id)}'`).join(' OR '),
+				},
+				fetchFn,
+			)),
+		);
+	}
 	return { games, joueurs };
 }
 

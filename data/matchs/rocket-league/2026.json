@@ -1,0 +1,2245 @@
+[
+  {
+    "id": "ps-1321251",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-01-16T16:20:53Z",
+    "evenement": "ps-s10122",
+    "adversaire": {
+      "nom": "WIP esports",
+      "idSource": "137915"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 464
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 338
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 403
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1321254",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-01-16T17:04:48Z",
+    "evenement": "ps-s10122",
+    "adversaire": {
+      "nom": "Manchester City Esports",
+      "idSource": "137662"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 426
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 511
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 341
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 405
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1321260",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-01-17T19:34:51Z",
+    "evenement": "ps-s10122",
+    "adversaire": {
+      "nom": "Geekay Esports",
+      "idSource": "133169"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 363
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 375
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 386
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 405
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 622
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1321267",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-01-18T18:14:15Z",
+    "evenement": "ps-s10122",
+    "adversaire": {
+      "nom": "Karmine Corp",
+      "idSource": "129570"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      2,
+      4
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 300
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 406
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 356
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 593
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 396
+      },
+      {
+        "numero": 6,
+        "gagnant": "adv",
+        "duree": 344
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1341164",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-01-30T16:02:51Z",
+    "evenement": "ps-s10173",
+    "adversaire": {
+      "nom": "GHT",
+      "idSource": "137621"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 451
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 376
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 433
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1341167",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-01-30T16:51:55Z",
+    "evenement": "ps-s10173",
+    "adversaire": {
+      "nom": "Team BSK",
+      "idSource": "136891"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 35
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 435
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 409
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 358
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1341202",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-01-31T19:16:50Z",
+    "evenement": "ps-s10173",
+    "adversaire": {
+      "nom": "Magnifico",
+      "idSource": "127678"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 326
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 365
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 674
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 206
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 361
+      },
+      {
+        "numero": 6,
+        "gagnant": "adv",
+        "duree": 516
+      },
+      {
+        "numero": 7,
+        "gagnant": "gm",
+        "duree": 457
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1341210",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-02-01T18:17:17Z",
+    "evenement": "ps-s10173",
+    "adversaire": {
+      "nom": "Manchester City Esports",
+      "idSource": "137662"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 475
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 392
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 699
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 380
+      },
+      {
+        "numero": 5,
+        "gagnant": "adv",
+        "duree": 397
+      },
+      {
+        "numero": 6,
+        "gagnant": "adv",
+        "duree": 431
+      },
+      {
+        "numero": 7,
+        "gagnant": "gm",
+        "duree": 379
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1341211",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-02-01T20:41:23Z",
+    "evenement": "ps-s10173",
+    "adversaire": {
+      "nom": "Karmine Corp",
+      "idSource": "129570"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 423
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 348
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 441
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 3
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 398
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1359607",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-02-19T17:16:50Z",
+    "evenement": "ps-s10221",
+    "adversaire": {
+      "nom": "TSM",
+      "idSource": "138103"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 264
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 627
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 329
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1359609",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-02-19T21:44:26Z",
+    "evenement": "ps-s10221",
+    "adversaire": {
+      "nom": "Shopify Rebellion",
+      "idSource": "128903"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 600
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 802
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 44
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 368
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1359631",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-02-20T19:24:57Z",
+    "evenement": "ps-s10221",
+    "adversaire": {
+      "nom": "MIBR",
+      "idSource": "137329"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 333
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 315
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 400
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 453
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 280
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1359611",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-02-21T17:48:37Z",
+    "evenement": "ps-s10221",
+    "adversaire": {
+      "nom": "NRG Esports",
+      "idSource": "126301"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 516
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 398
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 465
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 386
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 493
+      },
+      {
+        "numero": 6,
+        "gagnant": "gm",
+        "duree": 395
+      },
+      {
+        "numero": 7,
+        "gagnant": "gm",
+        "duree": 421
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1359618",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-02-22T18:37:06Z",
+    "evenement": "ps-s10221",
+    "adversaire": {
+      "nom": "Team Falcons",
+      "idSource": "131231"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 315
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 405
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 440
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 337
+      },
+      {
+        "numero": 5,
+        "gagnant": "adv",
+        "duree": 392
+      },
+      {
+        "numero": 6,
+        "gagnant": "gm",
+        "duree": 555
+      },
+      {
+        "numero": 7,
+        "gagnant": "gm",
+        "duree": 362
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1359619",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-02-22T21:34:32Z",
+    "evenement": "ps-s10221",
+    "adversaire": {
+      "nom": "Vitality",
+      "idSource": "129919"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 397
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 399
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 333
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 339
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 422
+      },
+      {
+        "numero": 6,
+        "gagnant": "gm",
+        "duree": 580
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1438968",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-04-10T15:06:14Z",
+    "evenement": "ps-s10508",
+    "adversaire": {
+      "nom": "Synergy",
+      "idSource": "136174"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 364
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 368
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 414
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 319
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1438972",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-04-10T15:59:24Z",
+    "evenement": "ps-s10508",
+    "adversaire": {
+      "nom": "Geekay Esports",
+      "idSource": "133169"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 374
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 28
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 415
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 367
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1438999",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-04-11T18:15:28Z",
+    "evenement": "ps-s10508",
+    "adversaire": {
+      "nom": "Karmine Corp",
+      "idSource": "129570"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 349
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 398
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 406
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 391
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 341
+      },
+      {
+        "numero": 6,
+        "gagnant": "gm",
+        "duree": 376
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1439006",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-04-12T16:52:45Z",
+    "evenement": "ps-s10508",
+    "adversaire": {
+      "nom": "Manchester City Esports",
+      "idSource": "137662"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 423
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 305
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 309
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 504
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 388
+      },
+      {
+        "numero": 6,
+        "gagnant": "gm",
+        "duree": 358
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1439007",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-04-12T19:13:51Z",
+    "evenement": "ps-s10508",
+    "adversaire": {
+      "nom": "Karmine Corp",
+      "idSource": "129570"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 426
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 440
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 367
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 322
+      },
+      {
+        "numero": 5,
+        "gagnant": "adv",
+        "duree": 405
+      },
+      {
+        "numero": 6,
+        "gagnant": "gm",
+        "duree": 481
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1447285",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-04-24T17:49:03Z",
+    "evenement": "ps-s10529",
+    "adversaire": {
+      "nom": "Kalogeras",
+      "idSource": "138515"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 278
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 2
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 412
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 421
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1447289",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-04-24T18:35:23Z",
+    "evenement": "ps-s10529",
+    "adversaire": {
+      "nom": "Karmine Corp",
+      "idSource": "129570"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 493
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 421
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 336
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 367
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1447294",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-04-25T17:50:22Z",
+    "evenement": "ps-s10529",
+    "adversaire": {
+      "nom": "Vitality",
+      "idSource": "129919"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 309
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 319
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 410
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 398
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 414
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1447300",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-04-26T17:16:26Z",
+    "evenement": "ps-s10529",
+    "adversaire": {
+      "nom": "Ninjas in Pyjamas",
+      "idSource": "133386"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 441
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 612
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 441
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 352
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 409
+      },
+      {
+        "numero": 6,
+        "gagnant": "adv",
+        "duree": 478
+      },
+      {
+        "numero": 7,
+        "gagnant": "gm",
+        "duree": 422
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1447301",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-04-26T19:47:38Z",
+    "evenement": "ps-s10529",
+    "adversaire": {
+      "nom": "Vitality",
+      "idSource": "129919"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      2,
+      4
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 470
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 408
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 416
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 155
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 381
+      },
+      {
+        "numero": 6,
+        "gagnant": "adv",
+        "duree": 720
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1490615",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-05-20T14:20:52Z",
+    "evenement": "ps-s10608",
+    "adversaire": {
+      "nom": "FURIA Esports",
+      "idSource": "128933"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 350
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 421
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 441
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1501916",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-05-21T13:05:57Z",
+    "evenement": "ps-s10608",
+    "adversaire": {
+      "nom": "R8 Esports",
+      "idSource": "136062"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 708
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 381
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 348
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1501918",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-05-21T17:06:57Z",
+    "evenement": "ps-s10608",
+    "adversaire": {
+      "nom": "Spacestation Gaming",
+      "idSource": "126303"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 494
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 339
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 383
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1499219",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-05-23T12:02:58Z",
+    "evenement": "ps-s10608",
+    "adversaire": {
+      "nom": "Karmine Corp",
+      "idSource": "129570"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      1,
+      4
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 500
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 381
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 421
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 418
+      },
+      {
+        "numero": 5,
+        "gagnant": "adv",
+        "duree": 361
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1499214",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-05-24T12:05:24Z",
+    "evenement": "ps-s10608",
+    "adversaire": {
+      "nom": "Twisted Minds",
+      "idSource": "131331"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      2,
+      4
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 749
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 432
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 384
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 540
+      },
+      {
+        "numero": 5,
+        "gagnant": "adv",
+        "duree": 425
+      },
+      {
+        "numero": 6,
+        "gagnant": "adv",
+        "duree": 452
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1619648",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-08-12T13:02:42Z",
+    "evenement": "ps-s10850",
+    "adversaire": {
+      "nom": "Five Fears",
+      "idSource": "138083"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 320
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 424
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 407
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1619650",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-08-13T11:06:41Z",
+    "evenement": "ps-s10850",
+    "adversaire": {
+      "nom": "Team Falcons",
+      "idSource": "131231"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      2,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 330
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 390
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 342
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 609
+      },
+      {
+        "numero": 5,
+        "gagnant": "adv",
+        "duree": 429
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1619653",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-08-14T13:20:28Z",
+    "evenement": "ps-s10850",
+    "adversaire": {
+      "nom": "MIBR.LOS",
+      "idSource": "139050"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 415
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 357
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 340
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 323
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1619658",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-08-15T15:32:41Z",
+    "evenement": "ps-s10850",
+    "adversaire": {
+      "nom": "NIP.eStar",
+      "idSource": "139049"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      2,
+      4
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 605
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 539
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 279
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 403
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 351
+      },
+      {
+        "numero": 6,
+        "gagnant": "adv",
+        "duree": 509
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1693709",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-09-16T18:15:25Z",
+    "evenement": "ps-s10903",
+    "adversaire": {
+      "nom": "Wildcard",
+      "idSource": "136290"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 400
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 368
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 465
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1695610",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-09-17T17:09:12Z",
+    "evenement": "ps-s10903",
+    "adversaire": {
+      "nom": "Virtus.pro",
+      "idSource": "136973"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      2,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 357
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 607
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 376
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 316
+      },
+      {
+        "numero": 5,
+        "gagnant": "adv",
+        "duree": 335
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1695612",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-09-17T21:31:16Z",
+    "evenement": "ps-s10903",
+    "adversaire": {
+      "nom": "Vitality",
+      "idSource": "129919"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      1,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 386
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 441
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 389
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 379
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1697454",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-09-18T17:37:49Z",
+    "evenement": "ps-s10903",
+    "adversaire": {
+      "nom": "Manchester City Esports",
+      "idSource": "137662"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 312
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 398
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 478
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 473
+      },
+      {
+        "numero": 5,
+        "gagnant": "adv",
+        "duree": 348
+      },
+      {
+        "numero": 6,
+        "gagnant": "gm",
+        "duree": 376
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1699287",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-09-19T16:05:08Z",
+    "evenement": "ps-s10903",
+    "adversaire": {
+      "nom": "Spacestation Gaming",
+      "idSource": "126303"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      2,
+      4
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 394
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 472
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 251
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 329
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 382
+      },
+      {
+        "numero": 6,
+        "gagnant": "adv",
+        "duree": 380
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1855707",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-12-09T20:08:10Z",
+    "evenement": "ps-s11262",
+    "adversaire": {
+      "nom": "PWR",
+      "idSource": "131229"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 386
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 352
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 433
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1865005",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-12-10T15:11:25Z",
+    "evenement": "ps-s11262",
+    "adversaire": {
+      "nom": "Twisted Minds",
+      "idSource": "131331"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 364
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 411
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 443
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 429
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 366
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1866447",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-12-12T15:01:47Z",
+    "evenement": "ps-s11262",
+    "adversaire": {
+      "nom": "FURIA Esports",
+      "idSource": "128933"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 409
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 336
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 403
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 358
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1868421",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-12-12T20:26:15Z",
+    "evenement": "ps-s11262",
+    "adversaire": {
+      "nom": "Gen.G Mobil1 Racing",
+      "idSource": "133385"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 346
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 485
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 491
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 371
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1868430",
+    "jeu": "rocket-league",
+    "equipe": "gm-rl",
+    "date": "2026-12-13T20:52:18Z",
+    "evenement": "ps-s11262",
+    "adversaire": {
+      "nom": "Twisted Minds",
+      "idSource": "131331"
+    },
+    "bestOf": 7,
+    "etat": "termine",
+    "score": [
+      4,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 298
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 531
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 375
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 308
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 511
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  }
+]

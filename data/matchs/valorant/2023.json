@@ -1,0 +1,865 @@
+[
+  {
+    "id": "ps-756074",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-04-15T18:14:34Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "Solary",
+      "idSource": "133070"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      1,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2486
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-756080",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-04-16T19:18:37Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "3DMAX",
+      "idSource": "132474"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      1,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 1429
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-756085",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-04-22T19:32:55Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "Joblife",
+      "idSource": "132476"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      0,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 2571
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-756088",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-04-23T17:11:31Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "Mandatory",
+      "idSource": "130451"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      1,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 3119
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-756093",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-04-29T17:10:41Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "WYLDE",
+      "idSource": "130452"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      0,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 4015
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-756100",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-04-30T19:15:31Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "ZERANCE",
+      "idSource": "131616"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      1,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2814
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-770194",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-05-06T18:06:19Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "Akroma",
+      "idSource": "133071"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      1,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2995
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-772051",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-05-07T20:49:10Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "BLX UTD",
+      "idSource": "132656"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      1,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2998
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-772054",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-05-08T17:12:51Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "Valiant",
+      "idSource": "132475"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      1,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 3522
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-772063",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-05-13T19:38:27Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "Joblife",
+      "idSource": "132476"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      0,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 3640
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-772065",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-05-14T16:11:04Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "3DMAX",
+      "idSource": "132474"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      1,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2290
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-772070",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-05-15T16:10:57Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "Solary",
+      "idSource": "133070"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      1,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2270
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-772076",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-05-16T17:21:57Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "WYLDE",
+      "idSource": "130452"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      1,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 3652
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-772081",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-05-22T17:12:04Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "Mandatory",
+      "idSource": "130451"
+    },
+    "bestOf": 1,
+    "etat": "termine",
+    "score": [
+      0,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 2572
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-782182",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-06-08T15:10:15Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "WYLDE",
+      "idSource": "130452"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 2682
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 2988
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 2693
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 2668
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-782184",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-06-10T15:09:49Z",
+    "evenement": "ps-s5843",
+    "adversaire": {
+      "nom": "Mandatory",
+      "idSource": "130451"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 3663
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 3264
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 3212
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 3382
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 3164
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-799665",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-06-30T17:21:21Z",
+    "evenement": "ps-s6065",
+    "adversaire": {
+      "nom": "Team Falcons",
+      "idSource": "130704"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      2,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2873
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 2765
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-799668",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-07-01T15:07:51Z",
+    "evenement": "ps-s6065",
+    "adversaire": {
+      "nom": "Case Esports",
+      "idSource": "129653"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      2,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2240
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 4656
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-799671",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-07-02T15:06:34Z",
+    "evenement": "ps-s6065",
+    "adversaire": {
+      "nom": "FOKUS",
+      "idSource": "130400"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      2,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2582
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 2769
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 3651
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-799677",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-07-03T18:04:51Z",
+    "evenement": "ps-s6065",
+    "adversaire": {
+      "nom": "Apeks",
+      "idSource": "132560"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      0,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 3118
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 2689
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-799682",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-07-13T15:05:30Z",
+    "evenement": "ps-s6065",
+    "adversaire": {
+      "nom": "Acend",
+      "idSource": "128715"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      0,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 3419
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 2321
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-799685",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-07-14T18:44:22Z",
+    "evenement": "ps-s6065",
+    "adversaire": {
+      "nom": "SAW",
+      "idSource": "129104"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      2,
+      1
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 4233
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 2529
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 2105
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-799686",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-07-15T14:56:29Z",
+    "evenement": "ps-s6065",
+    "adversaire": {
+      "nom": "Acend",
+      "idSource": "128715"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2492
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 5046
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 3208
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-799687",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2023-07-16T15:04:44Z",
+    "evenement": "ps-s6065",
+    "adversaire": {
+      "nom": "Apeks",
+      "idSource": "132560"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2699
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 3788
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 3091
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  }
+]

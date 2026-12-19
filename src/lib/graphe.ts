@@ -15,7 +15,8 @@ const MOIS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août'
 export type PointSaison = { date: string; valeur: number; matchId: string };
 export type BandeSaison = { debut: string; fin: string; nom: string };
 
-export function courbeSaison(points: PointSaison[], bandes: BandeSaison[], l: number, h: number) {
+/** `ecartMin` : distance minimale (px) entre deux noms de mois, pour qu'ils ne se touchent pas. */
+export function courbeSaison(points: PointSaison[], bandes: BandeSaison[], l: number, h: number, ecartMin = 0) {
 	const ts = points.map((p) => temps(p.date));
 	const t0 = Math.min(...ts);
 	const t1 = Math.max(...ts);
@@ -34,7 +35,9 @@ export function courbeSaison(points: PointSaison[], bandes: BandeSaison[], l: nu
 			return { x: bx, largeur: Math.max(2, arrondi(x(fin) - bx)), nom: b.nom };
 		})
 		.filter((b): b is { x: number; largeur: number; nom: string } => b !== null)
-		.map((b) => ({ ...b, largeur: Math.min(b.largeur, l - b.x) }));
+		.map((b) => ({ ...b, largeur: Math.min(b.largeur, l - b.x) }))
+		.sort((a, b) => a.x - b.x)
+		.map((b, i) => ({ ...b, numero: i + 1 }));
 
 	const axeX: { x: number; label: string }[] = [];
 	if (points.length) {
@@ -42,7 +45,10 @@ export function courbeSaison(points: PointSaison[], bandes: BandeSaison[], l: nu
 		let m = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1));
 		while (m.getTime() <= t1) {
 			const tm = Math.max(m.getTime(), t0);
-			axeX.push({ x: arrondi(x(tm)), label: MOIS[m.getUTCMonth()] });
+			const repere = { x: arrondi(x(tm)), label: MOIS[m.getUTCMonth()] };
+			const precedent = axeX.at(-1);
+			if (!precedent || repere.x - precedent.x >= ecartMin) axeX.push(repere);
+			else if (axeX.length === 1 && precedent.x === 0) axeX[0] = repere; // mois tronqué du début : il cède sa place
 			m = new Date(Date.UTC(m.getUTCFullYear(), m.getUTCMonth() + 1, 1));
 		}
 	}

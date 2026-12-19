@@ -1,0 +1,466 @@
+[
+  {
+    "id": "ps-911570",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-02-21T18:50:14Z",
+    "evenement": "ps-s7178",
+    "adversaire": {
+      "nom": "Team Vitality",
+      "idSource": "128796"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      0,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 3708
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 2655
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-923862",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-02-25T13:06:26Z",
+    "evenement": "ps-s7178",
+    "adversaire": {
+      "nom": "Team Vitality",
+      "idSource": "128796"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      1,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2200
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 3925
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 2658
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-942994",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-04-05T16:58:48Z",
+    "evenement": "ps-s7385",
+    "adversaire": {
+      "nom": "BBL Esports",
+      "idSource": "128577"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      2,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2503
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 3153
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-943000",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-04-12T17:51:47Z",
+    "evenement": "ps-s7385",
+    "adversaire": {
+      "nom": "Karmine Corp",
+      "idSource": "130922"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      0,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 2719
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 2668
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-943001",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-04-17T15:07:03Z",
+    "evenement": "ps-s7385",
+    "adversaire": {
+      "nom": "Fnatic",
+      "idSource": "128537"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      0,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 2453
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 2210
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-943009",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-04-24T17:00:12Z",
+    "evenement": "ps-s7385",
+    "adversaire": {
+      "nom": "Team Vitality",
+      "idSource": "128796"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      2,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 2163
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 2457
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-943024",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-05-03T15:04:20Z",
+    "evenement": "ps-s7385",
+    "adversaire": {
+      "nom": "Team Liquid",
+      "idSource": "128541"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      0,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 2264
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 2032
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-986733",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-06-20T16:03:45Z",
+    "evenement": "ps-s7658",
+    "adversaire": {
+      "nom": "GIANTX",
+      "idSource": "134423"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      1,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 1939
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 3010
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 3330
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-986742",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-06-28T16:03:47Z",
+    "evenement": "ps-s7658",
+    "adversaire": {
+      "nom": "Movistar KOI",
+      "idSource": "130412"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      2,
+      0
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "gm",
+        "duree": 3381
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 3509
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-986745",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-07-03T19:30:39Z",
+    "evenement": "ps-s7658",
+    "adversaire": {
+      "nom": "FUT Esports",
+      "idSource": "128578"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      0,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 2870
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 2277
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-986749",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-07-05T19:01:48Z",
+    "evenement": "ps-s7658",
+    "adversaire": {
+      "nom": "Team Heretics",
+      "idSource": "128622"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      1,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 2600
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 3223
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 2371
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-986753",
+    "jeu": "valorant",
+    "equipe": "gm-val",
+    "date": "2024-07-11T16:03:17Z",
+    "evenement": "ps-s7658",
+    "adversaire": {
+      "nom": "Natus Vincere",
+      "idSource": "129355"
+    },
+    "bestOf": 3,
+    "etat": "termine",
+    "score": [
+      1,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 2731
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 2805
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 3099
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  }
+]

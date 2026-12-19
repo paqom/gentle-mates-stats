@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ps-s7197",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Major 1: Open Qualifier 1 2024",
+    "debut": "2024-02-09",
+    "fin": "2024-02-11",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7245",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Major 1: Open Qualifier 2 2024",
+    "debut": "2024-02-23",
+    "fin": "2024-02-25",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7291",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Major 1: Open Qualifier 3 2024",
+    "debut": "2024-03-08",
+    "fin": "2024-03-10",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7365",
+    "jeu": "rocket-league",
+    "nom": "RLCS Major Copenhagen season 1 2024",
+    "debut": "2024-03-28",
+    "fin": "2024-03-31",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7476",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Major 2: Open Qualifier 4 2024",
+    "debut": "2024-05-03",
+    "fin": "2024-05-05",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7527",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Major 2: Open Qualifier 5 2024",
+    "debut": "2024-05-17",
+    "fin": "2024-05-19",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7568",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Major 2: Open Qualifier 6 2024",
+    "debut": "2024-05-31",
+    "fin": "2024-06-02",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7629",
+    "jeu": "rocket-league",
+    "nom": "RLCS Major London season 2 2024",
+    "debut": "2024-06-20",
+    "fin": "2024-06-23",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7829",
+    "jeu": "rocket-league",
+    "nom": "Esports World Cup 2024",
+    "debut": "2024-08-22",
+    "fin": "2024-08-25",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s7907",
+    "jeu": "rocket-league",
+    "nom": "RLCS World Championship 2024",
+    "debut": "2024-09-10",
+    "fin": "2024-09-16",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s8874",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Birmingham Major: Open Qualifier 1 2025",
+    "debut": "2025-01-10",
+    "fin": "2025-01-12",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s8881",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Birmingham Major: Open Qualifier 2 2025",
+    "debut": "2025-01-31",
+    "fin": "2025-02-02",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9085",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Birmingham Major: Open Qualifier 3 2025",
+    "debut": "2025-02-21",
+    "fin": "2025-02-23",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9300",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Raleigh Major: Open 4 2025",
+    "debut": "2025-05-03",
+    "fin": "2025-05-04",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9322",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Raleigh Major: Open 5 2025",
+    "debut": "2025-05-16",
+    "fin": "2025-05-18",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9356",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Raleigh Major: Open 6 2025",
+    "debut": "2025-05-30",
+    "fin": "2025-06-01",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9420",
+    "jeu": "rocket-league",
+    "nom": "RLCS Major Raleigh 2025",
+    "debut": "2025-06-26",
+    "fin": "2025-06-29",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9830",
+    "jeu": "rocket-league",
+    "nom": "Coupe de France Slash Finals 2025",
+    "debut": "2025-11-01",
+    "fin": "2025-11-01",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s9888",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Major 1: Open Qualifier 1 2025",
+    "debut": "2025-11-21",
+    "fin": "2025-12-05",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10122",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Boston Major: Open 2 2026",
+    "debut": "2026-01-16",
+    "fin": "2026-01-18",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10173",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Boston Major: Open 3 2026",
+    "debut": "2026-01-30",
+    "fin": "2026-02-01",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10221",
+    "jeu": "rocket-league",
+    "nom": "RLCS Major Boston 2026",
+    "debut": "2026-02-19",
+    "fin": "2026-02-22",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10508",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Paris: Open 5 2026",
+    "debut": "2026-04-09",
+    "fin": "2026-04-12",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10529",
+    "jeu": "rocket-league",
+    "nom": "RLCS EU Paris: Open 6 2026",
+    "debut": "2026-04-24",
+    "fin": "2026-04-26",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10608",
+    "jeu": "rocket-league",
+    "nom": "RLCS Major Paris 2026",
+    "debut": "2026-05-20",
+    "fin": "2026-05-24",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10850",
+    "jeu": "rocket-league",
+    "nom": "Esports World Cup 2026",
+    "debut": "2026-08-12",
+    "fin": "2026-08-16",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s10903",
+    "jeu": "rocket-league",
+    "nom": "RLCS World Championship 2026",
+    "debut": "2026-09-15",
+    "fin": "2026-09-20",
+    "niveau": "autre"
+  },
+  {
+    "id": "ps-s11262",
+    "jeu": "rocket-league",
+    "nom": "RLCS Club Championship Kick-Off 2027",
+    "debut": "2026-12-09",
+    "fin": "2026-12-13",
+    "niveau": "autre"
+  }
+]

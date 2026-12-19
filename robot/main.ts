@@ -14,10 +14,20 @@ function jeton(): string {
 	throw new Error('jeton PandaScore introuvable (PANDASCORE_TOKEN ou ~/.config/gentle-mates-stats/pandascore)');
 }
 
+// --depuis AAAA-MM-JJ : reprise de l'historique.
+function depuis(): string | undefined {
+	const i = process.argv.indexOf('--depuis');
+	if (i < 0) return undefined;
+	const d = process.argv[i + 1];
+	if (!/^\d{4}-\d{2}-\d{2}$/.test(d ?? '')) throw new Error('--depuis attend une date AAAA-MM-JJ');
+	return d;
+}
+
 try {
 	const cle = jeton();
 	const { ecrits, journal } = await executer({
 		forcer: process.argv.includes('--forcer'),
+		depuis: depuis(),
 		resultats: (equipe, depuis) => lireResultatsPandaScore(equipe, depuis, cle),
 	});
 	console.log(ecrits.length ? `Fichiers mis à jour : ${ecrits.join(', ')}` : 'Rien de nouveau.');

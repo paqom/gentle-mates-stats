@@ -66,3 +66,19 @@ test('radar : valeur au-delà du max plafonnée', () => {
 	const r = radar([{ label: 'A', valeur: 500, max: 100 }, { label: 'B', valeur: 50, max: 100 }, { label: 'C', valeur: 0, max: 100 }], 100);
 	assert.equal(r.polygone.split(' ')[0], '0,-100');
 });
+
+test('axe X : jamais deux mois collés (le mois tronqué du début cède sa place)', () => {
+	const p = [
+		{ date: '2026-01-28T12:00:00Z', valeur: 1, matchId: 'a' },
+		{ date: '2026-12-13T12:00:00Z', valeur: 0.5, matchId: 'b' },
+	];
+	const c = courbeSaison(p, [], 300, 200, 34);
+	const xs = c.axeX.map((a) => a.x);
+	assert.ok(xs.every((x, i) => i === 0 || x - xs[i - 1] >= 34), JSON.stringify(c.axeX));
+	assert.notEqual(c.axeX[0].label, 'janv.');
+});
+
+test('bandes numérotées dans l’ordre du calendrier', () => {
+	const c = courbeSaison(pts, [{ debut: '2025-04-01', fin: '2025-04-05', nom: 'B' }, { debut: '2025-03-01', fin: '2025-03-05', nom: 'A' }], 600, 200);
+	assert.deepEqual(c.bandes.map((b) => [b.numero, b.nom]), [[1, 'A'], [2, 'B']]);
+});

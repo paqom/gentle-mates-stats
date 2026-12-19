@@ -1,1 +1,6 @@
-{}
+{
+  "valorant": ["VCT Masters", "VCT Champions", "Game Changers Championship", "^Esports World Cup 20"],
+  "lol": ["World Championship", "Mid-Season Invitational", "LEC .*Finals", "EMEA Masters", "^Esports World Cup 20"],
+  "cod": ["^(?!.*Qualif)(?!.*Minor).*Major", "Championship", "^Esports World Cup 20"],
+  "rocket-league": ["^(?!.*\\bOpen\\b).*Major", "World Championship", "^Esports World Cup 20"]
+}

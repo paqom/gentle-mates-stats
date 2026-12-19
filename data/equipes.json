@@ -1,1 +1,9 @@
-[]
+[
+  { "id": "gm-val", "jeu": "valorant", "nom": "Gentle Mates", "debut": "2023-04-13", "ids": { "pandascore": 133115 } },
+  { "id": "gm-val-gc", "jeu": "valorant", "nom": "Gentle Mates GC", "division": "Game Changers", "debut": "2026-01-01", "ids": { "pandascore": 137995 } },
+  { "id": "gm-lol", "jeu": "lol", "nom": "Gentle Mates", "debut": "2024-01-01", "fin": "2025-12-31", "ids": { "pandascore": 134213, "leaguepedia": "Gentle Mates" } },
+  { "id": "gm-rl", "jeu": "rocket-league", "nom": "Gentle Mates", "debut": "2024-01-01", "ids": { "pandascore": 134452 } },
+  { "id": "gm-cod-ewc", "jeu": "cod", "nom": "Gentle Mates", "division": "Esports World Cup", "debut": "2024-08-01", "ids": { "pandascore": 135374 } },
+  { "id": "gm-cod-la", "jeu": "cod", "nom": "Los Angeles Guerrillas M8", "division": "CDL 2025 (Los Angeles Guerrillas M8)", "debut": "2024-12-01", "fin": "2025-11-25", "ids": { "pandascore": 126838 } },
+  { "id": "gm-cod", "jeu": "cod", "nom": "Paris Gentle Mates", "division": "CDL (Paris Gentle Mates)", "debut": "2025-11-26", "ids": { "pandascore": 137632 } }
+]

@@ -17,7 +17,7 @@ test('stats attendues par jeu', () => {
 	assert.equal(JEUX.lol.stats.find((s) => s.cle === 'morts')?.plusHautMieux, false);
 });
 
-test('le dossier data/ vide est valide', async () => {
+test('le dossier data/ réel est valide', async () => {
 	const { chargerDonnees } = await import('../src/lib/donnees.ts');
-	assert.equal(chargerDonnees('data').matchs.length, 0);
+	assert.ok(chargerDonnees('data').matchs.length > 0);
 });

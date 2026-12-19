@@ -26,6 +26,8 @@ test('saison : courbe, bande et badge pour l’événement majeur', () => {
 	const html = page('jeux/gm-val/2025');
 	assert.match(html, /<svg[^>]*class="courbe courbe-mobile"/);
 	assert.match(html, /data-majeur="Masters Test 2025"/);
+	// Les noms ne sont plus écrits dans le graphique (illisibles quand ils se chevauchent) : liste numérotée dessous.
+	assert.match(html, /<ol class="legende-majeurs"[^>]*>\s*<li[^>]*>\s*<span class="numero"[^>]*>1<\/span>\s*Masters Test 2025/);
 	assert.match(html, /class="badge badge-majeur[^"]*"[^>]*>Majeur</);
 });
 

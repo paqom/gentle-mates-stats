@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ps-1845238",
+    "jeu": "cod",
+    "equipe": "gm-cod",
+    "date": "2027-01-15T19:00:00Z",
+    "evenement": "ps-s11248",
+    "adversaire": {
+      "nom": "FaZe Vegas",
+      "idSource": "137602"
+    },
+    "bestOf": 5,
+    "etat": "a-venir",
+    "games": [],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1845243",
+    "jeu": "cod",
+    "equipe": "gm-cod",
+    "date": "2027-01-16T22:00:00Z",
+    "evenement": "ps-s11248",
+    "adversaire": {
+      "nom": "Carolina Royal Ravens",
+      "idSource": "133864"
+    },
+    "bestOf": 5,
+    "etat": "a-venir",
+    "games": [],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  }
+]

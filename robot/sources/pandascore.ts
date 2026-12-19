@@ -51,7 +51,8 @@ export function convertir(brut: unknown, equipe: Equipe, lu: string): { match: M
 	else if (m.match_type === 'first_to') bestOf = 2 * m.number_of_games - 1;
 	else return null; // autre format (points, toutes les maps jouées…) : pas affiché plutôt que faux
 
-	const etats: Record<string, Match['etat']> = { not_started: 'a-venir', postponed: 'a-venir', running: 'en-cours', finished: 'termine', canceled: 'annule' };
+	// Matchs annulés ignorés : chez PandaScore, ce sont souvent des cases de tableau préparées puis jamais jouées.
+	const etats: Record<string, Match['etat']> = { not_started: 'a-venir', postponed: 'a-venir', running: 'en-cours', finished: 'termine' };
 	let etat = etats[m.status];
 	if (!etat) return null;
 	if (etat === 'termine' && m.forfeit) etat = m.winner_id === nous ? 'forfait-adv' : 'forfait-gm';
@@ -107,10 +108,16 @@ export async function lireResultatsPandaScore(
 	url.searchParams.set('range[scheduled_at]', `${depuis}T00:00:00Z,${jusqua}T23:59:59Z`);
 	url.searchParams.set('sort', 'scheduled_at');
 	url.searchParams.set('per_page', '100');
-	const r = await fetchFn(url, { headers: { Authorization: `Bearer ${jeton}`, Accept: 'application/json' } });
-	if (!r.ok) throw new Error(`PandaScore : HTTP ${r.status}`);
-	const liste = await r.json();
-	if (!Array.isArray(liste)) throw new Error('PandaScore : réponse inattendue');
+	const liste: unknown[] = [];
+	for (let page = 1; page <= 20; page++) {
+		url.searchParams.set('page', String(page));
+		const r = await fetchFn(url, { headers: { Authorization: `Bearer ${jeton}`, Accept: 'application/json' } });
+		if (!r.ok) throw new Error(`PandaScore : HTTP ${r.status}`);
+		const lot = await r.json();
+		if (!Array.isArray(lot)) throw new Error('PandaScore : réponse inattendue');
+		liste.push(...lot);
+		if (lot.length < 100) break;
+	}
 	const lu = maintenant.toISOString().slice(0, 10);
 	const matchs: Match[] = [];
 	const evenements = new Map<string, Evenement>();

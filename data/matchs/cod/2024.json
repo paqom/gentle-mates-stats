@@ -1,0 +1,346 @@
+[
+  {
+    "id": "ps-1021007",
+    "jeu": "cod",
+    "equipe": "gm-cod-ewc",
+    "date": "2024-08-15T15:08:40Z",
+    "evenement": "ps-s7824",
+    "adversaire": {
+      "nom": "Cloud9",
+      "idSource": "135373"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      1,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 540
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 744
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 474
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 342
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1021010",
+    "jeu": "cod",
+    "equipe": "gm-cod-ewc",
+    "date": "2024-08-15T18:43:11Z",
+    "evenement": "ps-s7824",
+    "adversaire": {
+      "nom": "G2 Esports",
+      "idSource": "135375"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      3,
+      2
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 718
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 1272
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 846
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 654
+      },
+      {
+        "numero": 5,
+        "gagnant": "gm",
+        "duree": 625
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1021011",
+    "jeu": "cod",
+    "equipe": "gm-cod-ewc",
+    "date": "2024-08-16T16:57:14Z",
+    "evenement": "ps-s7824",
+    "adversaire": {
+      "nom": "Cloud9",
+      "idSource": "135373"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      1,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 594
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 486
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 1050
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 560
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1073284",
+    "jeu": "cod",
+    "equipe": "gm-cod-la",
+    "date": "2024-12-06T20:16:43Z",
+    "evenement": "ps-s8243",
+    "adversaire": {
+      "nom": "Minnesota RØKKR",
+      "idSource": "126839"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      2,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 747
+      },
+      {
+        "numero": 2,
+        "gagnant": "gm",
+        "duree": 931
+      },
+      {
+        "numero": 3,
+        "gagnant": "adv",
+        "duree": 968
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 533
+      },
+      {
+        "numero": 5,
+        "gagnant": "adv",
+        "duree": 1093
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1073293",
+    "jeu": "cod",
+    "equipe": "gm-cod-la",
+    "date": "2024-12-08T20:03:25Z",
+    "evenement": "ps-s8243",
+    "adversaire": {
+      "nom": "Carolina Royal Ravens",
+      "idSource": "133864"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      1,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 983
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 818
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 804
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 562
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1073297",
+    "jeu": "cod",
+    "equipe": "gm-cod-la",
+    "date": "2024-12-13T20:04:37Z",
+    "evenement": "ps-s8243",
+    "adversaire": {
+      "nom": "Los Angeles Thieves",
+      "idSource": "128027"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      1,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 723
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 634
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 935
+      },
+      {
+        "numero": 4,
+        "gagnant": "adv",
+        "duree": 729
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "ps-1073302",
+    "jeu": "cod",
+    "equipe": "gm-cod-la",
+    "date": "2024-12-14T21:12:32Z",
+    "evenement": "ps-s8243",
+    "adversaire": {
+      "nom": "OpTic Texas",
+      "idSource": "130157"
+    },
+    "bestOf": 5,
+    "etat": "termine",
+    "score": [
+      2,
+      3
+    ],
+    "games": [
+      {
+        "numero": 1,
+        "gagnant": "adv",
+        "duree": 697
+      },
+      {
+        "numero": 2,
+        "gagnant": "adv",
+        "duree": 1201
+      },
+      {
+        "numero": 3,
+        "gagnant": "gm",
+        "duree": 1020
+      },
+      {
+        "numero": 4,
+        "gagnant": "gm",
+        "duree": 1172
+      },
+      {
+        "numero": 5,
+        "gagnant": "adv",
+        "duree": 777
+      }
+    ],
+    "verification": "une-source",
+    "sources": [
+      {
+        "nom": "PandaScore",
+        "url": "https://pandascore.co/",
+        "lu": "2026-12-19"
+      }
+    ]
+  }
+]
