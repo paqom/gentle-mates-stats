@@ -1,0 +1,54 @@
+# Robot : toutes les 30 min, lit les résultats (PandaScore, Leaguepedia) et enregistre
+# les nouveaux matchs dans data/. Il ne travaille vraiment qu'autour des matchs et la nuit
+# (robot/fenetre.ts). Vercel republie le site à chaque enregistrement.
+name: Robot
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: robot
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Lire les sources
+        run: npm run robot
+        env:
+          PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
+      - name: Vérifier puis enregistrer les nouveaux résultats
+        run: |
+          if [ -z "$(git status --porcelain -- data/)" ]; then echo "Rien de nouveau."; exit 0; fi
+          npm test
+          npm run build
+          git config user.name "gm-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "Robot : nouveaux résultats"
+          git push
+      - name: Ticket quand quelque chose est à regarder à la main
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s robot-journal.txt ]; then exit 0; fi
+          gh label create robot --color EC81F2 --description "Signalé par le robot" 2>/dev/null || true
+          num=$(gh issue list --label robot --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then gh issue comment "$num" --body-file robot-journal.txt
+          else gh issue create --title "Robot : résultats à regarder" --label robot --body-file robot-journal.txt; fi
