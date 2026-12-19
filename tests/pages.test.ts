@@ -47,7 +47,7 @@ test('un nom piégé reste du texte', () => {
 
 test('match : maps, scores, joueurs, persos et sources', () => {
 	const html = page('matchs/ps-3');
-	for (const t of ['Ascent', 'Bind', '13', 'Jett', 'href="/joueurs/alpha/"', 'href="https://pandascore.co/"', '1 source']) assert.ok(html.includes(t), t);
+	for (const t of ['Ascent', 'Bind', '13', 'Jett', 'href="/joueurs/alpha/"', 'PandaScore', '1 source']) assert.ok(html.includes(t), t);
 });
 
 test('match sans stats détaillées : mention « bientôt »', () => {
@@ -77,4 +77,8 @@ test('pages « Plus »', () => {
 	assert.match(page('plus/gains'), /bientôt|Gains/);
 	assert.match(page('plus'), /href="\/plus\/records\/"/);
 	assert.match(page('comparer'), /data-comparateur/);
+});
+
+test('PandaScore cité sans lien (conditions d’utilisation)', () => {
+	assert.doesNotMatch(page('matchs/ps-3'), /href="https:\/\/[^"]*pandascore\.co/);
 });

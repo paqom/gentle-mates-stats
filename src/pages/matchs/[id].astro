@@ -85,7 +85,11 @@ const lignes = (ps: Participation[] | undefined) => ps ?? [];
 	<h2>Sources</h2>
 	<ul>
 		{m.sources.map((s) => (
-			<li><a href={s.url} rel="noopener noreferrer nofollow" target="_blank">{s.nom}</a> <span class="discret">(lu le {s.lu.split('-').reverse().join('/')})</span></li>
+			<li>
+				{/* Les conditions de PandaScore interdisent de renvoyer vers leur site : nom sans lien. */}
+				{new URL(s.url).hostname.endsWith('pandascore.co') ? s.nom : <a href={s.url} rel="noopener noreferrer nofollow" target="_blank">{s.nom}</a>}
+				<span class="discret">(lu le {s.lu.split('-').reverse().join('/')})</span>
+			</li>
 		))}
 	</ul>
 </Base>

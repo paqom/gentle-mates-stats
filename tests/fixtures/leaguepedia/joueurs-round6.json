@@ -1,0 +1,304 @@
+{
+ "cargoquery": [
+  {
+   "title": {
+    "Link": "Comp",
+    "Team": "Gentle Mates",
+    "Champion": "Jinx",
+    "Kills": "11",
+    "Deaths": "2",
+    "Assists": "7",
+    "CS": "241",
+    "Gold": "15468",
+    "DamageToChampions": "25276",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_2",
+    "Role": "Bot"
+   }
+  },
+  {
+   "title": {
+    "Link": "Comp",
+    "Team": "Gentle Mates",
+    "Champion": "Tristana",
+    "Kills": "8",
+    "Deaths": "2",
+    "Assists": "12",
+    "CS": "306",
+    "Gold": "17622",
+    "DamageToChampions": "29619",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_1",
+    "Role": "Bot"
+   }
+  },
+  {
+   "title": {
+    "Link": "Eika",
+    "Team": "Gentle Mates",
+    "Champion": "Syndra",
+    "Kills": "1",
+    "Deaths": "3",
+    "Assists": "11",
+    "CS": "221",
+    "Gold": "11520",
+    "DamageToChampions": "16158",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_2",
+    "Role": "Mid"
+   }
+  },
+  {
+   "title": {
+    "Link": "Eika",
+    "Team": "Gentle Mates",
+    "Champion": "Taliyah",
+    "Kills": "2",
+    "Deaths": "2",
+    "Assists": "13",
+    "CS": "253",
+    "Gold": "12655",
+    "DamageToChampions": "19239",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_1",
+    "Role": "Mid"
+   }
+  },
+  {
+   "title": {
+    "Link": "Empyros",
+    "Team": "Gentle Mates",
+    "Champion": "K'Sante",
+    "Kills": "6",
+    "Deaths": "1",
+    "Assists": "8",
+    "CS": "227",
+    "Gold": "12860",
+    "DamageToChampions": "13771",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_1",
+    "Role": "Top"
+   }
+  },
+  {
+   "title": {
+    "Link": "Empyros",
+    "Team": "Gentle Mates",
+    "Champion": "Rumble",
+    "Kills": "7",
+    "Deaths": "2",
+    "Assists": "13",
+    "CS": "223",
+    "Gold": "12926",
+    "DamageToChampions": "22920",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_2",
+    "Role": "Top"
+   }
+  },
+  {
+   "title": {
+    "Link": "Erdote",
+    "Team": "Gentle Mates",
+    "Champion": "Leona",
+    "Kills": "1",
+    "Deaths": "5",
+    "Assists": "12",
+    "CS": "28",
+    "Gold": "8417",
+    "DamageToChampions": "4879",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_1",
+    "Role": "Support"
+   }
+  },
+  {
+   "title": {
+    "Link": "Erdote",
+    "Team": "Gentle Mates",
+    "Champion": "Nautilus",
+    "Kills": "3",
+    "Deaths": "6",
+    "Assists": "15",
+    "CS": "32",
+    "Gold": "8307",
+    "DamageToChampions": "8201",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_2",
+    "Role": "Support"
+   }
+  },
+  {
+   "title": {
+    "Link": "frajgo",
+    "Team": "StormMedia Fajnie Mieć Skład",
+    "Champion": "Aurora",
+    "Kills": "3",
+    "Deaths": "3",
+    "Assists": "2",
+    "CS": "300",
+    "Gold": "12884",
+    "DamageToChampions": "27144",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_1",
+    "Role": "Top"
+   }
+  },
+  {
+   "title": {
+    "Link": "frajgo",
+    "Team": "StormMedia Fajnie Mieć Skład",
+    "Champion": "Ryze",
+    "Kills": "0",
+    "Deaths": "7",
+    "Assists": "7",
+    "CS": "232",
+    "Gold": "10366",
+    "DamageToChampions": "13838",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_2",
+    "Role": "Top"
+   }
+  },
+  {
+   "title": {
+    "Link": "minemaciek",
+    "Team": "StormMedia Fajnie Mieć Skład",
+    "Champion": "Alistar",
+    "Kills": "1",
+    "Deaths": "8",
+    "Assists": "9",
+    "CS": "32",
+    "Gold": "7936",
+    "DamageToChampions": "7064",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_1",
+    "Role": "Support"
+   }
+  },
+  {
+   "title": {
+    "Link": "minemaciek",
+    "Team": "StormMedia Fajnie Mieć Skład",
+    "Champion": "Bard",
+    "Kills": "1",
+    "Deaths": "11",
+    "Assists": "9",
+    "CS": "22",
+    "Gold": "6935",
+    "DamageToChampions": "8062",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_2",
+    "Role": "Support"
+   }
+  },
+  {
+   "title": {
+    "Link": "Mrozku",
+    "Team": "StormMedia Fajnie Mieć Skład",
+    "Champion": "Akali",
+    "Kills": "6",
+    "Deaths": "7",
+    "Assists": "4",
+    "CS": "191",
+    "Gold": "12203",
+    "DamageToChampions": "12505",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_2",
+    "Role": "Mid"
+   }
+  },
+  {
+   "title": {
+    "Link": "Mrozku",
+    "Team": "StormMedia Fajnie Mieć Skład",
+    "Champion": "Zed",
+    "Kills": "2",
+    "Deaths": "5",
+    "Assists": "6",
+    "CS": "232",
+    "Gold": "10808",
+    "DamageToChampions": "22839",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_1",
+    "Role": "Mid"
+   }
+  },
+  {
+   "title": {
+    "Link": "Rybson",
+    "Team": "StormMedia Fajnie Mieć Skład",
+    "Champion": "Ivern",
+    "Kills": "0",
+    "Deaths": "3",
+    "Assists": "10",
+    "CS": "154",
+    "Gold": "9612",
+    "DamageToChampions": "10122",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_1",
+    "Role": "Jungle"
+   }
+  },
+  {
+   "title": {
+    "Link": "Rybson",
+    "Team": "StormMedia Fajnie Mieć Skład",
+    "Champion": "Jarvan IV",
+    "Kills": "3",
+    "Deaths": "6",
+    "Assists": "8",
+    "CS": "161",
+    "Gold": "10460",
+    "DamageToChampions": "9580",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_2",
+    "Role": "Jungle"
+   }
+  },
+  {
+   "title": {
+    "Link": "zamulek",
+    "Team": "StormMedia Fajnie Mieć Skład",
+    "Champion": "Kai'Sa",
+    "Kills": "6",
+    "Deaths": "3",
+    "Assists": "3",
+    "CS": "277",
+    "Gold": "14695",
+    "DamageToChampions": "25833",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_1",
+    "Role": "Bot"
+   }
+  },
+  {
+   "title": {
+    "Link": "zamulek",
+    "Team": "StormMedia Fajnie Mieć Skład",
+    "Champion": "Yunara",
+    "Kills": "5",
+    "Deaths": "5",
+    "Assists": "6",
+    "CS": "222",
+    "Gold": "11632",
+    "DamageToChampions": "20976",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_2",
+    "Role": "Bot"
+   }
+  },
+  {
+   "title": {
+    "Link": "Zicssi",
+    "Team": "Gentle Mates",
+    "Champion": "Qiyana",
+    "Kills": "14",
+    "Deaths": "2",
+    "Assists": "5",
+    "CS": "226",
+    "Gold": "15786",
+    "DamageToChampions": "26901",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_2",
+    "Role": "Jungle"
+   }
+  },
+  {
+   "title": {
+    "Link": "Zicssi",
+    "Team": "Gentle Mates",
+    "Champion": "Wukong",
+    "Kills": "5",
+    "Deaths": "2",
+    "Assists": "13",
+    "CS": "234",
+    "Gold": "13658",
+    "DamageToChampions": "19888",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_1",
+    "Role": "Jungle"
+   }
+  }
+ ]
+}

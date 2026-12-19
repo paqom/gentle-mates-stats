@@ -1,0 +1,38 @@
+{
+ "cargoquery": [
+  {
+   "title": {
+    "Team1": "StormMedia Fajnie Mieć Skład",
+    "Team2": "Gentle Mates",
+    "WinTeam": "Gentle Mates",
+    "DateTime UTC": "2025-10-07 15:47:00",
+    "Tournament": "EM 2025 Summer Main Event",
+    "N GameInMatch": "2",
+    "MatchId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_2",
+    "Gamelength Number": "28.016666666667",
+    "Team1Score": "0",
+    "Team2Score": "2",
+    "OverviewPage": "EMEA Masters/2025 Season/Summer Main Event",
+    "DateTime UTC__precision": "0"
+   }
+  },
+  {
+   "title": {
+    "Team1": "Gentle Mates",
+    "Team2": "StormMedia Fajnie Mieć Skład",
+    "WinTeam": "Gentle Mates",
+    "DateTime UTC": "2025-10-07 14:53:00",
+    "Tournament": "EM 2025 Summer Main Event",
+    "N GameInMatch": "1",
+    "MatchId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7",
+    "GameId": "EMEA Masters/2025 Season/Summer Main Event_Round 6_7_1",
+    "Gamelength Number": "32.466666666667",
+    "Team1Score": "1",
+    "Team2Score": "0",
+    "OverviewPage": "EMEA Masters/2025 Season/Summer Main Event",
+    "DateTime UTC__precision": "0"
+   }
+  }
+ ]
+}
