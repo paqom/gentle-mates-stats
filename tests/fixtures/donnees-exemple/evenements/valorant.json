@@ -1,0 +1,4 @@
+[
+	{ "id": "val-ligue-2025", "jeu": "valorant", "nom": "Ligue Test 2025", "debut": "2025-03-01", "fin": "2025-05-01", "niveau": "regional" },
+	{ "id": "val-masters-2025", "jeu": "valorant", "nom": "Masters Test 2025", "debut": "2025-06-01", "fin": "2025-06-15", "niveau": "autre" }
+]

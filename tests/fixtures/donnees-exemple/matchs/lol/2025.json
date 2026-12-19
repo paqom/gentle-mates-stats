@@ -1,0 +1,45 @@
+[
+	{
+		"id": "ps-10",
+		"jeu": "lol",
+		"equipe": "gm-lol",
+		"date": "2025-02-05T18:00:00Z",
+		"evenement": "lol-ligue-2025",
+		"adversaire": {
+			"nom": "Équipe LoL",
+			"idSource": "70"
+		},
+		"bestOf": 1,
+		"etat": "termine",
+		"score": [
+			1,
+			0
+		],
+		"games": [
+			{
+				"numero": 1,
+				"gagnant": "gm",
+				"gm": [
+					{
+						"joueur": "bravo",
+						"perso": "Ahri",
+						"stats": {
+							"kills": 5,
+							"morts": 1,
+							"assists": 7,
+							"kda": 12
+						}
+					}
+				]
+			}
+		],
+		"verification": "verifie",
+		"sources": [
+			{
+				"nom": "PandaScore",
+				"url": "https://pandascore.co/",
+				"lu": "2026-12-19"
+			}
+		]
+	}
+]

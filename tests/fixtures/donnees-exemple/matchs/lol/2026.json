@@ -1,0 +1,23 @@
+[
+	{
+		"id": "ps-11",
+		"jeu": "lol",
+		"equipe": "gm-lol",
+		"date": "2026-01-20T18:00:00Z",
+		"evenement": "lol-ligue-2025",
+		"adversaire": {
+			"nom": "Équipe Future"
+		},
+		"bestOf": 1,
+		"etat": "a-venir",
+		"games": [],
+		"verification": "une-source",
+		"sources": [
+			{
+				"nom": "PandaScore",
+				"url": "https://pandascore.co/",
+				"lu": "2026-12-19"
+			}
+		]
+	}
+]

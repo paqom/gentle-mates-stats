@@ -1,0 +1,4 @@
+[
+	{ "id": "gm-val", "jeu": "valorant", "nom": "Gentle Mates", "debut": "2024-01-01", "ids": { "pandascore": 1 } },
+	{ "id": "gm-lol", "jeu": "lol", "nom": "Gentle Mates", "debut": "2025-01-01", "ids": { "pandascore": 2, "leaguepedia": "Gentle Mates" } }
+]
