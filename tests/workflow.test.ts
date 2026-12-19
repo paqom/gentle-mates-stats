@@ -38,3 +38,9 @@ test('vérification sur chaque envoi : droits en lecture seule', () => {
 	assert.match(y, /npm test/);
 	assert.ok(existsSync('.github/dependabot.yml'));
 });
+
+test('aucun doublon iCloud (« fichier 2.ext ») dans le dépôt', async () => {
+	const { execFileSync } = await import('node:child_process');
+	const suivis = execFileSync('git', ['ls-files'], { encoding: 'utf8' }).split('\n');
+	assert.deepEqual(suivis.filter((f) => /(^|\/)[^/]* \d+(\.[^/.]+)?$/.test(f)), []);
+});
