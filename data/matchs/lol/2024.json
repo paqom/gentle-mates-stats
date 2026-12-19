@@ -22,7 +22,7 @@
         "duree": 2312,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Varus",
             "stats": {
               "kills": 5,
@@ -35,7 +35,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Kog'Maw",
             "stats": {
               "kills": 12,
@@ -61,7 +61,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Sion",
             "stats": {
               "kills": 3,
@@ -74,7 +74,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Trundle",
             "stats": {
               "kills": 1,
@@ -193,7 +193,7 @@
         "duree": 2302,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Ashe",
             "stats": {
               "kills": 0,
@@ -206,7 +206,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 1,
@@ -232,7 +232,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Shen",
             "stats": {
               "kills": 4,
@@ -245,7 +245,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 3,
@@ -364,7 +364,7 @@
         "duree": 1997,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Lucian",
             "stats": {
               "kills": 4,
@@ -377,7 +377,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Corki",
             "stats": {
               "kills": 5,
@@ -403,7 +403,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "K'Sante",
             "stats": {
               "kills": 3,
@@ -416,7 +416,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Rell",
             "stats": {
               "kills": 2,
@@ -535,7 +535,7 @@
         "duree": 2112,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Miss Fortune",
             "stats": {
               "kills": 12,
@@ -548,7 +548,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Tristana",
             "stats": {
               "kills": 8,
@@ -574,7 +574,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Gwen",
             "stats": {
               "kills": 6,
@@ -587,7 +587,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Maokai",
             "stats": {
               "kills": 3,
@@ -706,7 +706,7 @@
         "duree": 2081,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Kalista",
             "stats": {
               "kills": 4,
@@ -719,7 +719,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Tristana",
             "stats": {
               "kills": 3,
@@ -745,7 +745,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Karma",
             "stats": {
               "kills": 1,
@@ -758,7 +758,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Maokai",
             "stats": {
               "kills": 0,
@@ -877,7 +877,7 @@
         "duree": 1520,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Aphelios",
             "stats": {
               "kills": 2,
@@ -890,7 +890,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 0,
@@ -916,7 +916,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "K'Sante",
             "stats": {
               "kills": 0,
@@ -929,7 +929,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Wukong",
             "stats": {
               "kills": 1,
@@ -1048,7 +1048,7 @@
         "duree": 1777,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Kalista",
             "stats": {
               "kills": 5,
@@ -1061,7 +1061,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Hwei",
             "stats": {
               "kills": 5,
@@ -1087,7 +1087,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Sion",
             "stats": {
               "kills": 4,
@@ -1100,7 +1100,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -1219,7 +1219,7 @@
         "duree": 1895,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Varus",
             "stats": {
               "kills": 8,
@@ -1232,7 +1232,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Hwei",
             "stats": {
               "kills": 5,
@@ -1258,7 +1258,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Fiora",
             "stats": {
               "kills": 2,
@@ -1271,7 +1271,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Rell",
             "stats": {
               "kills": 2,
@@ -1390,7 +1390,7 @@
         "duree": 2350,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Jhin",
             "stats": {
               "kills": 4,
@@ -1403,7 +1403,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 1,
@@ -1429,7 +1429,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Yasuo",
             "stats": {
               "kills": 6,
@@ -1442,7 +1442,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -1561,7 +1561,7 @@
         "duree": 2677,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Senna",
             "stats": {
               "kills": 13,
@@ -1574,7 +1574,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 6,
@@ -1600,7 +1600,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Twisted Fate",
             "stats": {
               "kills": 5,
@@ -1613,7 +1613,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -1732,7 +1732,7 @@
         "duree": 2258,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Aphelios",
             "stats": {
               "kills": 5,
@@ -1745,7 +1745,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Hwei",
             "stats": {
               "kills": 1,
@@ -1771,7 +1771,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Poppy",
             "stats": {
               "kills": 0,
@@ -1784,7 +1784,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Sejuani",
             "stats": {
               "kills": 2,
@@ -1903,7 +1903,7 @@
         "duree": 1483,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Senna",
             "stats": {
               "kills": 1,
@@ -1916,7 +1916,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 2,
@@ -1942,7 +1942,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "K'Sante",
             "stats": {
               "kills": 0,
@@ -1955,7 +1955,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Rell",
             "stats": {
               "kills": 2,
@@ -2074,7 +2074,7 @@
         "duree": 2208,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Varus",
             "stats": {
               "kills": 5,
@@ -2087,7 +2087,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 4,
@@ -2113,7 +2113,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Sion",
             "stats": {
               "kills": 2,
@@ -2126,7 +2126,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Lee Sin",
             "stats": {
               "kills": 2,
@@ -2245,7 +2245,7 @@
         "duree": 2393,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Smolder",
             "stats": {
               "kills": 2,
@@ -2258,7 +2258,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Hwei",
             "stats": {
               "kills": 2,
@@ -2284,7 +2284,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Rumble",
             "stats": {
               "kills": 4,
@@ -2297,7 +2297,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Vi",
             "stats": {
               "kills": 0,
@@ -2416,7 +2416,7 @@
         "duree": 2014,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Zeri",
             "stats": {
               "kills": 2,
@@ -2429,7 +2429,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 2,
@@ -2455,7 +2455,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Twisted Fate",
             "stats": {
               "kills": 4,
@@ -2468,7 +2468,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Maokai",
             "stats": {
               "kills": 0,
@@ -2587,7 +2587,7 @@
         "duree": 1865,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Xayah",
             "stats": {
               "kills": 3,
@@ -2600,7 +2600,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Tristana",
             "stats": {
               "kills": 4,
@@ -2626,7 +2626,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Gragas",
             "stats": {
               "kills": 2,
@@ -2639,7 +2639,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Maokai",
             "stats": {
               "kills": 1,
@@ -2758,7 +2758,7 @@
         "duree": 1715,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Smolder",
             "stats": {
               "kills": 1,
@@ -2771,7 +2771,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 2,
@@ -2797,7 +2797,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Aatrox",
             "stats": {
               "kills": 1,
@@ -2810,7 +2810,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Trundle",
             "stats": {
               "kills": 1,
@@ -2929,7 +2929,7 @@
         "duree": 1782,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Xayah",
             "stats": {
               "kills": 8,
@@ -2942,7 +2942,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Tristana",
             "stats": {
               "kills": 8,
@@ -2968,7 +2968,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Rumble",
             "stats": {
               "kills": 2,
@@ -2981,7 +2981,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Maokai",
             "stats": {
               "kills": 4,
@@ -3100,7 +3100,7 @@
         "duree": 1848,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Smolder",
             "stats": {
               "kills": 3,
@@ -3113,7 +3113,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Cassiopeia",
             "stats": {
               "kills": 2,
@@ -3139,7 +3139,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Fiora",
             "stats": {
               "kills": 4,
@@ -3152,7 +3152,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Volibear",
             "stats": {
               "kills": 0,
@@ -3239,7 +3239,7 @@
         "duree": 2344,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Jinx",
             "stats": {
               "kills": 7,
@@ -3252,7 +3252,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Tristana",
             "stats": {
               "kills": 7,
@@ -3278,7 +3278,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Rumble",
             "stats": {
               "kills": 4,
@@ -3291,7 +3291,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -3378,7 +3378,7 @@
         "duree": 2392,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Zeri",
             "stats": {
               "kills": 11,
@@ -3391,7 +3391,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Karma",
             "stats": {
               "kills": 15,
@@ -3417,7 +3417,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Jax",
             "stats": {
               "kills": 4,
@@ -3430,7 +3430,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Volibear",
             "stats": {
               "kills": 3,
@@ -3517,7 +3517,7 @@
         "duree": 2533,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Smolder",
             "stats": {
               "kills": 18,
@@ -3530,7 +3530,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 7,
@@ -3556,7 +3556,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Twisted Fate",
             "stats": {
               "kills": 2,
@@ -3569,7 +3569,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Volibear",
             "stats": {
               "kills": 1,
@@ -3688,7 +3688,7 @@
         "duree": 2444,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Zeri",
             "stats": {
               "kills": 6,
@@ -3701,7 +3701,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Karma",
             "stats": {
               "kills": 1,
@@ -3727,7 +3727,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Renekton",
             "stats": {
               "kills": 3,
@@ -3740,7 +3740,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Vi",
             "stats": {
               "kills": 1,
@@ -3827,7 +3827,7 @@
         "duree": 2140,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Varus",
             "stats": {
               "kills": 11,
@@ -3840,7 +3840,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 2,
@@ -3866,7 +3866,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Gnar",
             "stats": {
               "kills": 6,
@@ -3879,7 +3879,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Volibear",
             "stats": {
               "kills": 0,
@@ -3966,7 +3966,7 @@
         "duree": 1522,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Jinx",
             "stats": {
               "kills": 9,
@@ -3979,7 +3979,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 10,
@@ -4005,7 +4005,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Yone",
             "stats": {
               "kills": 2,
@@ -4018,7 +4018,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 5,
@@ -4137,7 +4137,7 @@
         "duree": 1804,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Kai'Sa",
             "stats": {
               "kills": 5,
@@ -4150,7 +4150,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Tristana",
             "stats": {
               "kills": 8,
@@ -4176,7 +4176,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Rumble",
             "stats": {
               "kills": 4,
@@ -4189,7 +4189,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Maokai",
             "stats": {
               "kills": 1,
@@ -4276,7 +4276,7 @@
         "duree": 1833,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Varus",
             "stats": {
               "kills": 1,
@@ -4289,7 +4289,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Hwei",
             "stats": {
               "kills": 2,
@@ -4315,7 +4315,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "K'Sante",
             "stats": {
               "kills": 1,
@@ -4328,7 +4328,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Volibear",
             "stats": {
               "kills": 0,
@@ -4415,7 +4415,7 @@
         "duree": 1822,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Jinx",
             "stats": {
               "kills": 1,
@@ -4428,7 +4428,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Karma",
             "stats": {
               "kills": 1,
@@ -4454,7 +4454,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Aatrox",
             "stats": {
               "kills": 1,
@@ -4467,7 +4467,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Volibear",
             "stats": {
               "kills": 1,
@@ -4554,7 +4554,7 @@
         "duree": 1873,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Zeri",
             "stats": {
               "kills": 3,
@@ -4567,7 +4567,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Tristana",
             "stats": {
               "kills": 1,
@@ -4593,7 +4593,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Rumble",
             "stats": {
               "kills": 2,
@@ -4606,7 +4606,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 0,
@@ -4917,7 +4917,7 @@
         "duree": 2048,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Xayah",
             "stats": {
               "kills": 9,
@@ -4930,7 +4930,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 5,
@@ -4956,7 +4956,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Renekton",
             "stats": {
               "kills": 4,
@@ -4969,7 +4969,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Sejuani",
             "stats": {
               "kills": 2,
@@ -5056,7 +5056,7 @@
         "duree": 2185,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Aphelios",
             "stats": {
               "kills": 5,
@@ -5069,7 +5069,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Aurelion Sol",
             "stats": {
               "kills": 6,
@@ -5095,7 +5095,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Sion",
             "stats": {
               "kills": 0,
@@ -5108,7 +5108,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Sejuani",
             "stats": {
               "kills": 0,
@@ -5195,7 +5195,7 @@
         "duree": 1942,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Zeri",
             "stats": {
               "kills": 7,
@@ -5208,7 +5208,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 2,
@@ -5234,7 +5234,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Twisted Fate",
             "stats": {
               "kills": 3,
@@ -5247,7 +5247,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Maokai",
             "stats": {
               "kills": 2,
@@ -5558,7 +5558,7 @@
         "duree": 1658,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Senna",
             "stats": {
               "kills": 6,
@@ -5584,7 +5584,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Aurelion Sol",
             "stats": {
               "kills": 6,
@@ -5597,7 +5597,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "K'Sante",
             "stats": {
               "kills": 3,
@@ -5610,7 +5610,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Jarvan IV",
             "stats": {
               "kills": 4,
@@ -5729,7 +5729,7 @@
         "duree": 2600,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Jinx",
             "stats": {
               "kills": 6,
@@ -5755,7 +5755,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Taliyah",
             "stats": {
               "kills": 3,
@@ -5768,7 +5768,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "K'Sante",
             "stats": {
               "kills": 1,
@@ -5781,7 +5781,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Poppy",
             "stats": {
               "kills": 2,
@@ -5900,7 +5900,7 @@
         "duree": 1647,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Lucian",
             "stats": {
               "kills": 5,
@@ -5926,7 +5926,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Corki",
             "stats": {
               "kills": 1,
@@ -5939,7 +5939,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Twisted Fate",
             "stats": {
               "kills": 0,
@@ -5952,7 +5952,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Maokai",
             "stats": {
               "kills": 1,
@@ -6071,7 +6071,7 @@
         "duree": 1723,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Lucian",
             "stats": {
               "kills": 2,
@@ -6097,7 +6097,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Sylas",
             "stats": {
               "kills": 3,
@@ -6110,7 +6110,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Rumble",
             "stats": {
               "kills": 0,
@@ -6123,7 +6123,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Vi",
             "stats": {
               "kills": 4,
@@ -6242,7 +6242,7 @@
         "duree": 1539,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Jinx",
             "stats": {
               "kills": 6,
@@ -6268,7 +6268,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Aurelion Sol",
             "stats": {
               "kills": 5,
@@ -6281,7 +6281,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Zac",
             "stats": {
               "kills": 3,
@@ -6294,7 +6294,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Vi",
             "stats": {
               "kills": 1,
@@ -6413,7 +6413,7 @@
         "duree": 2257,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Varus",
             "stats": {
               "kills": 3,
@@ -6439,7 +6439,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Corki",
             "stats": {
               "kills": 8,
@@ -6452,7 +6452,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Gragas",
             "stats": {
               "kills": 1,
@@ -6465,7 +6465,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Sejuani",
             "stats": {
               "kills": 4,
@@ -6584,7 +6584,7 @@
         "duree": 2018,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Jinx",
             "stats": {
               "kills": 2,
@@ -6610,7 +6610,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Hwei",
             "stats": {
               "kills": 1,
@@ -6623,7 +6623,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Gragas",
             "stats": {
               "kills": 1,
@@ -6636,7 +6636,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Vi",
             "stats": {
               "kills": 3,
@@ -6755,7 +6755,7 @@
         "duree": 1349,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Corki",
             "stats": {
               "kills": 2,
@@ -6781,7 +6781,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Hwei",
             "stats": {
               "kills": 11,
@@ -6794,7 +6794,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Sejuani",
             "stats": {
               "kills": 6,
@@ -6807,7 +6807,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Viego",
             "stats": {
               "kills": 5,
@@ -6926,7 +6926,7 @@
         "duree": 1673,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Jhin",
             "stats": {
               "kills": 3,
@@ -6952,7 +6952,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Corki",
             "stats": {
               "kills": 4,
@@ -6965,7 +6965,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Ornn",
             "stats": {
               "kills": 0,
@@ -6978,7 +6978,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Ivern",
             "stats": {
               "kills": 2,
@@ -7097,7 +7097,7 @@
         "duree": 2223,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Varus",
             "stats": {
               "kills": 3,
@@ -7123,7 +7123,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Yone",
             "stats": {
               "kills": 7,
@@ -7136,7 +7136,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Gragas",
             "stats": {
               "kills": 0,
@@ -7149,7 +7149,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Sejuani",
             "stats": {
               "kills": 2,
@@ -7268,7 +7268,7 @@
         "duree": 1752,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Jinx",
             "stats": {
               "kills": 3,
@@ -7294,7 +7294,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Hwei",
             "stats": {
               "kills": 0,
@@ -7307,7 +7307,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "K'Sante",
             "stats": {
               "kills": 0,
@@ -7320,7 +7320,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Vi",
             "stats": {
               "kills": 0,
@@ -7439,7 +7439,7 @@
         "duree": 1879,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Ezreal",
             "stats": {
               "kills": 0,
@@ -7465,7 +7465,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Tristana",
             "stats": {
               "kills": 3,
@@ -7478,7 +7478,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Skarner",
             "stats": {
               "kills": 0,
@@ -7491,7 +7491,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Sejuani",
             "stats": {
               "kills": 0,
@@ -7610,7 +7610,7 @@
         "duree": 1800,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Jinx",
             "stats": {
               "kills": 0,
@@ -7636,7 +7636,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Azir",
             "stats": {
               "kills": 4,
@@ -7649,7 +7649,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Sejuani",
             "stats": {
               "kills": 1,
@@ -7662,7 +7662,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Vi",
             "stats": {
               "kills": 1,
@@ -7781,7 +7781,7 @@
         "duree": 2042,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Zeri",
             "stats": {
               "kills": 4,
@@ -7807,7 +7807,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Tristana",
             "stats": {
               "kills": 6,
@@ -7820,7 +7820,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Gnar",
             "stats": {
               "kills": 0,
@@ -7833,7 +7833,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Zyra",
             "stats": {
               "kills": 2,
@@ -7952,7 +7952,7 @@
         "duree": 1971,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Kai'Sa",
             "stats": {
               "kills": 4,
@@ -7978,7 +7978,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Corki",
             "stats": {
               "kills": 0,
@@ -7991,7 +7991,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Renekton",
             "stats": {
               "kills": 2,
@@ -8004,7 +8004,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Zyra",
             "stats": {
               "kills": 1,
@@ -8123,7 +8123,7 @@
         "duree": 1899,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Miss Fortune",
             "stats": {
               "kills": 5,
@@ -8149,7 +8149,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Kai'Sa",
             "stats": {
               "kills": 8,
@@ -8162,7 +8162,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Gnar",
             "stats": {
               "kills": 2,
@@ -8175,7 +8175,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 5,
@@ -8294,7 +8294,7 @@
         "duree": 1623,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Kai'Sa",
             "stats": {
               "kills": 4,
@@ -8320,7 +8320,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Aurelion Sol",
             "stats": {
               "kills": 1,
@@ -8333,7 +8333,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "K'Sante",
             "stats": {
               "kills": 1,
@@ -8346,7 +8346,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Maokai",
             "stats": {
               "kills": 1,
@@ -8465,7 +8465,7 @@
         "duree": 1774,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Miss Fortune",
             "stats": {
               "kills": 4,
@@ -8491,7 +8491,7 @@
             }
           },
           {
-            "joueur": "Mireu",
+            "joueur": "mireu",
             "perso": "Yone",
             "stats": {
               "kills": 5,
@@ -8504,7 +8504,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Renekton",
             "stats": {
               "kills": 2,
@@ -8517,7 +8517,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Sejuani",
             "stats": {
               "kills": 2,
@@ -8636,7 +8636,7 @@
         "duree": 2181,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Ziggs",
             "stats": {
               "kills": 8,
@@ -8649,7 +8649,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Cassiopeia",
             "stats": {
               "kills": 8,
@@ -8675,7 +8675,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Renekton",
             "stats": {
               "kills": 7,
@@ -8688,7 +8688,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Skarner",
             "stats": {
               "kills": 7,
@@ -8775,7 +8775,7 @@
         "duree": 1789,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Ashe",
             "stats": {
               "kills": 8,
@@ -8788,7 +8788,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 9,
@@ -8814,7 +8814,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Gnar",
             "stats": {
               "kills": 7,
@@ -8827,7 +8827,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Nocturne",
             "stats": {
               "kills": 8,
@@ -8914,7 +8914,7 @@
         "duree": 1883,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Miss Fortune",
             "stats": {
               "kills": 9,
@@ -8927,7 +8927,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Xerath",
             "stats": {
               "kills": 10,
@@ -8953,7 +8953,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Kennen",
             "stats": {
               "kills": 1,
@@ -8966,7 +8966,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Vi",
             "stats": {
               "kills": 13,
@@ -9085,7 +9085,7 @@
         "duree": 1483,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Miss Fortune",
             "stats": {
               "kills": 0,
@@ -9098,7 +9098,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Varus",
             "stats": {
               "kills": 2,
@@ -9124,7 +9124,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Cassiopeia",
             "stats": {
               "kills": 1,
@@ -9137,7 +9137,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Maokai",
             "stats": {
               "kills": 0,
@@ -9224,7 +9224,7 @@
         "duree": 1913,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Ziggs",
             "stats": {
               "kills": 8,
@@ -9237,7 +9237,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 0,
@@ -9263,7 +9263,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Renekton",
             "stats": {
               "kills": 1,
@@ -9276,7 +9276,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Viego",
             "stats": {
               "kills": 6,
@@ -9363,7 +9363,7 @@
         "duree": 1408,
         "gm": [
           {
-            "joueur": "BAO (Jeong Hyeon-woo)",
+            "joueur": "bao",
             "perso": "Hwei",
             "stats": {
               "kills": 4,
@@ -9376,7 +9376,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Yone",
             "stats": {
               "kills": 2,
@@ -9402,7 +9402,7 @@
             }
           },
           {
-            "joueur": "Ragner",
+            "joueur": "ragner",
             "perso": "Gangplank",
             "stats": {
               "kills": 4,
@@ -9415,7 +9415,7 @@
             }
           },
           {
-            "joueur": "White (Aslan Panglose)",
+            "joueur": "white",
             "perso": "Sejuani",
             "stats": {
               "kills": 0,

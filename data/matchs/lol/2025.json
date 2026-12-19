@@ -22,7 +22,7 @@
         "duree": 2605,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Caitlyn",
             "stats": {
               "kills": 6,
@@ -35,7 +35,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 2,
@@ -48,7 +48,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 9,
@@ -61,7 +61,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 0,
@@ -74,7 +74,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Vi",
             "stats": {
               "kills": 2,
@@ -193,7 +193,7 @@
         "duree": 2726,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 3,
@@ -206,7 +206,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 2,
@@ -219,7 +219,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 0,
@@ -232,7 +232,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 1,
@@ -245,7 +245,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 2,
@@ -364,7 +364,7 @@
         "duree": 2364,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Caitlyn",
             "stats": {
               "kills": 8,
@@ -377,7 +377,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Hwei",
             "stats": {
               "kills": 3,
@@ -390,7 +390,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "K'Sante",
             "stats": {
               "kills": 0,
@@ -403,7 +403,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 0,
@@ -416,7 +416,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Vi",
             "stats": {
               "kills": 1,
@@ -535,7 +535,7 @@
         "duree": 2303,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 12,
@@ -548,7 +548,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Xerath",
             "stats": {
               "kills": 5,
@@ -561,7 +561,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 3,
@@ -574,7 +574,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 1,
@@ -587,7 +587,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Sejuani",
             "stats": {
               "kills": 2,
@@ -706,7 +706,7 @@
         "duree": 1936,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Sivir",
             "stats": {
               "kills": 2,
@@ -719,7 +719,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 5,
@@ -732,7 +732,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 7,
@@ -745,7 +745,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Leona",
             "stats": {
               "kills": 1,
@@ -758,7 +758,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Maokai",
             "stats": {
               "kills": 2,
@@ -845,7 +845,7 @@
         "duree": 2308,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Jhin",
             "stats": {
               "kills": 0,
@@ -858,7 +858,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Jayce",
             "stats": {
               "kills": 0,
@@ -871,7 +871,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ornn",
             "stats": {
               "kills": 1,
@@ -884,7 +884,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -897,7 +897,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Zyra",
             "stats": {
               "kills": 2,
@@ -984,7 +984,7 @@
         "duree": 1767,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ashe",
             "stats": {
               "kills": 0,
@@ -997,7 +997,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Viktor",
             "stats": {
               "kills": 3,
@@ -1010,7 +1010,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 0,
@@ -1023,7 +1023,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Bard",
             "stats": {
               "kills": 0,
@@ -1036,7 +1036,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Vi",
             "stats": {
               "kills": 0,
@@ -1155,7 +1155,7 @@
         "duree": 1783,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 2,
@@ -1168,7 +1168,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 2,
@@ -1181,7 +1181,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 2,
@@ -1194,7 +1194,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Leona",
             "stats": {
               "kills": 0,
@@ -1207,7 +1207,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Amumu",
             "stats": {
               "kills": 4,
@@ -1294,7 +1294,7 @@
         "duree": 1985,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Varus",
             "stats": {
               "kills": 8,
@@ -1307,7 +1307,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Vel'Koz",
             "stats": {
               "kills": 7,
@@ -1320,7 +1320,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gnar",
             "stats": {
               "kills": 1,
@@ -1333,7 +1333,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 0,
@@ -1346,7 +1346,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Zyra",
             "stats": {
               "kills": 4,
@@ -1465,7 +1465,7 @@
         "duree": 1787,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 0,
@@ -1478,7 +1478,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ahri",
             "stats": {
               "kills": 2,
@@ -1491,7 +1491,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 0,
@@ -1504,7 +1504,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Renata Glasc",
             "stats": {
               "kills": 0,
@@ -1517,7 +1517,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Sejuani",
             "stats": {
               "kills": 0,
@@ -1604,7 +1604,7 @@
         "duree": 1834,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 3,
@@ -1617,7 +1617,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Cassiopeia",
             "stats": {
               "kills": 2,
@@ -1630,7 +1630,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gnar",
             "stats": {
               "kills": 2,
@@ -1643,7 +1643,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 0,
@@ -1656,7 +1656,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 1,
@@ -1775,7 +1775,7 @@
         "duree": 2143,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Kalista",
             "stats": {
               "kills": 4,
@@ -1788,7 +1788,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 1,
@@ -1801,7 +1801,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Aatrox",
             "stats": {
               "kills": 1,
@@ -1814,7 +1814,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -1827,7 +1827,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Maokai",
             "stats": {
               "kills": 4,
@@ -1946,7 +1946,7 @@
         "duree": 2726,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Kai'Sa",
             "stats": {
               "kills": 6,
@@ -1959,7 +1959,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Viktor",
             "stats": {
               "kills": 5,
@@ -1972,7 +1972,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jayce",
             "stats": {
               "kills": 8,
@@ -1985,7 +1985,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 1,
@@ -1998,7 +1998,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 3,
@@ -2117,7 +2117,7 @@
         "duree": 1870,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Varus",
             "stats": {
               "kills": 6,
@@ -2130,7 +2130,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Syndra",
             "stats": {
               "kills": 3,
@@ -2143,7 +2143,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 4,
@@ -2156,7 +2156,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 0,
@@ -2169,7 +2169,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Vi",
             "stats": {
               "kills": 2,
@@ -2288,7 +2288,7 @@
         "duree": 2230,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Varus",
             "stats": {
               "kills": 1,
@@ -2301,7 +2301,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 1,
@@ -2314,7 +2314,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 2,
@@ -2327,7 +2327,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 0,
@@ -2340,7 +2340,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Vi",
             "stats": {
               "kills": 4,
@@ -2459,7 +2459,7 @@
         "duree": 2009,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 1,
@@ -2472,7 +2472,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ahri",
             "stats": {
               "kills": 2,
@@ -2485,7 +2485,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Warwick",
             "stats": {
               "kills": 0,
@@ -2498,7 +2498,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 0,
@@ -2511,7 +2511,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 3,
@@ -2630,7 +2630,7 @@
         "duree": 2042,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 7,
@@ -2643,7 +2643,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Yone",
             "stats": {
               "kills": 3,
@@ -2656,7 +2656,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 9,
@@ -2669,7 +2669,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 0,
@@ -2682,7 +2682,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Sejuani",
             "stats": {
               "kills": 1,
@@ -2801,7 +2801,7 @@
         "duree": 2265,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Caitlyn",
             "stats": {
               "kills": 8,
@@ -2814,7 +2814,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Corki",
             "stats": {
               "kills": 2,
@@ -2827,7 +2827,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 1,
@@ -2840,7 +2840,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Bard",
             "stats": {
               "kills": 0,
@@ -2853,7 +2853,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Sejuani",
             "stats": {
               "kills": 0,
@@ -2972,7 +2972,7 @@
         "duree": 2009,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Miss Fortune",
             "stats": {
               "kills": 3,
@@ -2985,7 +2985,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Viktor",
             "stats": {
               "kills": 3,
@@ -2998,7 +2998,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 2,
@@ -3011,7 +3011,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -3024,7 +3024,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Sejuani",
             "stats": {
               "kills": 0,
@@ -3143,7 +3143,7 @@
         "duree": 1831,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Jhin",
             "stats": {
               "kills": 2,
@@ -3156,7 +3156,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ahri",
             "stats": {
               "kills": 6,
@@ -3169,7 +3169,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gwen",
             "stats": {
               "kills": 4,
@@ -3182,7 +3182,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 2,
@@ -3195,7 +3195,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Pantheon",
             "stats": {
               "kills": 5,
@@ -3378,7 +3378,7 @@
         "duree": 2185,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Sivir",
             "stats": {
               "kills": 7,
@@ -3391,7 +3391,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 5,
@@ -3404,7 +3404,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 5,
@@ -3417,7 +3417,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Lulu",
             "stats": {
               "kills": 0,
@@ -3430,7 +3430,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 2,
@@ -3517,7 +3517,7 @@
         "duree": 2180,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Miss Fortune",
             "stats": {
               "kills": 1,
@@ -3530,7 +3530,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Aurelion Sol",
             "stats": {
               "kills": 6,
@@ -3543,7 +3543,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gnar",
             "stats": {
               "kills": 0,
@@ -3556,7 +3556,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -3569,7 +3569,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Diana",
             "stats": {
               "kills": 3,
@@ -3656,7 +3656,7 @@
         "duree": 1780,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 7,
@@ -3669,7 +3669,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 3,
@@ -3682,7 +3682,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "K'Sante",
             "stats": {
               "kills": 0,
@@ -3695,7 +3695,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 2,
@@ -3708,7 +3708,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Dr. Mundo",
             "stats": {
               "kills": 4,
@@ -3827,7 +3827,7 @@
         "duree": 2511,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Sivir",
             "stats": {
               "kills": 6,
@@ -3840,7 +3840,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 0,
@@ -3853,7 +3853,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "K'Sante",
             "stats": {
               "kills": 0,
@@ -3866,7 +3866,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Lulu",
             "stats": {
               "kills": 0,
@@ -3879,7 +3879,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 0,
@@ -3966,7 +3966,7 @@
         "duree": 2352,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 9,
@@ -3979,7 +3979,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 1,
@@ -3992,7 +3992,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Sett",
             "stats": {
               "kills": 0,
@@ -4005,7 +4005,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Leona",
             "stats": {
               "kills": 2,
@@ -4018,7 +4018,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Pantheon",
             "stats": {
               "kills": 5,
@@ -4105,7 +4105,7 @@
         "duree": 2661,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Caitlyn",
             "stats": {
               "kills": 3,
@@ -4118,7 +4118,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Sylas",
             "stats": {
               "kills": 8,
@@ -4131,7 +4131,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 7,
@@ -4144,7 +4144,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -4157,7 +4157,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Sejuani",
             "stats": {
               "kills": 2,
@@ -4276,7 +4276,7 @@
         "duree": 1639,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Jhin",
             "stats": {
               "kills": 1,
@@ -4289,7 +4289,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 0,
@@ -4302,7 +4302,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Yorick",
             "stats": {
               "kills": 0,
@@ -4315,7 +4315,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Leona",
             "stats": {
               "kills": 0,
@@ -4328,7 +4328,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Pantheon",
             "stats": {
               "kills": 0,
@@ -4415,7 +4415,7 @@
         "duree": 1944,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Caitlyn",
             "stats": {
               "kills": 2,
@@ -4428,7 +4428,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 0,
@@ -4441,7 +4441,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Sion",
             "stats": {
               "kills": 0,
@@ -4454,7 +4454,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Karma",
             "stats": {
               "kills": 1,
@@ -4467,7 +4467,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 1,
@@ -4554,7 +4554,7 @@
         "duree": 2874,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 9,
@@ -4567,7 +4567,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Yone",
             "stats": {
               "kills": 1,
@@ -4580,7 +4580,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gnar",
             "stats": {
               "kills": 6,
@@ -4593,7 +4593,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 2,
@@ -4606,7 +4606,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Zyra",
             "stats": {
               "kills": 6,
@@ -4725,7 +4725,7 @@
         "duree": 2725,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Senna",
             "stats": {
               "kills": 0,
@@ -4738,7 +4738,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Galio",
             "stats": {
               "kills": 0,
@@ -4751,7 +4751,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 1,
@@ -4764,7 +4764,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 2,
@@ -4777,7 +4777,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Naafiri",
             "stats": {
               "kills": 4,
@@ -4864,7 +4864,7 @@
         "duree": 1801,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Lucian",
             "stats": {
               "kills": 3,
@@ -4877,7 +4877,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Corki",
             "stats": {
               "kills": 5,
@@ -4890,7 +4890,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gwen",
             "stats": {
               "kills": 1,
@@ -4903,7 +4903,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Braum",
             "stats": {
               "kills": 0,
@@ -4916,7 +4916,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Maokai",
             "stats": {
               "kills": 3,
@@ -5003,7 +5003,7 @@
         "duree": 2169,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Jhin",
             "stats": {
               "kills": 1,
@@ -5016,7 +5016,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Sylas",
             "stats": {
               "kills": 3,
@@ -5029,7 +5029,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Yorick",
             "stats": {
               "kills": 1,
@@ -5042,7 +5042,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Leona",
             "stats": {
               "kills": 0,
@@ -5055,7 +5055,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Rammus",
             "stats": {
               "kills": 3,
@@ -5142,7 +5142,7 @@
         "duree": 1685,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Jinx",
             "stats": {
               "kills": 0,
@@ -5155,7 +5155,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Viktor",
             "stats": {
               "kills": 0,
@@ -5168,7 +5168,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 0,
@@ -5181,7 +5181,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Tahm Kench",
             "stats": {
               "kills": 0,
@@ -5194,7 +5194,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Sejuani",
             "stats": {
               "kills": 0,
@@ -5313,7 +5313,7 @@
         "duree": 2364,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 5,
@@ -5326,7 +5326,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ahri",
             "stats": {
               "kills": 5,
@@ -5339,7 +5339,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Nidalee",
             "stats": {
               "kills": 1,
@@ -5352,7 +5352,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Karma",
             "stats": {
               "kills": 0,
@@ -5365,7 +5365,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Naafiri",
             "stats": {
               "kills": 1,
@@ -5452,7 +5452,7 @@
         "duree": 1752,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 8,
@@ -5465,7 +5465,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 7,
@@ -5478,7 +5478,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Sion",
             "stats": {
               "kills": 6,
@@ -5491,7 +5491,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 2,
@@ -5504,7 +5504,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 6,
@@ -5623,7 +5623,7 @@
         "duree": 1835,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Sivir",
             "stats": {
               "kills": 3,
@@ -5636,7 +5636,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 0,
@@ -5649,7 +5649,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Sion",
             "stats": {
               "kills": 0,
@@ -5662,7 +5662,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Lulu",
             "stats": {
               "kills": 0,
@@ -5675,7 +5675,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 1,
@@ -5762,7 +5762,7 @@
         "duree": 1854,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Lucian",
             "stats": {
               "kills": 7,
@@ -5775,7 +5775,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Mel",
             "stats": {
               "kills": 4,
@@ -5788,7 +5788,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Renekton",
             "stats": {
               "kills": 2,
@@ -5801,7 +5801,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Braum",
             "stats": {
               "kills": 0,
@@ -5814,7 +5814,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 3,
@@ -5901,7 +5901,7 @@
         "duree": 2274,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 3,
@@ -5914,7 +5914,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 1,
@@ -5927,7 +5927,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 4,
@@ -5940,7 +5940,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 0,
@@ -5953,7 +5953,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Trundle",
             "stats": {
               "kills": 0,
@@ -6072,7 +6072,7 @@
         "duree": 1924,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 4,
@@ -6085,7 +6085,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ahri",
             "stats": {
               "kills": 2,
@@ -6098,7 +6098,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Galio",
             "stats": {
               "kills": 3,
@@ -6111,7 +6111,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 3,
@@ -6124,7 +6124,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 1,
@@ -6211,7 +6211,7 @@
         "duree": 1514,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Varus",
             "stats": {
               "kills": 7,
@@ -6224,7 +6224,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Neeko",
             "stats": {
               "kills": 3,
@@ -6237,7 +6237,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Renekton",
             "stats": {
               "kills": 3,
@@ -6250,7 +6250,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 1,
@@ -6263,7 +6263,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Vi",
             "stats": {
               "kills": 2,
@@ -6382,7 +6382,7 @@
         "duree": 1735,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 3,
@@ -6395,7 +6395,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "LeBlanc",
             "stats": {
               "kills": 0,
@@ -6408,7 +6408,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Sion",
             "stats": {
               "kills": 1,
@@ -6421,7 +6421,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Leona",
             "stats": {
               "kills": 1,
@@ -6434,7 +6434,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Pantheon",
             "stats": {
               "kills": 2,
@@ -6521,7 +6521,7 @@
         "duree": 2131,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 6,
@@ -6534,7 +6534,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 2,
@@ -6547,7 +6547,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 7,
@@ -6560,7 +6560,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 0,
@@ -6573,7 +6573,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Trundle",
             "stats": {
               "kills": 2,
@@ -6660,7 +6660,7 @@
         "duree": 2348,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Kalista",
             "stats": {
               "kills": 4,
@@ -6673,7 +6673,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Hwei",
             "stats": {
               "kills": 2,
@@ -6686,7 +6686,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Nidalee",
             "stats": {
               "kills": 4,
@@ -6699,7 +6699,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Thresh",
             "stats": {
               "kills": 0,
@@ -6712,7 +6712,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Maokai",
             "stats": {
               "kills": 1,
@@ -6799,7 +6799,7 @@
         "duree": 2056,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Caitlyn",
             "stats": {
               "kills": 8,
@@ -6812,7 +6812,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Galio",
             "stats": {
               "kills": 3,
@@ -6825,7 +6825,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Fiora",
             "stats": {
               "kills": 6,
@@ -6838,7 +6838,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Karma",
             "stats": {
               "kills": 0,
@@ -6851,7 +6851,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Skarner",
             "stats": {
               "kills": 0,
@@ -6970,7 +6970,7 @@
         "duree": 2156,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Varus",
             "stats": {
               "kills": 2,
@@ -6983,7 +6983,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Yone",
             "stats": {
               "kills": 4,
@@ -6996,7 +6996,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 2,
@@ -7009,7 +7009,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 0,
@@ -7022,7 +7022,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 3,
@@ -7109,7 +7109,7 @@
         "duree": 1755,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Zeri",
             "stats": {
               "kills": 2,
@@ -7122,7 +7122,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 1,
@@ -7135,7 +7135,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Renekton",
             "stats": {
               "kills": 1,
@@ -7148,7 +7148,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 1,
@@ -7161,7 +7161,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 1,
@@ -7248,7 +7248,7 @@
         "duree": 1871,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Xayah",
             "stats": {
               "kills": 6,
@@ -7261,7 +7261,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Corki",
             "stats": {
               "kills": 3,
@@ -7274,7 +7274,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 1,
@@ -7287,7 +7287,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Braum",
             "stats": {
               "kills": 1,
@@ -7300,7 +7300,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Maokai",
             "stats": {
               "kills": 1,
@@ -7387,7 +7387,7 @@
         "duree": 1660,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Sivir",
             "stats": {
               "kills": 0,
@@ -7400,7 +7400,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Mel",
             "stats": {
               "kills": 3,
@@ -7413,7 +7413,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 0,
@@ -7426,7 +7426,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Karma",
             "stats": {
               "kills": 0,
@@ -7439,7 +7439,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Jarvan IV",
             "stats": {
               "kills": 0,
@@ -7558,7 +7558,7 @@
         "duree": 2048,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Varus",
             "stats": {
               "kills": 9,
@@ -7571,7 +7571,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 5,
@@ -7584,7 +7584,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "K'Sante",
             "stats": {
               "kills": 5,
@@ -7597,7 +7597,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 0,
@@ -7610,7 +7610,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Trundle",
             "stats": {
               "kills": 2,
@@ -7697,7 +7697,7 @@
         "duree": 1806,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 1,
@@ -7710,7 +7710,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 0,
@@ -7723,7 +7723,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Cho'Gath",
             "stats": {
               "kills": 2,
@@ -7736,7 +7736,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Lulu",
             "stats": {
               "kills": 0,
@@ -7749,7 +7749,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 0,
@@ -7836,7 +7836,7 @@
         "duree": 1690,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 8,
@@ -7849,7 +7849,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ryze",
             "stats": {
               "kills": 1,
@@ -7862,7 +7862,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Renekton",
             "stats": {
               "kills": 2,
@@ -7875,7 +7875,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Braum",
             "stats": {
               "kills": 1,
@@ -7888,7 +7888,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Poppy",
             "stats": {
               "kills": 4,
@@ -8007,7 +8007,7 @@
         "duree": 3245,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Lucian",
             "stats": {
               "kills": 7,
@@ -8020,7 +8020,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ziggs",
             "stats": {
               "kills": 4,
@@ -8033,7 +8033,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 2,
@@ -8046,7 +8046,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Braum",
             "stats": {
               "kills": 0,
@@ -8059,7 +8059,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Pantheon",
             "stats": {
               "kills": 4,
@@ -8146,7 +8146,7 @@
         "duree": 2171,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Sivir",
             "stats": {
               "kills": 3,
@@ -8159,7 +8159,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 2,
@@ -8172,7 +8172,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 1,
@@ -8185,7 +8185,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -8198,7 +8198,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Jarvan IV",
             "stats": {
               "kills": 2,
@@ -8285,7 +8285,7 @@
         "duree": 2117,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Senna",
             "stats": {
               "kills": 7,
@@ -8298,7 +8298,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Cassiopeia",
             "stats": {
               "kills": 8,
@@ -8311,7 +8311,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 2,
@@ -8324,7 +8324,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 1,
@@ -8337,7 +8337,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Maokai",
             "stats": {
               "kills": 4,
@@ -8456,7 +8456,7 @@
         "duree": 2189,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Senna",
             "stats": {
               "kills": 1,
@@ -8469,7 +8469,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 4,
@@ -8482,7 +8482,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Sion",
             "stats": {
               "kills": 1,
@@ -8495,7 +8495,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 0,
@@ -8508,7 +8508,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Trundle",
             "stats": {
               "kills": 3,
@@ -8595,7 +8595,7 @@
         "duree": 1743,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 4,
@@ -8608,7 +8608,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 2,
@@ -8621,7 +8621,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "K'Sante",
             "stats": {
               "kills": 0,
@@ -8634,7 +8634,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Karma",
             "stats": {
               "kills": 0,
@@ -8647,7 +8647,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 3,
@@ -8766,7 +8766,7 @@
         "duree": 2063,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Jhin",
             "stats": {
               "kills": 1,
@@ -8779,7 +8779,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 2,
@@ -8792,7 +8792,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Aurora",
             "stats": {
               "kills": 2,
@@ -8805,7 +8805,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Bard",
             "stats": {
               "kills": 1,
@@ -8818,7 +8818,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 1,
@@ -8905,7 +8905,7 @@
         "duree": 2062,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Yunara",
             "stats": {
               "kills": 9,
@@ -8918,7 +8918,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Galio",
             "stats": {
               "kills": 4,
@@ -8931,7 +8931,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 3,
@@ -8944,7 +8944,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 0,
@@ -8957,7 +8957,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 4,
@@ -9044,7 +9044,7 @@
         "duree": 1835,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Xayah",
             "stats": {
               "kills": 1,
@@ -9057,7 +9057,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ryze",
             "stats": {
               "kills": 2,
@@ -9070,7 +9070,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 2,
@@ -9083,7 +9083,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Lulu",
             "stats": {
               "kills": 2,
@@ -9096,7 +9096,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Sejuani",
             "stats": {
               "kills": 3,
@@ -9215,7 +9215,7 @@
         "duree": 3085,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 5,
@@ -9228,7 +9228,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Viktor",
             "stats": {
               "kills": 9,
@@ -9241,7 +9241,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 7,
@@ -9254,7 +9254,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -9267,7 +9267,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 8,
@@ -9354,7 +9354,7 @@
         "duree": 2059,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Smolder",
             "stats": {
               "kills": 7,
@@ -9367,7 +9367,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 0,
@@ -9380,7 +9380,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 3,
@@ -9393,7 +9393,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 3,
@@ -9406,7 +9406,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 5,
@@ -9525,7 +9525,7 @@
         "duree": 2455,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 0,
@@ -9538,7 +9538,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 0,
@@ -9551,7 +9551,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 2,
@@ -9564,7 +9564,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 0,
@@ -9577,7 +9577,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 0,
@@ -9664,7 +9664,7 @@
         "duree": 2606,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Smolder",
             "stats": {
               "kills": 13,
@@ -9677,7 +9677,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ahri",
             "stats": {
               "kills": 3,
@@ -9690,7 +9690,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 2,
@@ -9703,7 +9703,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 0,
@@ -9716,7 +9716,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Vi",
             "stats": {
               "kills": 2,
@@ -9835,7 +9835,7 @@
         "duree": 1588,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Jinx",
             "stats": {
               "kills": 2,
@@ -9848,7 +9848,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 6,
@@ -9861,7 +9861,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 4,
@@ -9874,7 +9874,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 1,
@@ -9887,7 +9887,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Poppy",
             "stats": {
               "kills": 3,
@@ -9974,7 +9974,7 @@
         "duree": 1706,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Smolder",
             "stats": {
               "kills": 0,
@@ -9987,7 +9987,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Galio",
             "stats": {
               "kills": 1,
@@ -10000,7 +10000,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 0,
@@ -10013,7 +10013,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 0,
@@ -10026,7 +10026,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Pantheon",
             "stats": {
               "kills": 2,
@@ -10113,7 +10113,7 @@
         "duree": 2426,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Lucian",
             "stats": {
               "kills": 11,
@@ -10126,7 +10126,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Syndra",
             "stats": {
               "kills": 5,
@@ -10139,7 +10139,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Renekton",
             "stats": {
               "kills": 4,
@@ -10152,7 +10152,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Braum",
             "stats": {
               "kills": 0,
@@ -10165,7 +10165,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Maokai",
             "stats": {
               "kills": 1,
@@ -10284,7 +10284,7 @@
         "duree": 1851,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 2,
@@ -10297,7 +10297,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ziggs",
             "stats": {
               "kills": 1,
@@ -10310,7 +10310,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gwen",
             "stats": {
               "kills": 2,
@@ -10323,7 +10323,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 0,
@@ -10336,7 +10336,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Poppy",
             "stats": {
               "kills": 2,
@@ -10423,7 +10423,7 @@
         "duree": 1777,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Yunara",
             "stats": {
               "kills": 5,
@@ -10436,7 +10436,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ahri",
             "stats": {
               "kills": 3,
@@ -10449,7 +10449,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Kled",
             "stats": {
               "kills": 0,
@@ -10462,7 +10462,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rakan",
             "stats": {
               "kills": 0,
@@ -10475,7 +10475,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Vi",
             "stats": {
               "kills": 0,
@@ -10562,7 +10562,7 @@
         "duree": 2963,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Lucian",
             "stats": {
               "kills": 6,
@@ -10575,7 +10575,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Aurora",
             "stats": {
               "kills": 4,
@@ -10588,7 +10588,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gnar",
             "stats": {
               "kills": 1,
@@ -10601,7 +10601,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Braum",
             "stats": {
               "kills": 0,
@@ -10614,7 +10614,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Maokai",
             "stats": {
               "kills": 6,
@@ -10733,7 +10733,7 @@
         "duree": 2529,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Yunara",
             "stats": {
               "kills": 7,
@@ -10746,7 +10746,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 6,
@@ -10759,7 +10759,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "K'Sante",
             "stats": {
               "kills": 5,
@@ -10772,7 +10772,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 3,
@@ -10785,7 +10785,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 5,
@@ -10872,7 +10872,7 @@
         "duree": 2171,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Caitlyn",
             "stats": {
               "kills": 8,
@@ -10885,7 +10885,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ryze",
             "stats": {
               "kills": 1,
@@ -10898,7 +10898,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Sion",
             "stats": {
               "kills": 0,
@@ -10911,7 +10911,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Karma",
             "stats": {
               "kills": 1,
@@ -10924,7 +10924,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Trundle",
             "stats": {
               "kills": 6,
@@ -11043,7 +11043,7 @@
         "duree": 2369,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Varus",
             "stats": {
               "kills": 5,
@@ -11056,7 +11056,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Morgana",
             "stats": {
               "kills": 2,
@@ -11069,7 +11069,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gwen",
             "stats": {
               "kills": 7,
@@ -11082,7 +11082,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 0,
@@ -11095,7 +11095,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Pantheon",
             "stats": {
               "kills": 4,
@@ -11182,7 +11182,7 @@
         "duree": 2480,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 2,
@@ -11195,7 +11195,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Galio",
             "stats": {
               "kills": 3,
@@ -11208,7 +11208,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 2,
@@ -11221,7 +11221,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 3,
@@ -11234,7 +11234,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Skarner",
             "stats": {
               "kills": 1,
@@ -11321,7 +11321,7 @@
         "duree": 1813,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Lucian",
             "stats": {
               "kills": 2,
@@ -11334,7 +11334,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Annie",
             "stats": {
               "kills": 3,
@@ -11347,7 +11347,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Renekton",
             "stats": {
               "kills": 6,
@@ -11360,7 +11360,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Milio",
             "stats": {
               "kills": 0,
@@ -11373,7 +11373,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 4,
@@ -11492,7 +11492,7 @@
         "duree": 2007,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Xayah",
             "stats": {
               "kills": 6,
@@ -11505,7 +11505,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Annie",
             "stats": {
               "kills": 5,
@@ -11518,7 +11518,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 4,
@@ -11531,7 +11531,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rakan",
             "stats": {
               "kills": 1,
@@ -11544,7 +11544,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Jarvan IV",
             "stats": {
               "kills": 3,
@@ -11631,7 +11631,7 @@
         "duree": 1609,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Kai'Sa",
             "stats": {
               "kills": 13,
@@ -11644,7 +11644,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ryze",
             "stats": {
               "kills": 5,
@@ -11657,7 +11657,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Yorick",
             "stats": {
               "kills": 0,
@@ -11670,7 +11670,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 0,
@@ -11683,7 +11683,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 5,
@@ -11770,7 +11770,7 @@
         "duree": 1920,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 2,
@@ -11783,7 +11783,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ziggs",
             "stats": {
               "kills": 1,
@@ -11796,7 +11796,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Fiora",
             "stats": {
               "kills": 3,
@@ -11809,7 +11809,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 0,
@@ -11822,7 +11822,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Rek'Sai",
             "stats": {
               "kills": 1,
@@ -11909,7 +11909,7 @@
         "duree": 2243,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Kalista",
             "stats": {
               "kills": 3,
@@ -11922,7 +11922,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 1,
@@ -11935,7 +11935,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 6,
@@ -11948,7 +11948,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Renata Glasc",
             "stats": {
               "kills": 3,
@@ -11961,7 +11961,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Skarner",
             "stats": {
               "kills": 2,
@@ -12080,7 +12080,7 @@
         "duree": 1796,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Zeri",
             "stats": {
               "kills": 9,
@@ -12093,7 +12093,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 3,
@@ -12106,7 +12106,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gwen",
             "stats": {
               "kills": 4,
@@ -12119,7 +12119,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 0,
@@ -12132,7 +12132,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Pantheon",
             "stats": {
               "kills": 5,
@@ -12219,7 +12219,7 @@
         "duree": 2053,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Varus",
             "stats": {
               "kills": 5,
@@ -12232,7 +12232,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Annie",
             "stats": {
               "kills": 2,
@@ -12245,7 +12245,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 8,
@@ -12258,7 +12258,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Braum",
             "stats": {
               "kills": 0,
@@ -12271,7 +12271,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 1,
@@ -12358,7 +12358,7 @@
         "duree": 1733,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Caitlyn",
             "stats": {
               "kills": 0,
@@ -12371,7 +12371,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Galio",
             "stats": {
               "kills": 0,
@@ -12384,7 +12384,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 1,
@@ -12397,7 +12397,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 0,
@@ -12410,7 +12410,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Zyra",
             "stats": {
               "kills": 1,
@@ -12497,7 +12497,7 @@
         "duree": 2387,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Sivir",
             "stats": {
               "kills": 3,
@@ -12510,7 +12510,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Corki",
             "stats": {
               "kills": 3,
@@ -12523,7 +12523,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Renekton",
             "stats": {
               "kills": 1,
@@ -12536,7 +12536,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Karma",
             "stats": {
               "kills": 0,
@@ -12549,7 +12549,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Maokai",
             "stats": {
               "kills": 2,
@@ -12636,7 +12636,7 @@
         "duree": 1939,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Lucian",
             "stats": {
               "kills": 0,
@@ -12649,7 +12649,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ryze",
             "stats": {
               "kills": 3,
@@ -12662,7 +12662,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Fiora",
             "stats": {
               "kills": 5,
@@ -12675,7 +12675,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nami",
             "stats": {
               "kills": 0,
@@ -12688,7 +12688,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Cho'Gath",
             "stats": {
               "kills": 1,
@@ -12807,7 +12807,7 @@
         "duree": 1436,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Miss Fortune",
             "stats": {
               "kills": 8,
@@ -12820,7 +12820,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Syndra",
             "stats": {
               "kills": 6,
@@ -12833,7 +12833,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 3,
@@ -12846,7 +12846,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 2,
@@ -12859,7 +12859,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Jarvan IV",
             "stats": {
               "kills": 3,
@@ -12978,7 +12978,7 @@
         "duree": 1887,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Smolder",
             "stats": {
               "kills": 8,
@@ -12991,7 +12991,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Azir",
             "stats": {
               "kills": 6,
@@ -13004,7 +13004,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Leona",
             "stats": {
               "kills": 0,
@@ -13017,7 +13017,7 @@
             }
           },
           {
-            "joueur": "Potent",
+            "joueur": "potent",
             "perso": "K'Sante",
             "stats": {
               "kills": 3,
@@ -13030,7 +13030,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 9,
@@ -13149,7 +13149,7 @@
         "duree": 1698,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Corki",
             "stats": {
               "kills": 3,
@@ -13162,7 +13162,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Syndra",
             "stats": {
               "kills": 4,
@@ -13175,7 +13175,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 0,
@@ -13188,7 +13188,7 @@
             }
           },
           {
-            "joueur": "Potent",
+            "joueur": "potent",
             "perso": "K'Sante",
             "stats": {
               "kills": 0,
@@ -13201,7 +13201,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
             "stats": {
               "kills": 3,
@@ -13320,7 +13320,7 @@
         "duree": 1774,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Yunara",
             "stats": {
               "kills": 7,
@@ -13333,7 +13333,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Orianna",
             "stats": {
               "kills": 5,
@@ -13346,7 +13346,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 0,
@@ -13359,7 +13359,7 @@
             }
           },
           {
-            "joueur": "Potent",
+            "joueur": "potent",
             "perso": "Rumble",
             "stats": {
               "kills": 3,
@@ -13372,7 +13372,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 10,
@@ -13491,7 +13491,7 @@
         "duree": 1667,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Ezreal",
             "stats": {
               "kills": 6,
@@ -13504,7 +13504,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 3,
@@ -13517,7 +13517,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gwen",
             "stats": {
               "kills": 3,
@@ -13530,7 +13530,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 0,
@@ -13543,7 +13543,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Pantheon",
             "stats": {
               "kills": 4,
@@ -13630,7 +13630,7 @@
         "duree": 2313,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Xayah",
             "stats": {
               "kills": 5,
@@ -13643,7 +13643,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ziggs",
             "stats": {
               "kills": 3,
@@ -13656,7 +13656,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Jax",
             "stats": {
               "kills": 3,
@@ -13669,7 +13669,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rell",
             "stats": {
               "kills": 1,
@@ -13682,7 +13682,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Skarner",
             "stats": {
               "kills": 0,
@@ -13769,7 +13769,7 @@
         "duree": 2645,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Kai'Sa",
             "stats": {
               "kills": 3,
@@ -13782,7 +13782,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Cassiopeia",
             "stats": {
               "kills": 5,
@@ -13795,7 +13795,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Yorick",
             "stats": {
               "kills": 1,
@@ -13808,7 +13808,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Leona",
             "stats": {
               "kills": 0,
@@ -13821,7 +13821,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Jarvan IV",
             "stats": {
               "kills": 6,
@@ -13940,7 +13940,7 @@
         "duree": 1948,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Tristana",
             "stats": {
               "kills": 8,
@@ -13953,7 +13953,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Taliyah",
             "stats": {
               "kills": 2,
@@ -13966,7 +13966,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "K'Sante",
             "stats": {
               "kills": 6,
@@ -13979,7 +13979,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Leona",
             "stats": {
               "kills": 1,
@@ -13992,7 +13992,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 5,
@@ -14079,7 +14079,7 @@
         "duree": 1681,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Jinx",
             "stats": {
               "kills": 11,
@@ -14092,7 +14092,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Syndra",
             "stats": {
               "kills": 1,
@@ -14105,7 +14105,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Rumble",
             "stats": {
               "kills": 7,
@@ -14118,7 +14118,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 3,
@@ -14131,7 +14131,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Qiyana",
             "stats": {
               "kills": 14,
@@ -14250,7 +14250,7 @@
         "duree": 1728,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Caitlyn",
             "stats": {
               "kills": 4,
@@ -14263,7 +14263,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Aurora",
             "stats": {
               "kills": 2,
@@ -14276,7 +14276,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ornn",
             "stats": {
               "kills": 0,
@@ -14289,7 +14289,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Nautilus",
             "stats": {
               "kills": 0,
@@ -14302,7 +14302,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Qiyana",
             "stats": {
               "kills": 1,
@@ -14389,7 +14389,7 @@
         "duree": 1786,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Smolder",
             "stats": {
               "kills": 11,
@@ -14402,7 +14402,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ryze",
             "stats": {
               "kills": 3,
@@ -14415,7 +14415,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Ambessa",
             "stats": {
               "kills": 1,
@@ -14428,7 +14428,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Alistar",
             "stats": {
               "kills": 0,
@@ -14441,7 +14441,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Wukong",
             "stats": {
               "kills": 7,
@@ -14528,7 +14528,7 @@
         "duree": 2280,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Senna",
             "stats": {
               "kills": 4,
@@ -14541,7 +14541,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Ahri",
             "stats": {
               "kills": 0,
@@ -14554,7 +14554,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "Gwen",
             "stats": {
               "kills": 6,
@@ -14567,7 +14567,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Bard",
             "stats": {
               "kills": 1,
@@ -14580,7 +14580,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Pantheon",
             "stats": {
               "kills": 5,
@@ -14667,7 +14667,7 @@
         "duree": 1657,
         "gm": [
           {
-            "joueur": "Comp",
+            "joueur": "comp",
             "perso": "Miss Fortune",
             "stats": {
               "kills": 2,
@@ -14680,7 +14680,7 @@
             }
           },
           {
-            "joueur": "Eika",
+            "joueur": "eika",
             "perso": "Xerath",
             "stats": {
               "kills": 3,
@@ -14693,7 +14693,7 @@
             }
           },
           {
-            "joueur": "Empyros",
+            "joueur": "empyros",
             "perso": "K'Sante",
             "stats": {
               "kills": 1,
@@ -14706,7 +14706,7 @@
             }
           },
           {
-            "joueur": "Erdote",
+            "joueur": "erdote",
             "perso": "Rakan",
             "stats": {
               "kills": 0,
@@ -14719,7 +14719,7 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Vi",
             "stats": {
               "kills": 3,

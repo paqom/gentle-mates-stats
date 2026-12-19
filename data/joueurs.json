@@ -1,1 +1,79 @@
-[]
+[
+  {
+    "id": "bao",
+    "pseudo": "BAO",
+    "ids": {
+      "leaguepedia": "BAO (Jeong Hyeon-woo)"
+    }
+  },
+  {
+    "id": "comp",
+    "pseudo": "Comp",
+    "ids": {
+      "leaguepedia": "Comp"
+    }
+  },
+  {
+    "id": "eika",
+    "pseudo": "Eika",
+    "ids": {
+      "leaguepedia": "Eika"
+    }
+  },
+  {
+    "id": "empyros",
+    "pseudo": "Empyros",
+    "ids": {
+      "leaguepedia": "Empyros"
+    }
+  },
+  {
+    "id": "erdote",
+    "pseudo": "Erdote",
+    "ids": {
+      "leaguepedia": "Erdote"
+    }
+  },
+  {
+    "id": "kamilius",
+    "pseudo": "kamilius",
+    "ids": {
+      "leaguepedia": "kamilius"
+    }
+  },
+  {
+    "id": "mireu",
+    "pseudo": "Mireu",
+    "ids": {
+      "leaguepedia": "Mireu"
+    }
+  },
+  {
+    "id": "potent",
+    "pseudo": "Potent",
+    "ids": {
+      "leaguepedia": "Potent"
+    }
+  },
+  {
+    "id": "ragner",
+    "pseudo": "Ragner",
+    "ids": {
+      "leaguepedia": "Ragner"
+    }
+  },
+  {
+    "id": "white",
+    "pseudo": "White",
+    "ids": {
+      "leaguepedia": "White (Aslan Panglose)"
+    }
+  },
+  {
+    "id": "zicssi",
+    "pseudo": "Zicssi",
+    "ids": {
+      "leaguepedia": "Zicssi"
+    }
+  }
+]

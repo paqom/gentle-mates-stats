@@ -143,3 +143,16 @@ test('un événement n’est ajouté que si un match gardé y renvoie', async ()
 		rmSync(d, { recursive: true });
 	}
 });
+
+test('nouveau joueur Gentle Mates dans une feuille de match : fiche ajoutée à joueurs.json', async () => {
+	const d = copie();
+	try {
+		const avecJoueur: Match = { ...nouveau, games: [{ numero: 1, gagnant: 'gm', gm: [{ joueur: 'Nouvelle Recrue', stats: {} }] }, { numero: 2, gagnant: 'gm' }] };
+		await executer({ dossier: d, maintenant: NUIT, resultats: async (e) => ({ matchs: e.id === 'gm-val' ? [avecJoueur] : [], evenements: [] }) });
+		const donnees = chargerDonnees(d);
+		assert.ok(donnees.joueurs.some((j) => j.id === 'nouvelle-recrue' && j.pseudo === 'Nouvelle Recrue'));
+		assert.equal(donnees.matchs.find((m) => m.id === 'ps-20')!.games[0].gm![0].joueur, 'nouvelle-recrue');
+	} finally {
+		rmSync(d, { recursive: true });
+	}
+});

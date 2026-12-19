@@ -6,6 +6,7 @@ import { chargerDonnees } from '../src/lib/donnees.ts';
 import type { Equipe, Evenement, Joueur, Match } from '../src/lib/schema.ts';
 import { doitTourner } from './fenetre.ts';
 import { fusionner } from './fusion.ts';
+import { inscrireJoueurs } from './joueurs.ts';
 import { lireGamesLeaguepedia, matchLeaguepedia } from './sources/leaguepedia.ts';
 
 export type Collecte = { matchs: Match[]; evenements: Evenement[] };
@@ -84,8 +85,13 @@ export async function executer(o: {
 		}
 	}
 
-	// Fichiers à écrire : un par jeu et par année pour les matchs, un par jeu pour les événements.
+	// Chaque joueur Gentle Mates vu dans une feuille de match reçoit sa fiche.
+	const inscrits = inscrireJoueurs([...matchs.values()], donnees.joueurs);
+	for (const m of inscrits.matchs) matchs.set(m.id, m);
+
+	// Fichiers à écrire : un par jeu et par année pour les matchs, un par jeu pour les événements, les joueurs.
 	const fichiers = new Map<string, unknown[]>();
+	fichiers.set('joueurs.json', inscrits.joueurs);
 	for (const m of matchs.values()) {
 		const f = `matchs/${m.jeu}/${annee(m)}.json`;
 		fichiers.set(f, [...(fichiers.get(f) ?? []), m]);
@@ -97,7 +103,7 @@ export async function executer(o: {
 	const sauvegarde = new Map<string, string | null>();
 	const ecrits: string[] = [];
 	for (const [f, liste] of [...fichiers].sort(([a], [b]) => a.localeCompare(b))) {
-		const cle = (x: unknown) => (x as Match).date ?? (x as Evenement).debut;
+		const cle = (x: unknown) => (x as Match).date ?? (x as Evenement).debut ?? '';
 		liste.sort((a, b) => cle(a).localeCompare(cle(b)) || (a as Match).id.localeCompare((b as Match).id));
 		const chemin = join(dossier, f);
 		const avant = existsSync(chemin) ? readFileSync(chemin, 'utf8') : null;
