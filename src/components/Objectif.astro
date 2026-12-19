@@ -1,0 +1,97 @@
+---
+// Objectif de la saison d'une équipe et où elle en est (événements majeurs joués / visés).
+import { avancement } from '../lib/objectifs.ts';
+import { contexte } from '../lib/site.ts';
+import type { Match } from '../lib/schema.ts';
+
+interface Props {
+	equipe: string;
+	matchs: Match[];
+	detail?: boolean;
+}
+const { equipe, matchs, detail = false } = Astro.props;
+const a = avancement(equipe, matchs, contexte);
+const etat = !a ? null : a.ratio >= 1 ? ['atteint', 'Objectif atteint'] : a.ratio >= 0.5 ? ['partiel', 'En partie atteint'] : ['retard', 'En retard'];
+---
+{a && etat && (
+	<div class="objectif">
+		<p class="sur-titre">Objectif de la saison</p>
+		<p class="obj-titre">{a.titre}</p>
+		{detail && <p class="discret obj-detail">{a.detail}</p>}
+		<div class="obj-ligne">
+			<span class="obj-barre" aria-hidden="true"><span class:list={['obj-rempli', `obj-${etat[0]}`, `l${Math.round(a.ratio * 20) * 5}`]} /></span>
+			<span class:list={['obj-etat', `obj-${etat[0]}`]}>{etat[0] === 'atteint' ? '✓' : etat[0] === 'partiel' ? '◐' : '!'} {etat[1]}</span>
+		</div>
+		<p class="obj-chiffres chiffres">
+			<strong>{a.majeursJoues}</strong> / {a.cible} événement{a.cible > 1 ? 's' : ''} majeur{a.cible > 1 ? 's' : ''} joué{a.majeursJoues > 1 ? 's' : ''}
+			{a.titresMajeurs > 0 && <span class="obj-titres"> · 🏆 {a.titresMajeurs} titre{a.titresMajeurs > 1 ? 's' : ''} majeur{a.titresMajeurs > 1 ? 's' : ''}</span>}
+		</p>
+	</div>
+)}
+<style>
+	.objectif p {
+		margin: 0;
+	}
+	.obj-titre {
+		font: 800 1.25rem/1.05 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
+	}
+	.obj-detail {
+		margin-top: 0.3rem !important;
+		font-size: 0.9rem;
+	}
+	.obj-ligne {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		margin: 0.6rem 0 0.35rem;
+	}
+	.obj-barre {
+		flex: 1;
+		height: 0.6rem;
+		border-radius: 999px;
+		background: #ffffff1f;
+		overflow: hidden;
+	}
+	.obj-rempli {
+		display: block;
+		height: 100%;
+		border-radius: 999px;
+	}
+	.obj-etat {
+		font-weight: 700;
+		font-size: 0.85rem;
+		white-space: nowrap;
+		background: none !important;
+	}
+	.obj-rempli.obj-atteint {
+		background: var(--victoire);
+	}
+	.obj-rempli.obj-partiel {
+		background: var(--alerte-orange);
+	}
+	.obj-rempli.obj-retard {
+		background: var(--defaite);
+	}
+	.obj-etat.obj-atteint {
+		color: var(--victoire);
+	}
+	.obj-etat.obj-partiel {
+		color: var(--alerte-orange);
+	}
+	.obj-etat.obj-retard {
+		color: var(--defaite);
+	}
+	.obj-chiffres {
+		font-size: 0.9rem;
+		color: var(--texte-2);
+	}
+	.obj-chiffres strong {
+		color: var(--texte);
+		font-size: 1.1rem;
+	}
+	.obj-titres {
+		color: var(--majeur);
+		font-weight: 600;
+	}
+</style>

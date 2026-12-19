@@ -19,7 +19,8 @@ const TIER: Record<string, number> = { s: 2, a: 1 };
 export function importance(m: Match, evt: Evenement | undefined, majeur: boolean): number {
 	let i = 1 + (TIER[evt?.tier ?? ''] ?? 0) + (majeur ? 1 : 0);
 	const n = niveauPhase(m.phase);
-	if (n === 'finale' || n === 'elimination') i += 1;
+	if (n === 'finale') i += 2;
+	else if (n === 'elimination' || n === 'phase-finale') i += 1;
 	return Math.min(5, i);
 }
 export const LIBELLE_IMPORTANCE = ['', 'Faible', 'Moyen', 'Important', 'Très important', 'Capital'];
@@ -134,4 +135,36 @@ export function avecSans(ms: Match[], joueur: string): { avec: { games: number; 
 		}
 	const f = (c: { g: number; v: number }) => ({ games: c.g, pct: c.g ? c.v / c.g : null });
 	return { avec: f(t.avec), sans: f(t.sans) };
+}
+
+type Ligne = { v: number; d: number; pct: number | null };
+const ligne = (ms: Match[]): Ligne => bilan(ms);
+
+/** Résultats par niveau de compétition : majeurs à part, puis niveau du tournoi (S = le plus relevé). */
+export function parNiveau(ms: Match[], ctx: Contexte): ({ niveau: string } & Ligne)[] {
+	const groupes = new Map<string, Match[]>();
+	for (const m of ms.filter(compte)) {
+		const e = ctx.evenement(m.evenement);
+		const cle = e && ctx.majeur(e) ? 'Majeurs' : e?.tier ? `Niveau ${e.tier.toUpperCase()}` : 'Niveau inconnu';
+		groupes.set(cle, [...(groupes.get(cle) ?? []), m]);
+	}
+	const ordre = ['Majeurs', 'Niveau S', 'Niveau A', 'Niveau B', 'Niveau C', 'Niveau D', 'Niveau inconnu'];
+	return ordre.filter((k) => groupes.has(k)).map((niveau) => ({ niveau, ...ligne(groupes.get(niveau)!) }));
+}
+
+export function parFormat(ms: Match[]): ({ format: string } & Ligne)[] {
+	const groupes = new Map<number, Match[]>();
+	for (const m of ms.filter(compte)) groupes.set(m.bestOf, [...(groupes.get(m.bestOf) ?? []), m]);
+	return [...groupes].sort((a, b) => a[0] - b[0]).map(([bo, l]) => ({ format: `BO${bo}`, ...ligne(l) }));
+}
+
+/** Les moments qui font une saison : finales, matchs à élimination, matchs serrés. */
+export function situations(ms: Match[]) {
+	const finis = ms.filter(compte);
+	const compter = (l: Match[]) => ({ v: l.filter((m) => resultat(m) === 'V').length, total: l.length });
+	return {
+		finales: compter(finis.filter((m) => niveauPhase(m.phase) === 'finale')),
+		elimination: compter(finis.filter((m) => niveauPhase(m.phase) === 'elimination')),
+		serres: compter(finis.filter(serre)),
+	};
 }

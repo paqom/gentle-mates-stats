@@ -308,6 +308,19 @@ a.verre:hover {
 	background: var(--eq, var(--accent));
 }
 
+@media (max-width: 520px) {
+	.tableau th,
+	.tableau td {
+		padding: 0.55rem 0.45rem;
+	}
+	.barre-fond {
+		width: 2.6rem;
+	}
+	.carte {
+		padding: 0.9rem;
+	}
+}
+
 /* Pied de page */
 .pied {
 	margin-left: var(--largeur-nav);

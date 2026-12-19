@@ -1,9 +1,176 @@
 ---
+// Vue d'ensemble « coach » : prochain match, état de chaque équipe sur la saison, résultats qui comptent.
 import Base from '../layouts/Base.astro';
-import VueAnnee from '../components/VueAnnee.astro';
-import { annees } from '../lib/site.ts';
-// L'accueil montre l'année la plus récente qui a des matchs (ou l'année en cours).
+import CarteEquipe from '../components/CarteEquipe.astro';
+import Importance from '../components/Importance.astro';
+import LigneMatch from '../components/LigneMatch.astro';
+import { abrege, anneeCourante, annees, dateHeure, derniereSaison, donnees, equipe, estArchive, evenement, importanceMatch, nomCourt } from '../lib/site.ts';
+import { compte } from '../lib/stats.ts';
+
+const { matchs, equipes } = donnees();
+const annee = anneeCourante();
+const actives = equipes.filter((e) => !estArchive(e) && derniereSaison(e.id) !== null);
+const prochain = matchs.find((m) => m.etat === 'a-venir' || m.etat === 'en-cours');
+const ilYaUnAn = new Date(Date.now() - 365 * 86_400_000).toISOString();
+const joues = matchs.filter(compte);
+const quiComptent = joues.filter((m) => m.date >= ilYaUnAn && importanceMatch(m) >= 4).slice(-8).reverse();
+const derniers = joues.slice(-6).reverse();
+const maj = joues.at(-1)?.date;
 ---
 <Base titre="Accueil" rubrique="accueil">
-	<VueAnnee annee={annees()[0]} />
+	<header class="entete">
+		<div>
+			<p class="sur-titre">Tableau de bord du coach · saison {annee}</p>
+			<h1>Vue d'ensemble</h1>
+		</div>
+		{maj && <p class="discret maj">Dernier résultat enregistré : {dateHeure(maj)}</p>}
+	</header>
+
+	{prochain && (
+		<a class:list={['hero', 'verre', `eq-${prochain.equipe}`]} href={`/matchs/${prochain.id}/`}>
+			<span class="hero-haut">
+				<span class="hero-badge">{prochain.etat === 'en-cours' ? 'En direct' : 'À l’affiche'}</span>
+				<span class="hero-jeu">{nomCourt(equipe(prochain.equipe))}</span>
+			</span>
+			<span class="hero-corps">
+				<span class="hero-quand">
+					<span class="sur-titre">{dateHeure(prochain.date).split(' ').slice(0, 3).join(' ')}</span>
+					<span class="hero-heure chiffres">{new Date(prochain.date).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' })}</span>
+				</span>
+				<span class="hero-adv"><span class="hero-vs">vs</span>{prochain.adversaire.nom}</span>
+			</span>
+			<span class="hero-bas">
+				<span>{evenement(prochain.evenement).nom}{prochain.phase ? ` · ${prochain.phase}` : ''} · BO{prochain.bestOf}</span>
+				<Importance n={importanceMatch(prochain)} />
+			</span>
+		</a>
+	)}
+
+	<h2>Les équipes · {annee}</h2>
+	<div class="grille-equipes">{actives.map((e) => <CarteEquipe e={e} annee={Math.min(annee, derniereSaison(e.id)!)} />)}</div>
+
+	<p class="aide creux carte">
+		<strong>Comment lire :</strong> le <em>score d'enjeu</em> pèse chaque match selon son importance (tournoi de haut niveau, majeur, finale, match à élimination). Plus il dépasse le % de victoires, plus l'équipe gagne les matchs qui comptent ; plus il est bas, plus elle les perd.
+	</p>
+
+	{quiComptent.length > 0 && (
+		<section>
+			<h2>Les résultats qui comptent</h2>
+			<p class="discret sous-titre">Matchs d'importance « Très important » ou « Capital » sur les 12 derniers mois.</p>
+			<ul class="liste">{quiComptent.map((m) => <LigneMatch m={m} avecEquipe />)}</ul>
+		</section>
+	)}
+
+	<section>
+		<h2>Derniers résultats</h2>
+		<ul class="liste">{derniers.map((m) => <LigneMatch m={m} avecEquipe />)}</ul>
+	</section>
+
+	<nav class="onglets" aria-label="Bilans par année">
+		{annees().map((a) => <a class="bouton" href={`/annee/${a}/`}>Bilan {a}</a>)}
+	</nav>
 </Base>
+<style>
+	.maj {
+		margin: 0;
+		font-size: 0.85rem;
+	}
+	.hero {
+		--eq: var(--accent);
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+		padding: 1.4rem 1.5rem;
+		overflow: hidden;
+		background:
+			linear-gradient(120deg, color-mix(in srgb, var(--accent) 45%, transparent), transparent 70%),
+			linear-gradient(150deg, #ffffff17, #ffffff07 60%);
+	}
+	.hero::after {
+		content: '';
+		position: absolute;
+		left: 1.5rem;
+		right: 1.5rem;
+		bottom: 0;
+		height: 5px;
+		border-radius: 5px 5px 0 0;
+		background: var(--eq);
+	}
+	.hero-haut {
+		display: flex;
+		align-items: center;
+		gap: 0.8rem;
+	}
+	.hero-badge {
+		padding: 0.35rem 0.8rem;
+		border-radius: 0.6rem;
+		background: var(--texte);
+		color: var(--fond);
+		font: italic 800 0.95rem/1 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
+	}
+	.hero-jeu {
+		font-weight: 600;
+		letter-spacing: 0.16em;
+		text-transform: uppercase;
+	}
+	.hero-corps {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: flex-end;
+		justify-content: space-between;
+		gap: 1rem;
+	}
+	.hero-quand {
+		display: flex;
+		flex-direction: column;
+	}
+	.hero-quand .sur-titre {
+		color: var(--texte);
+		margin: 0;
+	}
+	.hero-heure {
+		font: 800 clamp(3rem, 10vw, 4.5rem)/0.9 'Barlow Condensed', sans-serif;
+	}
+	.hero-adv {
+		font: 800 clamp(2rem, 7vw, 3.6rem)/0.9 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
+		text-align: right;
+	}
+	.hero-vs {
+		display: block;
+		font-size: 1rem;
+		letter-spacing: 0.1em;
+		color: var(--texte-2);
+	}
+	.hero-bas {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		gap: 0.5rem 1rem;
+		font-weight: 600;
+	}
+	.grille-equipes {
+		display: grid;
+		gap: 1.1rem;
+		grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr));
+	}
+	.aide {
+		margin: 1.5rem 0 0;
+		font-size: 0.9rem;
+		color: var(--texte-2);
+	}
+	.aide strong,
+	.aide em {
+		color: var(--texte);
+	}
+	.sous-titre {
+		margin: -0.6rem 0 1rem;
+	}
+	.liste {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+</style>

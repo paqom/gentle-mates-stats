@@ -1,6 +1,6 @@
 // npm run effectifs : met à jour les effectifs actuels et les photos (PandaScore).
 // Les photos sont recopiées sur le site (public/joueurs/), jamais affichées depuis PandaScore.
-import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { appendFileSync, mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 import sharp from 'sharp';
@@ -27,8 +27,12 @@ async function photo(url: string, id: string): Promise<boolean> {
 
 let joueurs: Joueur[] = chargerDonnees().joueurs;
 for (const equipe of chargerDonnees().equipes.filter((e) => e.ids.pandascore && (!e.fin || e.fin >= aujourdhui))) {
-	const r = await fetch(`https://api.pandascore.co/teams/${equipe.ids.pandascore}`, { headers: entetes });
-	if (!r.ok) throw new Error(`PandaScore ${equipe.id} : HTTP ${r.status}`);
+	const r = await fetch(`https://api.pandascore.co/teams/${equipe.ids.pandascore}`, { headers: entetes }).catch(() => null);
+	if (!r?.ok) {
+		// Pas bloquant : noté dans le journal du robot (qui ouvre un ticket), les autres équipes continuent.
+		appendFileSync('robot-journal.txt', `Effectifs ${equipe.id} : PandaScore indisponible (${r?.status ?? 'réseau'}).\n`);
+		continue;
+	}
 	const t = (await r.json()) as { players?: JoueurBrut[] };
 	const maj = majEffectif(joueurs, equipe, (t.players ?? []).filter((p) => typeof p.id === 'number' && typeof p.name === 'string'));
 	joueurs = maj.joueurs;

@@ -7,7 +7,7 @@ import { records } from '../../lib/stats.ts';
 const blocs = donnees().equipes.map((e) => ({ e, rs: records(matchsEquipe(e.id), e.jeu) })).filter((b) => b.rs.length);
 const fmt = (v: number) => v.toLocaleString('fr-FR', { maximumFractionDigits: 2 });
 ---
-<Base titre="Records" rubrique="plus">
+<Base titre="Records" rubrique="records">
 	<div class="entete"><div><p class="sur-titre">Toutes les saisons</p><h1>Records</h1></div></div>
 	{blocs.length === 0 && <p class="creux carte">Les records apparaîtront avec les premiers résultats.</p>}
 	{blocs.map(({ e, rs }) => (

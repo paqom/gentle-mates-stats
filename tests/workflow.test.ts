@@ -22,10 +22,11 @@ test('robot : droits limités à écrire le code et ouvrir des tickets, rien d�
 	assert.match(y, /^concurrency:/m);
 });
 
-test('robot : seuls les fichiers de data/ sont enregistrés, après les tests', () => {
+test('robot : seuls data/ et les photos des joueurs sont enregistrés, après les tests', () => {
 	const y = lire('robot.yml');
 	const ajouts = [...y.matchAll(/git add (.+)/g)].map((m) => m[1].trim());
-	assert.deepEqual(ajouts, ['data/']);
+	assert.deepEqual(ajouts, ['data/ public/joueurs/']);
+	assert.match(y, /npm run effectifs/); // effectifs et photos tenus à jour
 	assert.ok(y.indexOf('npm test') < y.indexOf('git commit'));
 	assert.match(y, /PANDASCORE_TOKEN: \$\{\{ secrets\.PANDASCORE_TOKEN \}\}/);
 	assert.doesNotMatch(y, /\$\{\{[^}]*(github\.event|inputs)\.[^}]*\}\}/); // aucun texte extérieur injecté dans une commande

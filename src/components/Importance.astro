@@ -1,0 +1,41 @@
+---
+// Importance d'un match (1 à 5) : jauge + mot, jamais la couleur seule.
+import { LIBELLE_IMPORTANCE } from '../lib/analyse.ts';
+
+interface Props {
+	n: number;
+}
+const { n } = Astro.props;
+---
+<span class="importance" title="Importance : niveau du tournoi, majeur, finale ou élimination">
+	<span class="jauge" aria-hidden="true">{[1, 2, 3, 4, 5].map((i) => <span class:list={['cran', i <= n && 'plein', n >= 4 && 'fort']} />)}</span>
+	<span class="mot">{LIBELLE_IMPORTANCE[n]}</span>
+</span>
+<style>
+	.importance {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		font-size: 0.75rem;
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+		color: var(--texte-2);
+	}
+	.jauge {
+		display: inline-flex;
+		gap: 2px;
+	}
+	.cran {
+		width: 0.45rem;
+		height: 0.8rem;
+		border-radius: 2px;
+		background: #ffffff26;
+	}
+	.plein {
+		background: var(--texte);
+	}
+	.plein.fort {
+		background: var(--majeur);
+	}
+</style>

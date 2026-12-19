@@ -5,7 +5,7 @@ import { faceAFace } from '../../lib/stats.ts';
 
 const blocs = donnees().equipes.map((e) => ({ e, lignes: faceAFace(matchsEquipe(e.id)) })).filter((b) => b.lignes.length);
 ---
-<Base titre="Face-à-face" rubrique="plus">
+<Base titre="Face-à-face" rubrique="adversaires">
 	<div class="entete"><div><p class="sur-titre">Toutes les saisons</p><h1>Face-à-face</h1></div></div>
 	{blocs.length === 0 && <p class="creux carte">Les face-à-face apparaîtront avec les premiers résultats.</p>}
 	{blocs.map(({ e, lignes }) => (

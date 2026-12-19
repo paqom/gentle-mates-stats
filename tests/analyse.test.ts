@@ -29,6 +29,8 @@ test('importance de 1 à 5 : niveau du tournoi, majeur, enjeu du match', () => {
 	assert.equal(importance(m({}), evt(), false), 1);
 	assert.equal(importance(m({ phase: 'Grand final' }), evt({ tier: 's' }), true), 5);
 	assert.equal(importance(m({ phase: 'Lower bracket final' }), evt({ tier: 'a' }), false), 3);
+	assert.equal(importance(m({ phase: 'Semifinal 1' }), evt({ tier: 'c' }), false), 2); // phase finale : +1
+	assert.equal(importance(m({ phase: 'Grand final' }), evt({ tier: 'c' }), false), 3); // finale : +2
 });
 
 test('match serré : décidé à la dernière manche possible', () => {
@@ -96,4 +98,26 @@ test('objectif de saison : majeurs joués sur l’objectif, titres', async () =>
 	assert.equal(a.titresMajeurs, 1);
 	assert.equal(a.cible, OBJECTIFS['gm-val'].cible);
 	assert.equal(avancement('inconnue', ms, ctx), null);
+});
+
+test('par niveau de tournoi : majeurs à part, puis S, A, B…', async () => {
+	const { parNiveau } = await import('../src/lib/analyse.ts');
+	const e = [evt({ id: 'maj', nom: 'Masters', tier: 's' }), evt({ id: 's', tier: 's' }), evt({ id: 'c', tier: 'c' }), evt({ id: 'x' })];
+	const ctx = { evenement: (id: string) => e.find((x) => x.id === id), majeur: (x: Evenement) => x.nom === 'Masters' };
+	const ms = [m({ evenement: 'maj', r: 'DD' }), m({ evenement: 's' }), m({ evenement: 'c' }), m({ evenement: 'c', r: 'DD' }), m({ evenement: 'x' })];
+	assert.deepEqual(
+		parNiveau(ms, ctx).map((l) => [l.niveau, l.v, l.d]),
+		[['Majeurs', 0, 1], ['Niveau S', 1, 0], ['Niveau C', 1, 1], ['Niveau inconnu', 1, 0]],
+	);
+});
+
+test('par format : BO1, BO3, BO5…', async () => {
+	const { parFormat } = await import('../src/lib/analyse.ts');
+	assert.deepEqual(parFormat([m({ r: 'VV' }), m({ r: 'VDD' }), m({ r: 'V', bestOf: 1 })]).map((l) => [l.format, l.v, l.d]), [['BO1', 1, 0], ['BO3', 1, 1]]);
+});
+
+test('situations : finales, élimination, matchs serrés (gagnés / joués)', async () => {
+	const { situations } = await import('../src/lib/analyse.ts');
+	const s = situations([m({ r: 'VDV', phase: 'Grand final' }), m({ r: 'DD', phase: 'Lower bracket final' }), m({ r: 'DVD' })]);
+	assert.deepEqual(s, { finales: { v: 1, total: 1 }, elimination: { v: 0, total: 1 }, serres: { v: 1, total: 2 } });
 });

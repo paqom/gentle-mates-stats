@@ -4,6 +4,7 @@ import { chargerDonnees, type Donnees } from './donnees.ts';
 import { JEUX } from './jeux.ts';
 import type { Equipe, Evenement, Match } from './schema.ts';
 import { annee, bilan, estMajeur } from './stats.ts';
+import { importance, type Contexte } from './analyse.ts';
 
 let cache: Donnees | null = null;
 export function donnees(): Donnees {
@@ -35,7 +36,11 @@ export const estArchive = (e: Equipe): boolean => !!e.fin && e.fin < new Date().
 
 /** Dernière saison jouée par l'équipe (sa page par défaut). */
 export function derniereSaison(id: string): number | null {
-	const ans = matchsEquipe(id).map(annee);
+	// Saison du dernier match déjà joué (une saison qui n'a que des matchs à venir ne compte pas encore).
+	const maintenant = new Date().toISOString();
+	const ms = matchsEquipe(id);
+	const passes = ms.filter((m) => m.date <= maintenant);
+	const ans = (passes.length ? passes : ms).map(annee);
 	return ans.length ? Math.max(...ans) : null;
 }
 
@@ -84,3 +89,19 @@ export function dateHeure(iso: string): string {
 }
 
 export { bilan };
+
+export const contexte: Contexte = { evenement: (id) => donnees().evenements.find((e) => e.id === id), majeur: (e) => majeur(e) };
+export const importanceMatch = (m: Match): number => importance(m, evenement(m.evenement), matchMajeur(m));
+
+/** Drapeau (emoji) et nom du pays en français à partir du code ISO à 2 lettres. */
+export function pays(code?: string): { drapeau: string; nom: string } | null {
+	if (!code || !/^[A-Z]{2}$/.test(code)) return null;
+	const drapeau = String.fromCodePoint(...[...code].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65));
+	let nom = code;
+	try {
+		nom = new Intl.DisplayNames('fr', { type: 'region' }).of(code) ?? code;
+	} catch {}
+	return { drapeau, nom };
+}
+
+export const initiales = (pseudo: string): string => (pseudo.replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?').toUpperCase();

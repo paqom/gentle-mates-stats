@@ -5,7 +5,7 @@ import { donnees } from '../../lib/site.ts';
 
 const prochains = donnees().matchs.filter((m) => m.etat === 'a-venir' || m.etat === 'en-cours');
 ---
-<Base titre="Calendrier" rubrique="plus">
+<Base titre="Calendrier" rubrique="calendrier">
 	<div class="entete"><div><p class="sur-titre">Heure de Paris</p><h1>Calendrier</h1></div></div>
 	{prochains.length === 0 ? <p class="creux carte">Aucun match annoncé pour l'instant.</p> : <ul class="liste">{prochains.map((m) => <LigneMatch m={m} />)}</ul>}
 </Base>

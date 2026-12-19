@@ -1,10 +1,16 @@
 ---
+// Page d'une équipe pour une saison, pensée pour un coach : objectif, chiffres qui comptent,
+// parcours tournoi par tournoi, niveau de compétition, formats, effectif, adversaires, matchs.
 import Base from '../../../layouts/Base.astro';
+import Alertes from '../../../components/Alertes.astro';
 import Courbe from '../../../components/Courbe.astro';
 import LigneMatch from '../../../components/LigneMatch.astro';
+import Objectif from '../../../components/Objectif.astro';
+import Portrait from '../../../components/Portrait.astro';
 import { JEUX } from '../../../lib/jeux.ts';
-import { donnees, equipe, joueur, matchsEquipe, nomEquipe, pourcent } from '../../../lib/site.ts';
-import { annee as anneeDe, bilan, meilleureSerie, parMap, parPerso, serieEnCours } from '../../../lib/stats.ts';
+import { alertes, bilanParEvenement, maps as compterMaps, parFormat, parNiveau, performancePonderee, situations } from '../../../lib/analyse.ts';
+import { abrege, contexte, derniereSaison, donnees, equipe, estArchive, evenement, joueur, majeur, matchsEquipe, nomCourt, pays, pourcent } from '../../../lib/site.ts';
+import { annee as anneeDe, bilan, faceAFace, meilleureSerie, parMap, parPerso, serieEnCours } from '../../../lib/stats.ts';
 
 export function getStaticPaths() {
 	return donnees().equipes.flatMap((e) => [...new Set(matchsEquipe(e.id).map(anneeDe))].map((a) => ({ params: { equipe: e.id, annee: String(a) } })));
@@ -14,49 +20,145 @@ const annee = Number(Astro.params.annee);
 const fiche = JEUX[e.jeu];
 const ms = matchsEquipe(e.id, annee);
 const b = bilan(ms);
+const pond = performancePonderee(ms, contexte);
+const mp = compterMaps(ms);
+const sit = situations(ms);
 const serie = serieEnCours(ms);
 const record = meilleureSerie(ms);
-const maps = fiche.aDesMaps ? parMap(ms) : [];
+const tournois = bilanParEvenement(ms, evenement).reverse();
+const niveaux = parNiveau(ms, contexte);
+const formats = parFormat(ms);
+const adversaires = faceAFace(ms).slice(0, 10);
+const listeMaps = fiche.aDesMaps ? parMap(ms) : [];
 const persos = parPerso(ms);
 const autresAnnees = [...new Set(matchsEquipe(e.id).map(anneeDe))].sort((a, b) => b - a);
+const saisonActuelle = annee === derniereSaison(e.id) && !estArchive(e);
+const effectif = saisonActuelle ? donnees().joueurs.filter((j) => j.equipe === e.id) : [];
+const lPct = (p: number | null) => `l${Math.round((p ?? 0) * 20) * 5}`;
+const ratio = (x: { v: number; total: number }) => (x.total ? `${x.v} / ${x.total}` : '—');
+const ISSUE: Record<string, string> = { Vainqueur: 'issue-or', Finaliste: 'issue-argent', 'Éliminé': 'issue-neutre', 'En cours': 'issue-encours' };
 ---
-<Base titre={`${nomEquipe(e)} ${annee}`} rubrique="jeux">
-	<div class="entete">
-		<div><p class="sur-titre">Saison {annee}</p><h1>{nomEquipe(e)}</h1></div>
+<Base titre={`${nomCourt(e)} ${annee}`} rubrique={e.id}>
+	<div class:list={['tete-equipe', `eq-${e.id}`]}>
+		<span class="te-abrege">{abrege(e)}</span>
+		<div>
+			<p class="sur-titre">Saison {annee}{estArchive(e) ? ' · équipe archivée' : ''}</p>
+			<h1>{nomCourt(e)}</h1>
+		</div>
 	</div>
 	<nav class="onglets" aria-label="Choisir la saison">
-		{autresAnnees.map((a) => <a class="bouton relief" href={`/jeux/${e.id}/${a}/`} aria-current={a === annee ? 'page' : undefined}>{a}</a>)}
+		{autresAnnees.map((a) => <a class="bouton" href={`/jeux/${e.id}/${a}/`} aria-current={a === annee ? 'page' : undefined}>{a}</a>)}
 	</nav>
 
-	<div data-partage-zone data-partage-titre={`${nomEquipe(e)} · saison ${annee}`}>
-	<div class="chiffres-cles">
-		<div class="creux carte"><p class="sur-titre">Bilan</p><p class="gros chiffres">{b.v} V – {b.d} D</p></div>
-		<div class="creux carte"><p class="sur-titre">Victoires</p><p class="gros chiffres">{pourcent(b.pct)}</p></div>
-		<div class="creux carte"><p class="sur-titre">Série en cours</p><p class="gros chiffres">{serie ? `${serie.longueur} ${serie.type}` : '—'}</p></div>
-		<div class="creux carte"><p class="sur-titre">Meilleure série</p><p class="gros chiffres">{record ? `${record.longueur} V` : '—'}</p></div>
+	<div data-partage-zone data-partage-titre={`${nomCourt(e)} · saison ${annee}`} class:list={[`eq-${e.id}`]}>
+		<div class="haut">
+			<div class="verre carte"><Objectif equipe={e.id} matchs={ms} detail /></div>
+			<div class="verre carte">
+				<p class="sur-titre">Points d'attention</p>
+				<Alertes alertes={alertes(ms)} />
+				{alertes(ms).length === 0 && <p class="discret">Rien de marquant cette saison.</p>}
+			</div>
+		</div>
+
+		<dl class="kpi chiffres">
+			<div class="verre"><dt>Victoires</dt><dd>{pourcent(b.pct)}</dd><span>{b.v} V – {b.d} D</span></div>
+			<div class="verre"><dt>Score d'enjeu</dt><dd>{pourcent(pond)}</dd><span>victoires pesées par l'importance</span></div>
+			<div class="verre"><dt>Maps</dt><dd class:list={[mp.ecart > 0 ? 'plus' : mp.ecart < 0 ? 'moins' : '']}>{mp.v + mp.d ? `${mp.ecart > 0 ? '+' : ''}${mp.ecart}` : '—'}</dd><span>{mp.v} gagnées – {mp.d} perdues</span></div>
+			<div class="verre"><dt>Finales</dt><dd>{ratio(sit.finales)}</dd><span>gagnées / jouées</span></div>
+			<div class="verre"><dt>Élimination directe</dt><dd>{ratio(sit.elimination)}</dd><span>matchs « gagne ou rentre » gagnés</span></div>
+			<div class="verre"><dt>Matchs serrés</dt><dd>{ratio(sit.serres)}</dd><span>décidés à la dernière map</span></div>
+			<div class="verre"><dt>Série en cours</dt><dd>{serie ? `${serie.longueur} ${serie.type}` : '—'}</dd><span>{serie ? (serie.type === 'V' ? 'victoires de suite' : 'défaites de suite') : ''}</span></div>
+			<div class="verre"><dt>Meilleure série</dt><dd>{record ? `${record.longueur} V` : '—'}</dd><span>victoires de suite</span></div>
+		</dl>
+		<button class="bouton partager" type="button" data-partage>Partager en image</button>
 	</div>
-	<button class="bouton relief partager" type="button" data-partage>Partager en image</button>
-	</div>
+
+	{tournois.length > 0 && (
+		<section>
+			<h2>Parcours tournoi par tournoi</h2>
+			<div class="verre carte defile">
+				<table class="tableau">
+					<thead><tr><th scope="col">Tournoi</th><th scope="col">Résultat</th><th scope="col">Matchs</th><th scope="col">Maps</th><th scope="col">Dernier tour</th></tr></thead>
+					<tbody>
+						{tournois.map((t) => (
+							<tr>
+								<td class="t-nom">{majeur(t.evenement) && <span class="badge badge-majeur">Majeur</span>} {t.evenement.nom}</td>
+								<td><span class:list={['issue', ISSUE[t.issue]]}>{t.issue === 'Vainqueur' ? '🏆 ' : ''}{t.issue}</span></td>
+								<td>{t.v} V – {t.d} D</td>
+								<td>{t.maps.v} – {t.maps.d}</td>
+								<td class="discret">{t.dernierePhase ?? '—'}</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</div>
+		</section>
+	)}
 
 	<h2>Évolution de la saison</h2>
 	<Courbe matchs={ms} />
 
-	<nav class="onglets" aria-label="Sections">
-		<a class="bouton relief" href="#matchs">Matchs</a>
-		{maps.length > 0 && <a class="bouton relief" href="#maps">Maps</a>}
-		{persos.length > 0 && <a class="bouton relief" href="#persos">{fiche.persoLabel ?? 'Personnage'}s</a>}
-	</nav>
+	<div class="deux">
+		{niveaux.length > 0 && (
+			<section>
+				<h2>Selon le niveau du tournoi</h2>
+				<div class="verre carte defile">
+					<table class="tableau">
+						<thead><tr><th scope="col">Niveau</th><th scope="col">V – D</th><th scope="col">% victoires</th></tr></thead>
+						<tbody>{niveaux.map((l) => <tr><td>{l.niveau}</td><td>{l.v} – {l.d}</td><td><span class="barre-pct"><span class="barre-fond"><span class:list={['barre', lPct(l.pct)]} /></span>{pourcent(l.pct)}</span></td></tr>)}</tbody>
+					</table>
+					<p class="note discret">Niveau S = compétitions les plus relevées (niveaux fournis par PandaScore).</p>
+				</div>
+			</section>
+		)}
+		{formats.length > 0 && (
+			<section>
+				<h2>Selon le format</h2>
+				<div class="verre carte defile">
+					<table class="tableau">
+						<thead><tr><th scope="col">Format</th><th scope="col">V – D</th><th scope="col">% victoires</th></tr></thead>
+						<tbody>{formats.map((l) => <tr><td>{l.format}</td><td>{l.v} – {l.d}</td><td><span class="barre-pct"><span class="barre-fond"><span class:list={['barre', lPct(l.pct)]} /></span>{pourcent(l.pct)}</span></td></tr>)}</tbody>
+					</table>
+					<p class="note discret">BO3 = premier à 2 maps, BO5 = premier à 3…</p>
+				</div>
+			</section>
+		)}
+	</div>
 
-	<h2 id="matchs">Matchs</h2>
-	<ul class="liste">{[...ms].reverse().map((m) => <LigneMatch m={m} />)}</ul>
-
-	{maps.length > 0 && (
+	{effectif.length > 0 && (
 		<section>
-			<h2 id="maps">Maps</h2>
-			<div class="relief carte defile">
+			<h2>Effectif actuel</h2>
+			<ul class="effectif">
+				{effectif.map((j) => { const p = pays(j.pays); return (
+					<li><a class="verre joueur-carte" href={`/joueurs/${j.id}/`}>
+						<Portrait j={j} />
+						<span class="jc-pseudo">{j.pseudo}</span>
+						{p && <span class="discret"><span aria-hidden="true">{p.drapeau}</span> {p.nom}</span>}
+					</a></li>
+				); })}
+			</ul>
+		</section>
+	)}
+
+	{adversaires.length > 0 && (
+		<section>
+			<h2>Adversaires les plus joués</h2>
+			<div class="verre carte defile">
 				<table class="tableau">
-					<thead><tr><th>Map</th><th>Joués</th><th>V</th><th>D</th><th>% victoires</th></tr></thead>
-					<tbody>{maps.map((x) => <tr><td>{x.map}</td><td>{x.v + x.d}</td><td>{x.v}</td><td>{x.d}</td><td><span class="barre-pct"><span class="barre-fond"><span class:list={['barre', `l${Math.round(x.pct * 20) * 5}`]} /></span>{pourcent(x.pct)}</span></td></tr>)}</tbody>
+					<thead><tr><th scope="col">Adversaire</th><th scope="col">Matchs</th><th scope="col">V – D</th><th scope="col">Bilan</th></tr></thead>
+					<tbody>{adversaires.map((a) => <tr><td>{a.nom}</td><td>{a.v + a.d}</td><td>{a.v} – {a.d}</td><td><span class:list={['bilan-mot', a.v > a.d ? 'plus' : a.v < a.d ? 'moins' : '']}>{a.v > a.d ? 'Favorable' : a.v < a.d ? 'Défavorable' : 'Équilibré'}</span></td></tr>)}</tbody>
+				</table>
+			</div>
+		</section>
+	)}
+
+	{listeMaps.length > 0 && (
+		<section>
+			<h2>Maps</h2>
+			<div class="verre carte defile">
+				<table class="tableau">
+					<thead><tr><th scope="col">Map</th><th scope="col">Jouées</th><th scope="col">V</th><th scope="col">D</th><th scope="col">% victoires</th></tr></thead>
+					<tbody>{listeMaps.map((x) => <tr><td>{x.map}</td><td>{x.v + x.d}</td><td>{x.v}</td><td>{x.d}</td><td><span class="barre-pct"><span class="barre-fond"><span class:list={['barre', lPct(x.pct)]} /></span>{pourcent(x.pct)}</span></td></tr>)}</tbody>
 				</table>
 			</div>
 		</section>
@@ -64,53 +166,141 @@ const autresAnnees = [...new Set(matchsEquipe(e.id).map(anneeDe))].sort((a, b) =
 
 	{persos.length > 0 && (
 		<section>
-			<h2 id="persos">{fiche.persoLabel ?? 'Personnage'}s joués</h2>
-			<div class="relief carte defile">
+			<h2>{fiche.persoLabel ?? 'Personnage'}s joués</h2>
+			<div class="verre carte defile">
 				<table class="tableau">
-					<thead><tr><th>Joueur</th><th>{fiche.persoLabel ?? 'Personnage'}</th><th>Games</th><th>% victoires</th></tr></thead>
-					<tbody>{persos.map((p) => { const j = joueur(p.joueur); return <tr><td>{j.lien ? <a href={j.lien}>{j.pseudo}</a> : j.pseudo}</td><td>{p.perso}</td><td>{p.games}</td><td>{pourcent(p.pct)}</td></tr>; })}</tbody>
+					<thead><tr><th scope="col">Joueur</th><th scope="col">{fiche.persoLabel ?? 'Personnage'}</th><th scope="col">Games</th><th scope="col">% victoires</th></tr></thead>
+					<tbody>{persos.slice(0, 25).map((p) => { const j = joueur(p.joueur); return <tr><td>{j.lien ? <a href={j.lien}>{j.pseudo}</a> : j.pseudo}</td><td>{p.perso}</td><td>{p.games}</td><td>{pourcent(p.pct)}</td></tr>; })}</tbody>
 				</table>
 			</div>
 		</section>
 	)}
+
+	<h2 id="matchs">Tous les matchs</h2>
+	<ul class="liste">{[...ms].reverse().map((m) => <LigneMatch m={m} />)}</ul>
 </Base>
 <style>
-	.chiffres-cles {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+	.tete-equipe {
+		display: flex;
+		align-items: center;
 		gap: 1rem;
+	}
+	.te-abrege {
+		display: grid;
+		place-items: center;
+		min-width: 4.2rem;
+		height: 4.2rem;
+		padding: 0 0.5rem;
+		border-radius: 1.1rem;
+		background: var(--eq);
+		color: var(--fond);
+		font: italic 800 1.7rem/1 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
+		box-shadow: 0 0 40px color-mix(in srgb, var(--eq) 45%, transparent);
+	}
+	.haut {
+		display: grid;
+		gap: 1rem;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+		margin-bottom: 1rem;
+	}
+	.kpi {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(46%, 10.5rem), 1fr));
+		gap: 0.8rem;
+		margin: 0;
+	}
+	.kpi div {
+		display: flex;
+		flex-direction: column;
+		padding: 0.9rem 1rem;
+		border-radius: 1.1rem;
+	}
+	.kpi dt {
+		font-size: 0.7rem;
+		font-weight: 600;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		color: var(--texte-2);
+	}
+	.kpi dd {
+		margin: 0.2rem 0;
+		font: 800 clamp(1.8rem, 6vw, 2.3rem)/1 'Barlow Condensed', sans-serif;
+	}
+	@media (max-width: 520px) {
+		.kpi div {
+			padding: 0.7rem 0.75rem;
+		}
+	}
+	.kpi span {
+		font-size: 0.78rem;
+		color: var(--texte-2);
+	}
+	.plus {
+		color: var(--victoire);
+	}
+	.moins {
+		color: var(--defaite);
 	}
 	.partager {
 		margin-top: 1rem;
 	}
-	.chiffres-cles p {
-		margin: 0;
+	.t-nom {
+		white-space: normal !important;
+		min-width: 11rem;
+		font-weight: 600;
 	}
-	.gros {
-		font: 600 1.6rem/1.2 'Barlow Condensed', sans-serif;
+	.issue {
+		font-weight: 700;
+	}
+	.issue-or {
+		color: var(--majeur);
+	}
+	.issue-argent {
+		color: var(--texte);
+	}
+	.issue-neutre {
+		color: var(--texte-2);
+	}
+	.issue-encours {
+		color: var(--accent);
+	}
+	.deux {
+		display: grid;
+		gap: 0 1.2rem;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+	}
+	.note {
+		margin: 0.6rem 0 0;
+		font-size: 0.8rem;
+	}
+	.bilan-mot {
+		font-weight: 700;
+	}
+	.effectif {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		gap: 0.9rem;
+		grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+	}
+	.joueur-carte {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 0.4rem;
+		padding: 1rem 0.6rem;
+		text-align: center;
+		font-size: 0.85rem;
+	}
+	.jc-pseudo {
+		font: 800 1.35rem/1 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
 	}
 	.liste {
 		list-style: none;
 		margin: 0;
 		padding: 0;
-	}
-	.barre-pct {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.5rem;
-	}
-	.barre-fond {
-		display: inline-block;
-		width: 4rem;
-		height: 0.5rem;
-		border-radius: 4px;
-		background: var(--trait);
-		overflow: hidden;
-	}
-	.barre {
-		display: block;
-		height: 100%;
-		border-radius: 4px;
-		background: var(--texte);
 	}
 </style>

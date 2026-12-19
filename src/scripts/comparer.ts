@@ -88,7 +88,7 @@ if (racine) {
 			corps.append(tr);
 		}
 		manquants.textContent = c.manquants.length ? `Pas encore de données pour : ${c.manquants.join(', ')}.` : '';
-		etat.textContent = `${a.pseudo} (violet) contre ${b.pseudo} (orange). En gras : le meilleur des deux.`;
+		etat.textContent = `${a.pseudo} (rose) contre ${b.pseudo} (bleu). En gras : le meilleur des deux.`;
 	};
 
 	const changerJeu = async (initial: boolean) => {

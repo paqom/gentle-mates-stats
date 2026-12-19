@@ -32,14 +32,18 @@ jobs:
         run: npm run robot
         env:
           PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
+      - name: Effectifs et photos des joueurs (une fois par nuit, ou à la demande)
+        run: if [ "$(date -u +%H)" = "03" ] || [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then npm run effectifs; fi
+        env:
+          PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
       - name: Vérifier puis enregistrer les nouveaux résultats
         run: |
-          if [ -z "$(git status --porcelain -- data/)" ]; then echo "Rien de nouveau."; exit 0; fi
+          if [ -z "$(git status --porcelain -- data/ public/joueurs/)" ]; then echo "Rien de nouveau."; exit 0; fi
           npm run build
           npm test
           git config user.name "gm-robot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add data/ public/joueurs/
           git commit -m "Robot : nouveaux résultats"
           git push
       - name: Ticket quand quelque chose est à regarder à la main

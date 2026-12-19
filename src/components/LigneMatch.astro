@@ -1,28 +1,35 @@
 ---
-// Une ligne de match cliquable : date, adversaire, score, résultat, badges.
+// Une ligne de match cliquable : équipe, date, adversaire, tournoi, score, résultat, importance.
 import Badge from './Badge.astro';
+import Importance from './Importance.astro';
 import type { Match } from '../lib/schema.ts';
-import { dateCourte, dateHeure, evenement, matchMajeur } from '../lib/site.ts';
+import { abrege, dateCourte, dateHeure, equipe, evenement, importanceMatch, matchMajeur } from '../lib/site.ts';
 import { resultat } from '../lib/stats.ts';
 
 interface Props {
 	m: Match;
+	avecEquipe?: boolean;
 }
-const { m } = Astro.props;
+const { m, avecEquipe = false } = Astro.props;
 const r = resultat(m);
 const evt = evenement(m.evenement);
+const e = equipe(m.equipe);
 const etat = m.etat === 'annule' ? 'annule' : m.etat.startsWith('forfait') ? 'forfait' : m.etat === 'a-venir' ? 'a-venir' : m.etat === 'en-cours' ? 'en-cours' : null;
 ---
 <li>
-	<a class="ligne-match relief" href={`/matchs/${m.id}/`}>
-		<span class="lm-date discret chiffres">{m.etat === 'a-venir' ? dateHeure(m.date) : dateCourte(m.date)}</span>
-		<span class="lm-adv">
-			<strong>{m.adversaire.nom}</strong>
-			<span class="lm-evt discret">{evt.nom}{m.phase ? ` · ${m.phase}` : ''}</span>
+	<a class:list={['ligne-match', 'verre', `eq-${m.equipe}`]} href={`/matchs/${m.id}/`}>
+		<span class="lm-haut">
+			{avecEquipe && <span class="lm-eq">{abrege(e)}</span>}
+			<span class="discret chiffres">{m.etat === 'a-venir' ? dateHeure(m.date) : dateCourte(m.date)}</span>
+			<Importance n={importanceMatch(m)} />
 		</span>
-		<span class="lm-score chiffres">{m.score ? `${m.score[0]} – ${m.score[1]}` : `BO${m.bestOf}`}</span>
+		<span class="lm-adv">
+			<span class="lm-vs">vs</span> <strong>{m.adversaire.nom}</strong>
+		</span>
+		<span class="lm-evt discret">{evt.nom}{m.phase ? ` · ${m.phase}` : ''}</span>
+		<span class="lm-score chiffres">{m.score ? `${m.score[0]}–${m.score[1]}` : `BO${m.bestOf}`}</span>
+		<span class="lm-res">{r ? <span class:list={['res', `res-${r}`]} aria-label={r === 'V' ? 'Victoire' : 'Défaite'}>{r}</span> : null}</span>
 		<span class="lm-badges">
-			{r && <Badge type={r} />}
 			{etat && <Badge type={etat} />}
 			{matchMajeur(m) && <Badge type="majeur" />}
 			{m.verification !== 'verifie' && m.etat !== 'a-venir' && <Badge type={m.verification} />}
@@ -31,37 +38,67 @@ const etat = m.etat === 'annule' ? 'annule' : m.etat.startsWith('forfait') ? 'fo
 </li>
 <style>
 	.ligne-match {
+		position: relative;
 		display: grid;
-		grid-template-columns: 1fr auto;
-		grid-template-areas: 'date score' 'adv score' 'badges badges';
-		gap: 0.15rem 0.75rem;
-		padding: 0.75rem 1rem;
-		text-decoration: none;
-		margin-bottom: 0.9rem;
+		grid-template-columns: 1fr auto auto;
+		grid-template-areas: 'haut haut haut' 'adv score res' 'evt evt evt' 'badges badges badges';
+		gap: 0.2rem 0.8rem;
+		align-items: center;
+		padding: 0.85rem 1rem 0.85rem 1.3rem;
+		margin-bottom: 0.75rem;
+		overflow: hidden;
+		border-radius: 1.1rem;
 	}
-	.lm-date {
-		grid-area: date;
-		font-size: 0.8rem;
+	.ligne-match::before {
+		content: '';
+		position: absolute;
+		left: 0;
+		top: 0;
+		bottom: 0;
+		width: 5px;
+		background: var(--eq);
+	}
+	.lm-haut {
+		grid-area: haut;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.4rem 0.9rem;
+		font-size: 0.82rem;
+	}
+	.lm-eq {
+		font: italic 800 0.9rem/1 'Barlow Condensed', sans-serif;
+		color: var(--eq);
+		text-transform: uppercase;
 	}
 	.lm-adv {
 		grid-area: adv;
-		display: flex;
-		flex-direction: column;
 		min-width: 0;
+		font: 800 1.35rem/1.05 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
+	}
+	.lm-vs {
+		font-size: 0.85rem;
+		color: var(--texte-2);
 	}
 	.lm-evt {
+		grid-area: evt;
 		font-size: 0.85rem;
 	}
 	.lm-score {
 		grid-area: score;
-		align-self: center;
-		font: 600 1.4rem/1 'Barlow Condensed', sans-serif;
+		font: 800 1.7rem/1 'Barlow Condensed', sans-serif;
+	}
+	.lm-res {
+		grid-area: res;
 	}
 	.lm-badges {
 		grid-area: badges;
 		display: flex;
 		flex-wrap: wrap;
 		gap: 0.35rem;
-		margin-top: 0.35rem;
+	}
+	.lm-badges:empty {
+		display: none;
 	}
 </style>

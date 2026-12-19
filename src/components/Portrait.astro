@@ -1,0 +1,56 @@
+---
+// Photo du joueur (copiée sur le site) ou, à défaut, un portrait graphique : initiales sur la couleur de l'équipe.
+import type { Joueur } from '../lib/schema.ts';
+import { initiales } from '../lib/site.ts';
+
+interface Props {
+	j: Joueur;
+	taille?: 'petit' | 'moyen' | 'grand';
+}
+const { j, taille = 'moyen' } = Astro.props;
+---
+<span class:list={['portrait', `portrait-${taille}`, j.equipe && `eq-${j.equipe}`]}>
+	{j.photo ? <img src={j.photo.src} alt="" loading="lazy" decoding="async" width="480" height="480" /> : <span class="initiales" aria-hidden="true">{initiales(j.pseudo)}</span>}
+</span>
+<style>
+	.portrait {
+		--eq: var(--accent);
+		position: relative;
+		display: inline-grid;
+		place-items: center;
+		flex: none;
+		overflow: hidden;
+		border-radius: 1.2rem;
+		background: radial-gradient(circle at 30% 20%, color-mix(in srgb, var(--eq) 55%, transparent), #00000080 75%), #15141a;
+		border: 2px solid color-mix(in srgb, var(--eq) 70%, transparent);
+	}
+	.portrait-petit {
+		width: 3rem;
+		height: 3rem;
+		border-radius: 0.8rem;
+	}
+	.portrait-moyen {
+		width: 5.5rem;
+		height: 5.5rem;
+	}
+	.portrait-grand {
+		width: clamp(8rem, 30vw, 12rem);
+		height: clamp(8rem, 30vw, 12rem);
+		border-radius: 1.8rem;
+	}
+	img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+	.initiales {
+		font: italic 800 2rem/1 'Barlow Condensed', sans-serif;
+		color: var(--texte);
+	}
+	.portrait-petit .initiales {
+		font-size: 1.1rem;
+	}
+	.portrait-grand .initiales {
+		font-size: 4rem;
+	}
+</style>

@@ -1,44 +1,110 @@
 ---
+// Tous les joueurs, rangés par équipe actuelle, puis les anciens.
 import Base from '../../layouts/Base.astro';
-import { JEUX } from '../../lib/jeux.ts';
-import { donnees } from '../../lib/site.ts';
+import Portrait from '../../components/Portrait.astro';
+import { abrege, donnees, equipe, equipesMenu, pays } from '../../lib/site.ts';
+import type { Joueur } from '../../lib/schema.ts';
 
 const { joueurs, matchs } = donnees();
-// Jeux et nombre de games de chaque joueur (d'après les feuilles de match).
-const infos = joueurs.map((j) => {
-	const jeux = new Map<string, number>();
-	for (const m of matchs) for (const g of m.games) if (g.gm?.some((p) => p.joueur === j.id)) jeux.set(m.jeu, (jeux.get(m.jeu) ?? 0) + 1);
-	return { j, jeux: [...jeux] };
-});
+const games = (j: Joueur) => matchs.reduce((n, m) => n + m.games.filter((g) => g.gm?.some((p) => p.joueur === j.id)).length, 0);
+const poste = (j: Joueur) => {
+	const t = new Map<string, number>();
+	for (const m of matchs) for (const g of m.games) for (const p of g.gm ?? []) if (p.joueur === j.id && p.role) t.set(p.role, (t.get(p.role) ?? 0) + 1);
+	return [...t].sort((a, b) => b[1] - a[1])[0]?.[0] ?? j.role;
+};
+const groupes = [
+	...equipesMenu()
+		.filter((e) => !e.archive)
+		.map((e) => ({ titre: e.nom, id: e.id as string | null, liste: joueurs.filter((j) => j.equipe === e.id) })),
+	{ titre: 'Anciens joueurs', id: null, liste: joueurs.filter((j) => !j.equipe).sort((a, b) => games(b) - games(a)) },
+].filter((g) => g.liste.length);
 ---
 <Base titre="Joueurs" rubrique="joueurs">
-	<div class="entete"><div><p class="sur-titre">Toutes les années</p><h1>Joueurs</h1></div><a class="bouton relief" href="/comparer/">Comparer deux joueurs</a></div>
-	{infos.length === 0 && <p class="creux carte">Les joueurs apparaîtront ici avec les premières feuilles de match détaillées.</p>}
-	<ul class="grille liste">
-		{infos.map(({ j, jeux }) => (
-			<li>
-				<a class="relief carte joueur" href={`/joueurs/${j.id}/`}>
-					<strong class="titre">{j.pseudo}</strong>
-					{j.nom && <span class="discret">{j.nom}</span>}
-					<span class="discret">{jeux.length ? jeux.map(([jeu, n]) => `${JEUX[jeu as keyof typeof JEUX].nom} · ${n} games`).join(' — ') : 'Pas encore de stats détaillées'}</span>
-				</a>
-			</li>
-		))}
-	</ul>
+	<div class="entete">
+		<div><p class="sur-titre">Toutes les années</p><h1>Joueurs</h1></div>
+		<a class="bouton" href="/comparer/">Comparer deux joueurs</a>
+	</div>
+	<p class="creux carte info">
+		Stats individuelles détaillées : disponibles pour <strong>League of Legends</strong>. Pour VALORANT, Rocket League et Call of Duty, elles arriveront avec l'accès à Liquipedia.
+	</p>
+	{groupes.map((g) => (
+		<section>
+			<h2 class:list={[g.id && `eq-${g.id}`, 'titre-groupe']}>{g.titre}</h2>
+			<ul class="grille-joueurs">
+				{g.liste.map((j) => { const p = pays(j.pays); const n = games(j); const r = poste(j); return (
+					<li>
+						<a class:list={['verre', 'jc', j.equipe && `eq-${j.equipe}`]} href={`/joueurs/${j.id}/`}>
+							<Portrait j={j} />
+							<span class="jc-texte">
+								<span class="jc-pseudo">{j.pseudo}</span>
+								{p && <span class="discret"><span aria-hidden="true">{p.drapeau}</span> {p.nom}</span>}
+								<span class="jc-infos">
+									{j.equipe && <span class="jc-eq">{abrege(equipe(j.equipe))}</span>}
+									{r && <span>{r}</span>}
+									<span class="discret">{n ? `${n} games détaillées` : 'stats à venir'}</span>
+								</span>
+							</span>
+						</a>
+					</li>
+				); })}
+			</ul>
+		</section>
+	))}
 </Base>
 <style>
-	.liste {
-		list-style: none;
-		padding: 0;
-		margin: 0;
+	.info {
+		color: var(--texte-2);
+		font-size: 0.92rem;
 	}
-	.joueur {
+	.info strong {
+		color: var(--texte);
+	}
+	.titre-groupe {
+		display: flex;
+		align-items: center;
+		gap: 0.6rem;
+	}
+	.titre-groupe::before {
+		content: '';
+		width: 0.5rem;
+		height: 1.6rem;
+		border-radius: 3px;
+		background: var(--eq, var(--texte-2));
+	}
+	.grille-joueurs {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		gap: 0.9rem;
+		grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+	}
+	.jc {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+		padding: 0.8rem;
+	}
+	.jc-texte {
 		display: flex;
 		flex-direction: column;
-		gap: 0.2rem;
-		text-decoration: none;
+		gap: 0.15rem;
+		min-width: 0;
+		font-size: 0.85rem;
 	}
-	.joueur .titre {
-		font-size: 1.3rem;
+	.jc-pseudo {
+		font: 800 1.6rem/1 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
+		overflow-wrap: anywhere;
+	}
+	.jc-infos {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.2rem 0.6rem;
+		font-weight: 600;
+	}
+	.jc-eq {
+		color: var(--eq);
+		font-style: italic;
 	}
 </style>

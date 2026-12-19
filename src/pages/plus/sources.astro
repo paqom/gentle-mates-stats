@@ -1,12 +1,12 @@
 ---
 import Base from '../../layouts/Base.astro';
 ---
-<Base titre="Sources et méthode" rubrique="plus">
+<Base titre="Sources et méthode" rubrique="sources">
 	<div class="entete"><div><p class="sur-titre">Transparence</p><h1>Sources et méthode</h1></div></div>
 	<section class="relief carte prose">
 		<h2>D’où viennent les données</h2>
 		<ul>
-			<li><strong>PandaScore</strong> (offre gratuite) : calendrier et résultats des matchs (VALORANT, League of Legends, Call of Duty, Rocket League).</li>
+			<li><strong>PandaScore</strong> (offre gratuite) : calendrier et résultats des matchs (VALORANT, League of Legends, Call of Duty, Rocket League), phase du tournoi, niveau du tournoi (S à D), effectif actuel et photos des joueurs (recopiées sur ce site).</li>
 			<li><strong>Leaguepedia</strong> (wiki de League of Legends, contenu sous licence CC BY-SA) : détail des games LoL — champions, kills, morts, assists, CS, dégâts, or.</li>
 			<li><strong>Liquipedia</strong> (contenu sous licence CC BY-SA) : historique complet, Fortnite, Warzone et stats détaillées VALORANT, <em>dès que l’accès à leur API sera accordé</em>.</li>
 			<li>Effectifs : annonces officielles de Gentle Mates, citées à chaque mouvement.</li>
@@ -17,6 +17,13 @@ import Base from '../../layouts/Base.astro';
 			<li><strong>1 source</strong> : une seule source autorisée existe pour l’instant ; le résultat est affiché avec ce badge.</li>
 			<li><strong>En attente de vérification</strong> : les sources ne sont pas d’accord, ou un contrôle de cohérence a échoué (score qui ne correspond pas aux maps, par exemple). Rien n’est inventé : on attend.</li>
 			<li>Une stat absente s’affiche « — », jamais 0.</li>
+		</ul>
+		<h2>Les analyses</h2>
+		<ul>
+			<li><strong>Importance d'un match</strong> (de « Faible » à « Capital ») : niveau du tournoi, événement majeur ou non, finale, match à élimination ou phase finale.</li>
+			<li><strong>Score d'enjeu</strong> : le % de victoires où chaque match pèse son importance. Une finale gagnée compte plus qu'un match de poule.</li>
+			<li><strong>Objectif de la saison</strong> : le nombre d'événements majeurs joués, comparé à ce que vise l'équipe dans son circuit.</li>
+			<li><strong>Face à son adversaire direct</strong> (LoL) : écart moyen, game par game, avec le joueur adverse du même poste.</li>
 		</ul>
 		<h2>Mise à jour</h2>
 		<p>Un robot relit les sources toutes les 30 minutes autour des matchs prévus, et une fois par nuit. Le site se met à jour 30 à 60 minutes après la fin d’un match.</p>
