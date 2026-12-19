@@ -1,9 +1,9 @@
 ---
 // Une ligne de match cliquable : équipe, date, adversaire, tournoi, score, résultat, importance.
 import Badge from './Badge.astro';
-import Importance from './Importance.astro';
 import type { Match } from '../lib/schema.ts';
-import { abrege, dateCourte, dateHeure, equipe, evenement, importanceMatch, matchMajeur } from '../lib/site.ts';
+import { abrege, dateCourte, dateHeure, equipe, evenement, matchMajeur } from '../lib/site.ts';
+import { phaseFr } from '../lib/phases.ts';
 import { resultat } from '../lib/stats.ts';
 
 interface Props {
@@ -16,17 +16,16 @@ const evt = evenement(m.evenement);
 const e = equipe(m.equipe);
 const etat = m.etat === 'annule' ? 'annule' : m.etat.startsWith('forfait') ? 'forfait' : m.etat === 'a-venir' ? 'a-venir' : m.etat === 'en-cours' ? 'en-cours' : null;
 ---
-<li>
+<li data-equipe={m.equipe}>
 	<a class:list={['ligne-match', 'verre', `eq-${m.equipe}`]} href={`/matchs/${m.id}/`}>
 		<span class="lm-haut">
 			{avecEquipe && <span class="lm-eq">{abrege(e)}</span>}
 			<span class="discret chiffres">{m.etat === 'a-venir' ? dateHeure(m.date) : dateCourte(m.date)}</span>
-			<Importance n={importanceMatch(m)} />
 		</span>
 		<span class="lm-adv">
 			<span class="lm-vs">vs</span> <strong>{m.adversaire.nom}</strong>
 		</span>
-		<span class="lm-evt discret">{evt.nom}{m.phase ? ` · ${m.phase}` : ''}</span>
+		<span class="lm-evt discret">{evt.nom}{m.phase ? ` · ${phaseFr(m.phase)}` : ''}</span>
 		<span class="lm-score chiffres">{m.score ? `${m.score[0]}–${m.score[1]}` : `BO${m.bestOf}`}</span>
 		<span class="lm-res">{r ? <span class:list={['res', `res-${r}`]} aria-label={r === 'V' ? 'Victoire' : 'Défaite'}>{r}</span> : null}</span>
 		<span class="lm-badges">

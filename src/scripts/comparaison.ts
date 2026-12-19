@@ -3,7 +3,7 @@ import { JEUX } from '../lib/jeux.ts';
 import type { Jeu } from '../lib/schema.ts';
 
 export type SaisonJoueur = { saison: number; games: number; moyennes: Record<string, number | null> };
-export type JoueurStats = { id: string; pseudo: string; saisons: SaisonJoueur[] };
+export type JoueurStats = { id: string; pseudo: string; photo?: string | null; saisons: SaisonJoueur[] };
 
 export function carriere(j: JoueurStats, jeu: Jeu): Record<string, number | null> {
 	const out: Record<string, number | null> = {};

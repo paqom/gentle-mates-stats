@@ -1,0 +1,132 @@
+---
+// « Cette semaine » : 7 jours, les matchs de chaque jour par équipe (comme l'appli officielle).
+// Plusieurs semaines sont écrites ; le script n'affiche que celle d'aujourd'hui (flèches pour changer).
+import { abrege, donnees, equipe } from '../lib/site.ts';
+import { JOURS_COURTS, jourParis, lundiDe, semaine } from '../lib/calendrier.ts';
+import { resultat } from '../lib/stats.ts';
+
+const { matchs } = donnees();
+const aujourdhui = jourParis(new Date().toISOString());
+const parJour = new Map<string, typeof matchs>();
+for (const m of matchs) if (m.etat !== 'annule') parJour.set(jourParis(m.date), [...(parJour.get(jourParis(m.date)) ?? []), m]);
+const premier = lundiDe(aujourdhui);
+const lundis = [-14, -7, 0, 7, 14, 21].map((n) => {
+	const d = new Date(premier + 'T12:00:00Z');
+	d.setUTCDate(d.getUTCDate() + n);
+	return d.toISOString().slice(0, 10);
+});
+const heure = (iso: string) => new Date(iso).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).replace(':00', 'h').replace(':', 'h');
+const titre = (lundi: string) => {
+	const f = (j: string) => new Date(j + 'T12:00:00Z').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+	return `${f(lundi)} – ${f(semaine(lundi)[6])}`;
+};
+---
+<div class="semaines" data-semaines>
+	{lundis.map((lundi) => (
+		<section class="semaine" data-lundi={lundi}>
+			<header class="sem-tete">
+				<button class="sem-fleche" type="button" data-sem="-1" aria-label="Semaine précédente">‹</button>
+				<p class="sem-titre">{titre(lundi)}</p>
+				<button class="sem-fleche" type="button" data-sem="1" aria-label="Semaine suivante">›</button>
+			</header>
+			<ol class="sem-jours">
+				{semaine(lundi).map((j, i) => (
+					<li class="sem-jour" data-jour={j}>
+						<span class="sem-lettre">{JOURS_COURTS[i]}</span>
+						<span class="sem-num">{Number(j.slice(8))}</span>
+						{(parJour.get(j) ?? []).map((m) => {
+							const r = resultat(m);
+							return (
+								<a class:list={['sem-match', `eq-${m.equipe}`]} href={`/matchs/${m.id}/`}>
+									<span class="sem-eq">{abrege(equipe(m.equipe))}</span>
+									<span class="sem-info">{r ? (r === 'V' ? 'V' : 'D') : heure(m.date)}</span>
+									<span class="visuellement-cache">contre {m.adversaire.nom}{r ? (r === 'V' ? ', victoire' : ', défaite') : ''}</span>
+								</a>
+							);
+						})}
+					</li>
+				))}
+			</ol>
+		</section>
+	))}
+</div>
+<p class="sem-auj visuellement-cache" data-aujourdhui-build={aujourdhui}></p>
+<style>
+	.sem-tete {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		margin-bottom: 0.6rem;
+	}
+	.sem-titre {
+		margin: 0;
+		font-weight: 600;
+		color: var(--texte-2);
+		text-transform: uppercase;
+		letter-spacing: 0.12em;
+		font-size: 0.8rem;
+	}
+	.sem-fleche {
+		width: 2.5rem;
+		height: 2.5rem;
+		border-radius: 50%;
+		border: 1px solid var(--trait);
+		background: transparent;
+		color: var(--texte);
+		font-size: 1.4rem;
+		cursor: pointer;
+	}
+	.sem-jours {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		grid-template-columns: repeat(7, 1fr);
+		gap: 0.25rem;
+	}
+	.sem-jour {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 0.3rem;
+		min-height: 9rem;
+		padding: 0.5rem 0.15rem;
+		border-radius: 1.2rem;
+	}
+	.sem-jour.aujourdhui {
+		background: #ffffff12;
+		outline: 1px solid #ffffff26;
+	}
+	.sem-lettre {
+		font-weight: 600;
+		color: var(--texte-2);
+	}
+	.sem-num {
+		font: 600 1.2rem/1 'Barlow', sans-serif;
+		font-variant-numeric: tabular-nums;
+		margin-bottom: 0.2rem;
+	}
+	.aujourdhui .sem-lettre,
+	.aujourdhui .sem-num {
+		color: var(--accent);
+	}
+	.sem-match {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		width: 100%;
+		padding: 0.25rem 0 0.35rem;
+		text-decoration: none;
+		border-bottom: 3px solid var(--eq);
+		border-radius: 2px;
+	}
+	.sem-eq {
+		font: italic 800 0.85rem/1 'Barlow Condensed', sans-serif;
+		color: var(--eq);
+		text-transform: uppercase;
+	}
+	.sem-info {
+		font-weight: 600;
+		font-size: 0.85rem;
+	}
+</style>

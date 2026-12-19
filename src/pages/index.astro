@@ -2,9 +2,10 @@
 // Vue d'ensemble « coach » : prochain match, état de chaque équipe sur la saison, résultats qui comptent.
 import Base from '../layouts/Base.astro';
 import CarteEquipe from '../components/CarteEquipe.astro';
-import Importance from '../components/Importance.astro';
+import Semaine from '../components/Semaine.astro';
 import LigneMatch from '../components/LigneMatch.astro';
-import { abrege, anneeCourante, annees, dateHeure, derniereSaison, donnees, equipe, estArchive, evenement, importanceMatch, nomCourt } from '../lib/site.ts';
+import { anneeCourante, annees, dateHeure, derniereSaison, donnees, equipe, estArchive, evenement, matchMajeur, nomCourt } from '../lib/site.ts';
+import { phaseFr } from '../lib/phases.ts';
 import { compte } from '../lib/stats.ts';
 
 const { matchs, equipes } = donnees();
@@ -13,15 +14,15 @@ const actives = equipes.filter((e) => !estArchive(e) && derniereSaison(e.id) !==
 const prochain = matchs.find((m) => m.etat === 'a-venir' || m.etat === 'en-cours');
 const ilYaUnAn = new Date(Date.now() - 365 * 86_400_000).toISOString();
 const joues = matchs.filter(compte);
-const quiComptent = joues.filter((m) => m.date >= ilYaUnAn && importanceMatch(m) >= 4).slice(-8).reverse();
+const grandsMatchs = joues.filter((m) => m.date >= ilYaUnAn && matchMajeur(m)).slice(-6).reverse();
 const derniers = joues.slice(-6).reverse();
 const maj = joues.at(-1)?.date;
 ---
 <Base titre="Accueil" rubrique="accueil">
 	<header class="entete">
 		<div>
-			<p class="sur-titre">Tableau de bord du coach · saison {annee}</p>
-			<h1>Vue d'ensemble</h1>
+			<p class="sur-titre">Saison {annee}</p>
+			<h1>Accueil</h1>
 		</div>
 		{maj && <p class="discret maj">Dernier résultat enregistré : {dateHeure(maj)}</p>}
 	</header>
@@ -40,24 +41,24 @@ const maj = joues.at(-1)?.date;
 				<span class="hero-adv"><span class="hero-vs">vs</span>{prochain.adversaire.nom}</span>
 			</span>
 			<span class="hero-bas">
-				<span>{evenement(prochain.evenement).nom}{prochain.phase ? ` · ${prochain.phase}` : ''} · BO{prochain.bestOf}</span>
-				<Importance n={importanceMatch(prochain)} />
+				<span>{evenement(prochain.evenement).nom}{prochain.phase ? ` · ${phaseFr(prochain.phase)}` : ''}</span>
+				<span>BO{prochain.bestOf}{matchMajeur(prochain) ? ' · Majeur' : ''}</span>
 			</span>
 		</a>
 	)}
 
+	<section class="bloc-semaine">
+		<div class="titre-ligne"><h2>Cette semaine</h2><a class="lien-fleche" href="/plus/calendrier/">Calendrier →</a></div>
+		<Semaine />
+	</section>
+
 	<h2>Les équipes · {annee}</h2>
 	<div class="grille-equipes">{actives.map((e) => <CarteEquipe e={e} annee={Math.min(annee, derniereSaison(e.id)!)} />)}</div>
 
-	<p class="aide creux carte">
-		<strong>Comment lire :</strong> le <em>score d'enjeu</em> pèse chaque match selon son importance (tournoi de haut niveau, majeur, finale, match à élimination). Plus il dépasse le % de victoires, plus l'équipe gagne les matchs qui comptent ; plus il est bas, plus elle les perd.
-	</p>
-
-	{quiComptent.length > 0 && (
+	{grandsMatchs.length > 0 && (
 		<section>
-			<h2>Les résultats qui comptent</h2>
-			<p class="discret sous-titre">Matchs d'importance « Très important » ou « Capital » sur les 12 derniers mois.</p>
-			<ul class="liste">{quiComptent.map((m) => <LigneMatch m={m} avecEquipe />)}</ul>
+			<h2>Derniers matchs en majeur</h2>
+			<ul class="liste">{grandsMatchs.map((m) => <LigneMatch m={m} avecEquipe />)}</ul>
 		</section>
 	)}
 
@@ -70,7 +71,31 @@ const maj = joues.at(-1)?.date;
 		{annees().map((a) => <a class="bouton" href={`/annee/${a}/`}>Bilan {a}</a>)}
 	</nav>
 </Base>
+<script>
+	import '../scripts/calendrier.ts';
+</script>
 <style>
+	.titre-ligne {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 1rem;
+	}
+	.lien-fleche {
+		font-weight: 700;
+		font-style: italic;
+		text-decoration: none;
+		white-space: nowrap;
+	}
+	.bloc-semaine {
+		border-top: 1px solid var(--trait);
+		border-bottom: 1px solid var(--trait);
+		margin-top: 2rem;
+		padding-bottom: 1rem;
+	}
+	.bloc-semaine h2 {
+		margin-top: 1.5rem;
+	}
 	.maj {
 		margin: 0;
 		font-size: 0.85rem;

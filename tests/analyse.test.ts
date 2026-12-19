@@ -121,3 +121,16 @@ test('situations : finales, élimination, matchs serrés (gagnés / joués)', as
 	const s = situations([m({ r: 'VDV', phase: 'Grand final' }), m({ r: 'DD', phase: 'Lower bracket final' }), m({ r: 'DVD' })]);
 	assert.deepEqual(s, { finales: { v: 1, total: 1 }, elimination: { v: 0, total: 1 }, serres: { v: 1, total: 2 } });
 });
+
+test('meilleur résultat en majeur : vainqueur > finaliste > tour le plus avancé', async () => {
+	const { meilleurMajeur } = await import('../src/lib/analyse.ts');
+	const e = [evt({ id: 'a', nom: 'Masters A' }), evt({ id: 'b', nom: 'Masters B' }), evt({ id: 'p', nom: 'Petit' })];
+	const ctx = { evenement: (id: string) => e.find((x) => x.id === id), majeur: (x: Evenement) => x.nom.startsWith('Masters') };
+	const ms = [m({ evenement: 'a', r: 'DD', phase: 'Upper bracket quarterfinal 1' }), m({ evenement: 'b', r: 'DD', phase: 'Lower bracket semifinal' }), m({ evenement: 'p', phase: 'Grand final' })];
+	const r = meilleurMajeur(ms, ctx)!;
+	assert.equal(r.evenement.nom, 'Masters B');
+	assert.equal(r.issue, 'Éliminé');
+	assert.equal(meilleurMajeur([m({ evenement: 'p' })], ctx), null);
+	const titre = meilleurMajeur([...ms, m({ evenement: 'a', r: 'VV', phase: 'Grand final' })], ctx)!;
+	assert.equal(titre.issue, 'Vainqueur');
+});

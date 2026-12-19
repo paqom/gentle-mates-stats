@@ -3,8 +3,9 @@
 import Alertes from './Alertes.astro';
 import Objectif from './Objectif.astro';
 import type { Equipe } from '../lib/schema.ts';
-import { abrege, contexte, dateHeure, matchsEquipe, nomCourt, pourcent } from '../lib/site.ts';
-import { alertes, maps, performancePonderee } from '../lib/analyse.ts';
+import { abrege, contexte, dateHeure, matchMajeur, matchsEquipe, nomCourt, pourcent } from '../lib/site.ts';
+import { alertes, maps, meilleurMajeur } from '../lib/analyse.ts';
+import { phaseFr } from '../lib/phases.ts';
 import { bilan, forme } from '../lib/stats.ts';
 
 interface Props {
@@ -14,7 +15,8 @@ interface Props {
 const { e, annee } = Astro.props;
 const ms = matchsEquipe(e.id, annee);
 const b = bilan(ms);
-const pond = performancePonderee(ms, contexte);
+const bm = bilan(ms.filter(matchMajeur));
+const top = meilleurMajeur(ms, contexte);
 const mp = maps(ms);
 const f = forme(ms, 10).reverse();
 const prochain = matchsEquipe(e.id).find((m) => m.etat === 'a-venir' || m.etat === 'en-cours');
@@ -30,7 +32,7 @@ const prochain = matchsEquipe(e.id).find((m) => m.etat === 'a-venir' || m.etat =
 
 	<dl class="ce-kpi chiffres">
 		<div><dt>Victoires</dt><dd>{pourcent(b.pct)}</dd><span class="discret">{b.v} V – {b.d} D</span></div>
-		<div><dt>Score d'enjeu</dt><dd>{pourcent(pond)}</dd><span class="discret">victoires pesées</span></div>
+		<div><dt>En majeurs</dt><dd>{bm.v + bm.d ? `${bm.v}–${bm.d}` : '—'}</dd><span class="discret">{bm.v + bm.d ? 'victoires – défaites' : 'aucun majeur joué'}</span></div>
 		<div><dt>Maps</dt><dd class:list={[mp.ecart > 0 ? 'plus' : mp.ecart < 0 ? 'moins' : '']}>{mp.v + mp.d ? `${mp.ecart > 0 ? '+' : ''}${mp.ecart}` : '—'}</dd><span class="discret">{mp.v} – {mp.d}</span></div>
 	</dl>
 
@@ -41,7 +43,11 @@ const prochain = matchsEquipe(e.id).find((m) => m.etat === 'a-venir' || m.etat =
 		</div>
 	)}
 
-	<Alertes alertes={alertes(ms)} max={3} />
+	{top && (
+		<p class="ce-top"><span class="sur-titre">Meilleur résultat en majeur</span><strong>{top.issue === 'Vainqueur' ? '🏆 Vainqueur' : top.issue === 'Finaliste' ? 'Finaliste' : `Éliminé · ${phaseFr(top.dernierePhase) ?? ''}`}</strong><span class="discret">{top.evenement.nom}</span></p>
+	)}
+
+	<Alertes alertes={alertes(ms)} max={2} />
 
 	{prochain && (
 		<a class="ce-prochain" href={`/matchs/${prochain.id}/`}>
@@ -60,13 +66,29 @@ const prochain = matchsEquipe(e.id).find((m) => m.etat === 'a-venir' || m.etat =
 		padding: 1.2rem;
 		overflow: hidden;
 	}
-	.carte-equipe::before {
+	.carte-equipe::after {
 		content: '';
 		position: absolute;
-		inset: 0 0 auto 0;
-		height: 5rem;
-		background: linear-gradient(180deg, color-mix(in srgb, var(--eq) 30%, transparent), transparent);
-		pointer-events: none;
+		left: 1.2rem;
+		right: 1.2rem;
+		bottom: 0;
+		height: 4px;
+		border-radius: 4px 4px 0 0;
+		background: var(--eq);
+	}
+	.ce-top {
+		display: flex;
+		flex-direction: column;
+		gap: 0.1rem;
+		margin: 0;
+	}
+	.ce-top .sur-titre {
+		margin: 0;
+		font-size: 0.66rem;
+	}
+	.ce-top strong {
+		font: 800 1.25rem/1.1 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
 	}
 	.ce-tete {
 		position: relative;

@@ -1,11 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Badge from '../../components/Badge.astro';
-import Importance from '../../components/Importance.astro';
 import { JEUX } from '../../lib/jeux.ts';
 import type { Participation } from '../../lib/schema.ts';
-import { dateHeure, donnees, equipe, evenement, importanceMatch, joueur, matchMajeur, nomEquipe } from '../../lib/site.ts';
+import { dateHeure, donnees, equipe, evenement, joueur, matchMajeur, nomEquipe } from '../../lib/site.ts';
 import { resultat } from '../../lib/stats.ts';
+import { phaseFr } from '../../lib/phases.ts';
 
 export function getStaticPaths() {
 	return donnees().matchs.map((m) => ({ params: { id: m.id }, props: { m } }));
@@ -21,7 +21,7 @@ const fmt = (v: number | undefined, d: number) => (typeof v === 'number' ? v.toL
 const lignes = (ps: Participation[] | undefined) => ps ?? [];
 ---
 <Base titre={`Gentle Mates – ${m.adversaire.nom}`} rubrique={m.equipe}>
-	<p class="sur-titre"><a href={`/jeux/${e.id}/${new Date(m.date).getUTCFullYear()}/`}>{nomEquipe(e)}</a> · {evt.nom}{m.phase ? ` · ${m.phase}` : ''}</p>
+	<p class="sur-titre"><a href={`/jeux/${e.id}/${new Date(m.date).getUTCFullYear()}/`}>{nomEquipe(e)}</a> · {evt.nom}{m.phase ? ` · ${phaseFr(m.phase)}` : ''}</p>
 	<h1>Gentle Mates – {m.adversaire.nom}</h1>
 	<p class="discret chiffres"><time datetime={m.date} data-date-match={m.date}>{dateHeure(m.date)}</time> · BO{m.bestOf}</p>
 
@@ -36,7 +36,6 @@ const lignes = (ps: Participation[] | undefined) => ps ?? [];
 		{etat && <Badge type={etat} />}
 		{matchMajeur(m) && <Badge type="majeur" />}
 		{m.etat !== 'a-venir' && <Badge type={m.verification} />}
-		<Importance n={importanceMatch(m)} />
 	</p>
 	<p class="visuellement-cache">{evt.nom} · {dateHeure(m.date)}</p>
 	<button class="bouton relief" type="button" data-partage>Partager en image</button>

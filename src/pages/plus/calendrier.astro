@@ -1,18 +1,213 @@
 ---
+// Calendrier mensuel : grille du mois (les matchs de chaque jour, par équipe), puis la liste
+// des matchs du mois jour par jour. Filtre par équipe. Heure de Paris.
 import Base from '../../layouts/Base.astro';
 import LigneMatch from '../../components/LigneMatch.astro';
-import { donnees } from '../../lib/site.ts';
+import { abrege, donnees, equipe, equipesMenu } from '../../lib/site.ts';
+import { JOURS_COURTS, MOIS_LONGS, grilleMois, jourParis } from '../../lib/calendrier.ts';
+import { resultat } from '../../lib/stats.ts';
+import type { Match } from '../../lib/schema.ts';
 
-const prochains = donnees().matchs.filter((m) => m.etat === 'a-venir' || m.etat === 'en-cours');
+const { matchs } = donnees();
+const visibles = matchs.filter((m) => m.etat !== 'annule');
+const parJour = new Map<string, Match[]>();
+for (const m of visibles) parJour.set(jourParis(m.date), [...(parJour.get(jourParis(m.date)) ?? []), m]);
+// Tous les mois, du premier match jusqu'au dernier connu (et au moins le mois en cours).
+const jours = [...parJour.keys(), jourParis(new Date().toISOString())].sort();
+const mois: string[] = [];
+for (let d = new Date(jours[0].slice(0, 7) + '-01T12:00:00Z'); d.toISOString().slice(0, 7) <= jours.at(-1)!.slice(0, 7); d.setUTCMonth(d.getUTCMonth() + 1)) mois.push(d.toISOString().slice(0, 7));
+const equipes = equipesMenu();
+const titreJour = (j: string) => new Date(j + 'T12:00:00Z').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
 ---
 <Base titre="Calendrier" rubrique="calendrier">
 	<div class="entete"><div><p class="sur-titre">Heure de Paris</p><h1>Calendrier</h1></div></div>
-	{prochains.length === 0 ? <p class="creux carte">Aucun match annoncé pour l'instant.</p> : <ul class="liste">{prochains.map((m) => <LigneMatch m={m} />)}</ul>}
+
+	<div data-filtrable>
+		<div class="filtres" role="group" aria-label="Filtrer par équipe">
+			<button class="bouton" type="button" data-filtre="tous" aria-pressed="true">Toutes</button>
+			{equipes.map((e) => <button class:list={['bouton', 'filtre-eq', `eq-${e.id}`]} type="button" data-filtre={e.id} aria-pressed="false">{e.abrege}</button>)}
+		</div>
+
+		<div data-mois-liste>
+			{mois.map((mo) => {
+				const [a, m] = mo.split('-').map(Number);
+				const dansLeMois = [...parJour.keys()].filter((j) => j.startsWith(mo)).sort();
+				return (
+					<section class="mois" data-mois={mo}>
+						<header class="mois-tete">
+							<button class="fleche" type="button" data-mois-nav="-1" aria-label="Mois précédent">‹</button>
+							<h2 class="mois-titre">{MOIS_LONGS[m - 1]} {a}</h2>
+							<button class="fleche" type="button" data-mois-nav="1" aria-label="Mois suivant">›</button>
+						</header>
+						<table class="grille-mois">
+							<thead><tr>{JOURS_COURTS.map((l) => <th scope="col">{l}</th>)}</tr></thead>
+							<tbody>
+								{grilleMois(a, m).map((sem) => (
+									<tr>
+										{sem.map((j) => (
+											<td class:list={[!j && 'hors']} data-jour={j ?? undefined}>
+												{j && (
+													<>
+														{parJour.has(j) ? <a class="num" href={`#j-${j}`}>{Number(j.slice(8))}</a> : <span class="num">{Number(j.slice(8))}</span>}
+														<span class="marques">
+															{(parJour.get(j) ?? []).map((x) => {
+																const r = resultat(x);
+																return <span class:list={['marque', `eq-${x.equipe}`, r && `marque-${r}`]} data-equipe={x.equipe}>{abrege(equipe(x.equipe))}</span>;
+															})}
+														</span>
+													</>
+												)}
+											</td>
+										))}
+									</tr>
+								))}
+							</tbody>
+						</table>
+
+						{dansLeMois.length === 0 ? (
+							<p class="discret vide">Aucun match ce mois-ci.</p>
+						) : (
+							dansLeMois.map((j) => (
+								<div class="jour" id={`j-${j}`} data-groupe-jour>
+									<h3 class="jour-titre" data-jour={j}>{titreJour(j)}</h3>
+									<ul class="liste">
+										{parJour.get(j)!.map((x) => <LigneMatch m={x} avecEquipe />)}
+									</ul>
+								</div>
+							))
+						)}
+					</section>
+				);
+			})}
+		</div>
+	</div>
 </Base>
+<script>
+	import '../../scripts/calendrier.ts';
+</script>
 <style>
+	.filtres {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin-bottom: 1.5rem;
+	}
+	.filtre-eq {
+		color: var(--eq);
+		font-family: 'Barlow Condensed', sans-serif;
+		font-weight: 800;
+		text-transform: uppercase;
+	}
+	.filtre-eq[aria-pressed='true'] {
+		background: var(--eq);
+		border-color: var(--eq);
+		color: var(--fond);
+	}
+	.mois-tete {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 1rem;
+		margin-bottom: 1rem;
+	}
+	.mois-titre {
+		margin: 0;
+		text-transform: uppercase;
+	}
+	.fleche {
+		flex: none;
+		width: 2.75rem;
+		height: 2.75rem;
+		border-radius: 50%;
+		border: 1px solid var(--trait);
+		background: transparent;
+		color: var(--texte);
+		font-size: 1.5rem;
+		cursor: pointer;
+	}
+	.grille-mois {
+		width: 100%;
+		table-layout: fixed;
+		border-collapse: separate;
+		border-spacing: 0.25rem;
+		margin-bottom: 2rem;
+	}
+	.grille-mois th {
+		font-size: 0.8rem;
+		font-weight: 600;
+		color: var(--texte-2);
+		padding-bottom: 0.3rem;
+	}
+	.grille-mois td {
+		vertical-align: top;
+		height: 5.2rem;
+		padding: 0.35rem;
+		border-radius: 0.8rem;
+		background: #ffffff08;
+	}
+	.grille-mois td.hors {
+		background: transparent;
+	}
+	.grille-mois td.aujourdhui {
+		outline: 2px solid var(--accent);
+	}
+	.num {
+		display: block;
+		font-weight: 600;
+		font-variant-numeric: tabular-nums;
+		color: var(--texte-2);
+		text-decoration: none;
+	}
+	a.num {
+		color: var(--texte);
+	}
+	.aujourdhui .num {
+		color: var(--accent);
+	}
+	.marques {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.15rem;
+		margin-top: 0.2rem;
+	}
+	.marque {
+		padding: 0.05rem 0.25rem;
+		border-radius: 0.3rem;
+		border: 1.5px solid var(--eq);
+		color: var(--eq);
+		font: italic 800 0.68rem/1.2 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
+	}
+	.marque-V {
+		background: var(--eq);
+		color: var(--fond);
+	}
+	@media (max-width: 520px) {
+		.grille-mois td {
+			height: 3.6rem;
+			padding: 0.2rem;
+		}
+		.marque {
+			font-size: 0.55rem;
+			padding: 0 0.15rem;
+		}
+	}
+	.jour-titre {
+		font: 600 0.85rem/1 'Barlow', sans-serif;
+		text-transform: uppercase;
+		letter-spacing: 0.14em;
+		color: var(--texte-2);
+		margin: 1.5rem 0 0.75rem;
+	}
+	.jour-titre.aujourdhui {
+		color: var(--accent);
+	}
 	.liste {
 		list-style: none;
-		padding: 0;
 		margin: 0;
+		padding: 0;
+	}
+	.vide {
+		margin-top: 0;
 	}
 </style>

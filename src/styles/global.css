@@ -32,14 +32,16 @@ body::before {
 	inset: 0;
 	z-index: -1;
 	background:
-		radial-gradient(60rem 38rem at 0% -10%, #b0156a88, transparent 65%),
-		radial-gradient(50rem 40rem at 110% 30%, #5b2a9a55, transparent 60%),
-		radial-gradient(45rem 30rem at 30% 120%, #ff3d9a30, transparent 60%),
+		radial-gradient(70rem 26rem at 20% -12%, #a3135f70, transparent 70%),
 		var(--fond);
 }
 
 a {
 	color: inherit;
+}
+
+[hidden] {
+	display: none !important;
 }
 
 :focus-visible {
@@ -114,14 +116,12 @@ h3 {
 /* Verre dépoli (remplace l'ancien relief) */
 .relief,
 .verre {
-	background: linear-gradient(150deg, #ffffff17, #ffffff07 60%);
-	border: 1px solid #ffffff22;
-	border-radius: 1.4rem;
-	box-shadow:
-		0 14px 34px #00000070,
-		inset 0 1px 0 #ffffff1c;
-	-webkit-backdrop-filter: blur(18px) saturate(150%);
-	backdrop-filter: blur(18px) saturate(150%);
+	background: #1b1a1fd9;
+	border: 1px solid #ffffff17;
+	border-radius: 1.6rem;
+	box-shadow: 0 10px 30px #00000059;
+	-webkit-backdrop-filter: blur(14px);
+	backdrop-filter: blur(14px);
 }
 .creux {
 	background: #00000059;

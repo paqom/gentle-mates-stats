@@ -8,9 +8,10 @@ import LigneMatch from '../../../components/LigneMatch.astro';
 import Objectif from '../../../components/Objectif.astro';
 import Portrait from '../../../components/Portrait.astro';
 import { JEUX } from '../../../lib/jeux.ts';
-import { alertes, bilanParEvenement, maps as compterMaps, parFormat, parNiveau, performancePonderee, situations } from '../../../lib/analyse.ts';
-import { abrege, contexte, derniereSaison, donnees, equipe, estArchive, evenement, joueur, majeur, matchsEquipe, nomCourt, pays, pourcent } from '../../../lib/site.ts';
-import { annee as anneeDe, bilan, faceAFace, meilleureSerie, parMap, parPerso, serieEnCours } from '../../../lib/stats.ts';
+import { alertes, bilanParEvenement, maps as compterMaps, meilleurMajeur, parFormat, parNiveau } from '../../../lib/analyse.ts';
+import { phaseFr } from '../../../lib/phases.ts';
+import { abrege, contexte, derniereSaison, donnees, equipe, estArchive, evenement, joueur, majeur, matchMajeur, matchsEquipe, nomCourt, pays, pourcent } from '../../../lib/site.ts';
+import { annee as anneeDe, bilan, faceAFace, forme, parMap, parPerso, serieEnCours } from '../../../lib/stats.ts';
 
 export function getStaticPaths() {
 	return donnees().equipes.flatMap((e) => [...new Set(matchsEquipe(e.id).map(anneeDe))].map((a) => ({ params: { equipe: e.id, annee: String(a) } })));
@@ -20,12 +21,13 @@ const annee = Number(Astro.params.annee);
 const fiche = JEUX[e.jeu];
 const ms = matchsEquipe(e.id, annee);
 const b = bilan(ms);
-const pond = performancePonderee(ms, contexte);
 const mp = compterMaps(ms);
-const sit = situations(ms);
 const serie = serieEnCours(ms);
-const record = meilleureSerie(ms);
 const tournois = bilanParEvenement(ms, evenement).reverse();
+const titres = tournois.filter((t) => t.issue === 'Vainqueur');
+const bm = bilan(ms.filter(matchMajeur));
+const top = meilleurMajeur(ms, contexte);
+const f = forme(ms, 10).reverse();
 const niveaux = parNiveau(ms, contexte);
 const formats = parFormat(ms);
 const adversaires = faceAFace(ms).slice(0, 10);
@@ -35,7 +37,6 @@ const autresAnnees = [...new Set(matchsEquipe(e.id).map(anneeDe))].sort((a, b) =
 const saisonActuelle = annee === derniereSaison(e.id) && !estArchive(e);
 const effectif = saisonActuelle ? donnees().joueurs.filter((j) => j.equipe === e.id) : [];
 const lPct = (p: number | null) => `l${Math.round((p ?? 0) * 20) * 5}`;
-const ratio = (x: { v: number; total: number }) => (x.total ? `${x.v} / ${x.total}` : '—');
 const ISSUE: Record<string, string> = { Vainqueur: 'issue-or', Finaliste: 'issue-argent', 'Éliminé': 'issue-neutre', 'En cours': 'issue-encours' };
 ---
 <Base titre={`${nomCourt(e)} ${annee}`} rubrique={e.id}>
@@ -51,25 +52,25 @@ const ISSUE: Record<string, string> = { Vainqueur: 'issue-or', Finaliste: 'issue
 	</nav>
 
 	<div data-partage-zone data-partage-titre={`${nomCourt(e)} · saison ${annee}`} class:list={[`eq-${e.id}`]}>
-		<div class="haut">
-			<div class="verre carte"><Objectif equipe={e.id} matchs={ms} detail /></div>
-			<div class="verre carte">
-				<p class="sur-titre">Points d'attention</p>
-				<Alertes alertes={alertes(ms)} />
-				{alertes(ms).length === 0 && <p class="discret">Rien de marquant cette saison.</p>}
-			</div>
-		</div>
-
 		<dl class="kpi chiffres">
-			<div class="verre"><dt>Victoires</dt><dd>{pourcent(b.pct)}</dd><span>{b.v} V – {b.d} D</span></div>
-			<div class="verre"><dt>Score d'enjeu</dt><dd>{pourcent(pond)}</dd><span>victoires pesées par l'importance</span></div>
-			<div class="verre"><dt>Maps</dt><dd class:list={[mp.ecart > 0 ? 'plus' : mp.ecart < 0 ? 'moins' : '']}>{mp.v + mp.d ? `${mp.ecart > 0 ? '+' : ''}${mp.ecart}` : '—'}</dd><span>{mp.v} gagnées – {mp.d} perdues</span></div>
-			<div class="verre"><dt>Finales</dt><dd>{ratio(sit.finales)}</dd><span>gagnées / jouées</span></div>
-			<div class="verre"><dt>Élimination directe</dt><dd>{ratio(sit.elimination)}</dd><span>matchs « gagne ou rentre » gagnés</span></div>
-			<div class="verre"><dt>Matchs serrés</dt><dd>{ratio(sit.serres)}</dd><span>décidés à la dernière map</span></div>
-			<div class="verre"><dt>Série en cours</dt><dd>{serie ? `${serie.longueur} ${serie.type}` : '—'}</dd><span>{serie ? (serie.type === 'V' ? 'victoires de suite' : 'défaites de suite') : ''}</span></div>
-			<div class="verre"><dt>Meilleure série</dt><dd>{record ? `${record.longueur} V` : '—'}</dd><span>victoires de suite</span></div>
+			<div class="verre"><dt>Bilan</dt><dd>{b.v}–{b.d}</dd><span>{pourcent(b.pct)} de victoires</span></div>
+			<div class="verre"><dt>Maps</dt><dd>{mp.v}–{mp.d}</dd><span>gagnées – perdues</span></div>
+			<div class="verre"><dt>Tournois gagnés</dt><dd>{titres.length}</dd><span>{titres.length ? titres.map((t) => t.evenement.nom).join(' · ') : 'aucun cette saison'}</span></div>
+			<div class="verre"><dt>En majeurs</dt><dd>{bm.v + bm.d ? `${bm.v}–${bm.d}` : '—'}</dd><span>{bm.v + bm.d ? 'matchs gagnés – perdus' : 'aucun majeur joué'}</span></div>
+			<div class="verre kpi-large"><dt>Meilleur résultat en majeur</dt><dd class="dd-texte">{top ? (top.issue === 'Vainqueur' ? '🏆 Vainqueur' : top.issue === 'Finaliste' ? 'Finaliste' : `Éliminé · ${phaseFr(top.dernierePhase) ?? ''}`) : '—'}</dd><span>{top ? top.evenement.nom : 'aucun majeur joué'}</span></div>
 		</dl>
+
+		<div class="haut">
+			<div class="verre carte">
+				<p class="sur-titre">Forme · 10 derniers matchs</p>
+				{f.length ? (
+					<p class="forme-ligne">{f.map((x) => <span class:list={['res', `res-${x}`]} aria-label={x === 'V' ? 'Victoire' : 'Défaite'}>{x}</span>)}</p>
+				) : <p class="discret">Pas encore de match.</p>}
+				{serie && <p class="discret serie">En cours : {serie.longueur} {serie.type === 'V' ? `victoire${serie.longueur > 1 ? 's' : ''}` : `défaite${serie.longueur > 1 ? 's' : ''}`} de suite</p>}
+				<Alertes alertes={alertes(ms).filter((a) => !/de suite/.test(a.texte))} />
+			</div>
+			<div class="verre carte"><Objectif equipe={e.id} matchs={ms} detail /></div>
+		</div>
 		<button class="bouton partager" type="button" data-partage>Partager en image</button>
 	</div>
 
@@ -86,7 +87,7 @@ const ISSUE: Record<string, string> = { Vainqueur: 'issue-or', Finaliste: 'issue
 								<td><span class:list={['issue', ISSUE[t.issue]]}>{t.issue === 'Vainqueur' ? '🏆 ' : ''}{t.issue}</span></td>
 								<td>{t.v} V – {t.d} D</td>
 								<td>{t.maps.v} – {t.maps.d}</td>
-								<td class="discret">{t.dernierePhase ?? '—'}</td>
+								<td class="discret">{phaseFr(t.dernierePhase) ?? '—'}</td>
 							</tr>
 						))}
 					</tbody>
@@ -199,6 +200,7 @@ const ISSUE: Record<string, string> = { Vainqueur: 'issue-or', Finaliste: 'issue
 		box-shadow: 0 0 40px color-mix(in srgb, var(--eq) 45%, transparent);
 	}
 	.haut {
+		margin-top: 1rem;
 		display: grid;
 		gap: 1rem;
 		grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
@@ -222,6 +224,21 @@ const ISSUE: Record<string, string> = { Vainqueur: 'issue-or', Finaliste: 'issue
 		letter-spacing: 0.1em;
 		text-transform: uppercase;
 		color: var(--texte-2);
+	}
+	.kpi-large {
+		grid-column: span 2;
+	}
+	.dd-texte {
+		font-size: clamp(1.3rem, 4vw, 1.7rem) !important;
+	}
+	.forme-ligne {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.3rem;
+		margin: 0.3rem 0 0.6rem;
+	}
+	.serie {
+		margin: 0 0 0.8rem;
 	}
 	.kpi dd {
 		margin: 0.2rem 0;

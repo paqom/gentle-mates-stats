@@ -3,7 +3,8 @@
 // majeurs en bandes nommées. Chaque point est un lien vers le match.
 import { courbeSaison } from '../lib/graphe.ts';
 import type { Match } from '../lib/schema.ts';
-import { dateCourte, evenement, majeur, pourcent } from '../lib/site.ts';
+import { dateCourte, evenement, majeur, matchMajeur, pourcent } from '../lib/site.ts';
+import { phaseFr } from '../lib/phases.ts';
 import { compte, resultat } from '../lib/stats.ts';
 
 interface Props {
@@ -30,8 +31,8 @@ const graphes = points.length
 	: [];
 ---
 {graphes.length ? (
-	<figure class="courbe-fig relief carte">
-		<figcaption class="discret">% de victoires cumulé, match après match. Bandes : événements majeurs.</figcaption>
+	<figure class="courbe-fig relief carte" data-courbe>
+		<figcaption class="discret">% de victoires cumulé, match après match. Bandes dorées : événements majeurs. <strong>Touchez ou survolez un point</strong> pour voir le match.</figcaption>
 		{graphes.map(({ classe, L, H, hu: hauteurUtile, lu, c }) => (
 		<svg class:list={['courbe', classe]} viewBox={`0 0 ${L} ${H}`} role="img" aria-label={`Évolution du pourcentage de victoires sur ${points.length} matchs`}>
 			<g transform={`translate(${M.gauche} ${M.haut})`}>
@@ -54,9 +55,10 @@ const graphes = points.length
 				{c.points.map((p) => {
 					const m = parId.get(p.matchId)!;
 					return (
-						<a href={`/matchs/${m.id}/`}>
+						<a href={`/matchs/${m.id}/`} data-point={m.id}>
 							<title>{`${dateCourte(m.date)} · ${m.adversaire.nom} · ${m.score ? m.score.join('–') : ''} · ${resultat(m) === 'V' ? 'Victoire' : 'Défaite'} · ${pourcent(points.find((x) => x.matchId === m.id)!.valeur)}`}</title>
 							<circle class="cible" cx={p.x} cy={p.y} r="12" />
+							{matchMajeur(m) && <circle class="anneau-majeur" cx={p.x} cy={p.y} r="6.5" />}
 							<circle class:list={['point', resultat(m) === 'V' ? 'point-v' : 'point-d']} cx={p.x} cy={p.y} r="4.5" />
 						</a>
 					);
@@ -64,6 +66,24 @@ const graphes = points.length
 			</g>
 		</svg>
 		))}
+		<div class="info-match" data-info aria-live="polite">
+			<p class="discret info-vide">Aucun match sélectionné.</p>
+		</div>
+		<ul hidden data-fiches>
+			{joues.map((m) => {
+				const r = resultat(m);
+				return (
+					<li data-fiche={m.id}>
+						<span class:list={['res', `res-${r}`]}>{r}</span>
+						<span class="info-texte">
+							<span class="info-adv">vs {m.adversaire.nom} <span class="chiffres">{m.score ? m.score.join('–') : ''}</span></span>
+							<span class="discret">{dateCourte(m.date)} · {evenement(m.evenement).nom}{m.phase ? ` · ${phaseFr(m.phase)}` : ''}</span>
+						</span>
+						<a class="bouton info-lien" href={`/matchs/${m.id}/`}>Voir le match →</a>
+					</li>
+				);
+			})}
+		</ul>
 		{graphes[0].c.bandes.length > 0 && (
 			<ol class="legende-majeurs" aria-label="Événements majeurs de la saison">
 				{graphes[0].c.bandes.map((b) => (
@@ -78,6 +98,9 @@ const graphes = points.length
 ) : (
 	<p class="discret">Pas encore de match joué cette saison.</p>
 )}
+<script>
+	import '../scripts/courbe.ts';
+</script>
 <style>
 	.courbe-fig {
 		margin: 0;
@@ -157,7 +180,46 @@ const graphes = points.length
 		fill: var(--defaite);
 	}
 	a:hover .point,
-	a:focus-visible .point {
+	a:focus-visible .point,
+	a.choisi .point {
 		r: 7;
+	}
+	a.choisi .point {
+		stroke: var(--texte);
+	}
+	.anneau-majeur {
+		fill: none;
+		stroke: var(--majeur);
+		stroke-width: 2;
+	}
+	.info-match {
+		min-height: 4.2rem;
+		margin-top: 0.75rem;
+		padding: 0.75rem 0.9rem;
+		border-radius: 1rem;
+		background: #00000040;
+	}
+	.info-vide {
+		margin: 0;
+	}
+	:global([data-info] li) {
+		display: flex;
+		align-items: center;
+		gap: 0.8rem;
+		list-style: none;
+	}
+	.info-texte {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+		min-width: 0;
+		font-size: 0.85rem;
+	}
+	.info-adv {
+		font: 800 1.2rem/1.1 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
+	}
+	.info-lien {
+		flex: none;
 	}
 </style>

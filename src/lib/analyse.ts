@@ -81,14 +81,7 @@ export function alertes(ms: Match[]): Alerte[] {
 	if (r[0] === 'D' && serie >= 3) a.push({ niveau: 'rouge', texte: `${serie} défaites de suite` });
 	const finales = finis.filter((m) => niveauPhase(m.phase) === 'finale');
 	const finalesPerdues = finales.filter((m) => resultat(m) === 'D').length;
-	if (finalesPerdues) a.push({ niveau: 'orange', texte: `${finalesPerdues} finale${finalesPerdues > 1 ? 's' : ''} perdue${finalesPerdues > 1 ? 's' : ''}` });
-	const serres = finis.filter(serre);
-	const serresGagnes = serres.filter((m) => resultat(m) === 'V').length;
-	if (serres.length >= 3 && serresGagnes / serres.length < 0.4)
-		a.push({ niveau: 'orange', texte: `Perd les matchs serrés : ${serresGagnes} gagné${serresGagnes > 1 ? 's' : ''} sur ${serres.length}` });
-	const elims = finis.filter((m) => niveauPhase(m.phase) === 'elimination');
-	const elimsGagnes = elims.filter((m) => resultat(m) === 'V').length;
-	if (elims.length >= 3 && elimsGagnes / elims.length < 0.4) a.push({ niveau: 'orange', texte: `Matchs à élimination : ${elimsGagnes} gagné${elimsGagnes > 1 ? 's' : ''} sur ${elims.length}` });
+	if (finalesPerdues) a.push({ niveau: 'orange', texte: `${finalesPerdues} grande${finalesPerdues > 1 ? 's' : ''} finale${finalesPerdues > 1 ? 's' : ''} perdue${finalesPerdues > 1 ? 's' : ''}` });
 	if (r[0] === 'V' && serie >= 5) a.push({ niveau: 'vert', texte: `${serie} victoires de suite` });
 	const titres = finales.length - finalesPerdues;
 	if (titres) a.push({ niveau: 'vert', texte: `${titres} titre${titres > 1 ? 's' : ''} remporté${titres > 1 ? 's' : ''}` });
@@ -167,4 +160,17 @@ export function situations(ms: Match[]) {
 		elimination: compter(finis.filter((m) => niveauPhase(m.phase) === 'elimination')),
 		serres: compter(finis.filter(serre)),
 	};
+}
+
+const RANG_PHASE = (p?: string) => (/semi/i.test(p ?? '') ? 2 : /quarter/i.test(p ?? '') ? 3 : /final/i.test(p ?? '') ? 2 : 4);
+const rangIssue = (l: LigneEvenement) => (l.issue === 'Vainqueur' ? 0 : l.issue === 'Finaliste' ? 1 : RANG_PHASE(l.dernierePhase));
+
+/** Le meilleur parcours de la saison dans un événement majeur (null si aucun majeur joué). */
+export function meilleurMajeur(ms: Match[], ctx: Contexte): LigneEvenement | null {
+	const majeurs = ms.filter((m) => {
+		const e = ctx.evenement(m.evenement);
+		return e && ctx.majeur(e);
+	});
+	const lignes = bilanParEvenement(majeurs, (id) => ctx.evenement(id)!).filter((l) => l.issue !== 'En cours');
+	return lignes.sort((a, b) => rangIssue(a) - rangIssue(b) || b.v - a.v)[0] ?? null;
 }

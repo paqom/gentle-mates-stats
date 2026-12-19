@@ -8,7 +8,7 @@ export function joueursDuJeu(jeu: Jeu) {
 	const { matchs, joueurs } = donnees();
 	const ms = matchs.filter((m) => m.jeu === jeu);
 	return joueurs
-		.map((j) => ({ id: j.id, pseudo: j.pseudo, saisons: statsJoueur(ms, j.id, jeu) }))
+		.map((j) => ({ id: j.id, pseudo: j.pseudo, photo: j.photo?.src ?? null, saisons: statsJoueur(ms, j.id, jeu) }))
 		.filter((j) => j.saisons.length > 0)
 		.sort((a, b) => a.pseudo.localeCompare(b.pseudo, 'fr'));
 }
