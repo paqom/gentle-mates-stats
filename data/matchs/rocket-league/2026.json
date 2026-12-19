@@ -5,6 +5,7 @@
     "equipe": "gm-rl",
     "date": "2026-01-16T16:20:53Z",
     "evenement": "ps-s10122",
+    "phase": "Upper bracket quarterfinal 2",
     "adversaire": {
       "nom": "WIP esports",
       "idSource": "137915"
@@ -39,8 +40,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 2"
+    ]
   },
   {
     "id": "ps-1321254",
@@ -48,6 +48,7 @@
     "equipe": "gm-rl",
     "date": "2026-01-16T17:04:48Z",
     "evenement": "ps-s10122",
+    "phase": "Upper bracket semifinal 1",
     "adversaire": {
       "nom": "Manchester City Esports",
       "idSource": "137662"
@@ -87,8 +88,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 1"
+    ]
   },
   {
     "id": "ps-1321260",
@@ -96,6 +96,7 @@
     "equipe": "gm-rl",
     "date": "2026-01-17T19:34:51Z",
     "evenement": "ps-s10122",
+    "phase": "Upper bracket quarterfinal 1",
     "adversaire": {
       "nom": "Geekay Esports",
       "idSource": "133169"
@@ -140,8 +141,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1321267",
@@ -149,6 +149,7 @@
     "equipe": "gm-rl",
     "date": "2026-01-18T18:14:15Z",
     "evenement": "ps-s10122",
+    "phase": "Semifinal 2",
     "adversaire": {
       "nom": "Karmine Corp",
       "idSource": "129570"
@@ -198,8 +199,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 2"
+    ]
   },
   {
     "id": "ps-1341164",
@@ -207,6 +207,7 @@
     "equipe": "gm-rl",
     "date": "2026-01-30T16:02:51Z",
     "evenement": "ps-s10173",
+    "phase": "Upper bracket quarterfinal 3",
     "adversaire": {
       "nom": "GHT",
       "idSource": "137621"
@@ -241,8 +242,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 3"
+    ]
   },
   {
     "id": "ps-1341167",
@@ -250,6 +250,7 @@
     "equipe": "gm-rl",
     "date": "2026-01-30T16:51:55Z",
     "evenement": "ps-s10173",
+    "phase": "Upper bracket semifinal 2",
     "adversaire": {
       "nom": "Team BSK",
       "idSource": "136891"
@@ -289,8 +290,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 2"
+    ]
   },
   {
     "id": "ps-1341202",
@@ -298,6 +298,7 @@
     "equipe": "gm-rl",
     "date": "2026-01-31T19:16:50Z",
     "evenement": "ps-s10173",
+    "phase": "Upper bracket quarterfinal 1",
     "adversaire": {
       "nom": "Magnifico",
       "idSource": "127678"
@@ -352,8 +353,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1341210",
@@ -361,6 +361,7 @@
     "equipe": "gm-rl",
     "date": "2026-02-01T18:17:17Z",
     "evenement": "ps-s10173",
+    "phase": "Semifinal 2",
     "adversaire": {
       "nom": "Manchester City Esports",
       "idSource": "137662"
@@ -415,8 +416,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 2"
+    ]
   },
   {
     "id": "ps-1341211",
@@ -424,6 +424,7 @@
     "equipe": "gm-rl",
     "date": "2026-02-01T20:41:23Z",
     "evenement": "ps-s10173",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "Karmine Corp",
       "idSource": "129570"
@@ -468,8 +469,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   },
   {
     "id": "ps-1359607",
@@ -618,6 +618,7 @@
     "equipe": "gm-rl",
     "date": "2026-02-21T17:48:37Z",
     "evenement": "ps-s10221",
+    "phase": "Upper bracket quarterfinal 1",
     "adversaire": {
       "nom": "NRG Esports",
       "idSource": "126301"
@@ -672,8 +673,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1359618",
@@ -681,6 +681,7 @@
     "equipe": "gm-rl",
     "date": "2026-02-22T18:37:06Z",
     "evenement": "ps-s10221",
+    "phase": "Semifinal 2",
     "adversaire": {
       "nom": "Team Falcons",
       "idSource": "131231"
@@ -735,8 +736,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 2"
+    ]
   },
   {
     "id": "ps-1359619",
@@ -744,6 +744,7 @@
     "equipe": "gm-rl",
     "date": "2026-02-22T21:34:32Z",
     "evenement": "ps-s10221",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "Vitality",
       "idSource": "129919"
@@ -793,8 +794,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   },
   {
     "id": "ps-1438968",
@@ -802,6 +802,7 @@
     "equipe": "gm-rl",
     "date": "2026-04-10T15:06:14Z",
     "evenement": "ps-s10508",
+    "phase": "Upper bracket quarterfinal 1",
     "adversaire": {
       "nom": "Synergy",
       "idSource": "136174"
@@ -841,8 +842,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1438972",
@@ -850,6 +850,7 @@
     "equipe": "gm-rl",
     "date": "2026-04-10T15:59:24Z",
     "evenement": "ps-s10508",
+    "phase": "Upper bracket semifinal 1",
     "adversaire": {
       "nom": "Geekay Esports",
       "idSource": "133169"
@@ -889,8 +890,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 1"
+    ]
   },
   {
     "id": "ps-1438999",
@@ -898,6 +898,7 @@
     "equipe": "gm-rl",
     "date": "2026-04-11T18:15:28Z",
     "evenement": "ps-s10508",
+    "phase": "Upper bracket quarterfinal 1",
     "adversaire": {
       "nom": "Karmine Corp",
       "idSource": "129570"
@@ -947,8 +948,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1439006",
@@ -956,6 +956,7 @@
     "equipe": "gm-rl",
     "date": "2026-04-12T16:52:45Z",
     "evenement": "ps-s10508",
+    "phase": "Semifinal 2",
     "adversaire": {
       "nom": "Manchester City Esports",
       "idSource": "137662"
@@ -1005,8 +1006,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 2"
+    ]
   },
   {
     "id": "ps-1439007",
@@ -1014,6 +1014,7 @@
     "equipe": "gm-rl",
     "date": "2026-04-12T19:13:51Z",
     "evenement": "ps-s10508",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "Karmine Corp",
       "idSource": "129570"
@@ -1063,8 +1064,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   },
   {
     "id": "ps-1447285",
@@ -1072,6 +1072,7 @@
     "equipe": "gm-rl",
     "date": "2026-04-24T17:49:03Z",
     "evenement": "ps-s10529",
+    "phase": "Upper bracket quarterfinal 4",
     "adversaire": {
       "nom": "Kalogeras",
       "idSource": "138515"
@@ -1111,8 +1112,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 4"
+    ]
   },
   {
     "id": "ps-1447289",
@@ -1120,6 +1120,7 @@
     "equipe": "gm-rl",
     "date": "2026-04-24T18:35:23Z",
     "evenement": "ps-s10529",
+    "phase": "Upper bracket semifinal 2",
     "adversaire": {
       "nom": "Karmine Corp",
       "idSource": "129570"
@@ -1159,8 +1160,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 2"
+    ]
   },
   {
     "id": "ps-1447294",
@@ -1168,6 +1168,7 @@
     "equipe": "gm-rl",
     "date": "2026-04-25T17:50:22Z",
     "evenement": "ps-s10529",
+    "phase": "Upper bracket quarterfinal 1",
     "adversaire": {
       "nom": "Vitality",
       "idSource": "129919"
@@ -1212,8 +1213,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1447300",
@@ -1221,6 +1221,7 @@
     "equipe": "gm-rl",
     "date": "2026-04-26T17:16:26Z",
     "evenement": "ps-s10529",
+    "phase": "Semifinal 2",
     "adversaire": {
       "nom": "Ninjas in Pyjamas",
       "idSource": "133386"
@@ -1275,8 +1276,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 2"
+    ]
   },
   {
     "id": "ps-1447301",
@@ -1284,6 +1284,7 @@
     "equipe": "gm-rl",
     "date": "2026-04-26T19:47:38Z",
     "evenement": "ps-s10529",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "Vitality",
       "idSource": "129919"
@@ -1333,8 +1334,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   },
   {
     "id": "ps-1490615",
@@ -1468,6 +1468,7 @@
     "equipe": "gm-rl",
     "date": "2026-05-23T12:02:58Z",
     "evenement": "ps-s10608",
+    "phase": "Upper bracket quarterfinal 1",
     "adversaire": {
       "nom": "Karmine Corp",
       "idSource": "129570"
@@ -1512,8 +1513,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1499214",
@@ -1521,6 +1521,7 @@
     "equipe": "gm-rl",
     "date": "2026-05-24T12:05:24Z",
     "evenement": "ps-s10608",
+    "phase": "Lower bracket quarterfinal 1",
     "adversaire": {
       "nom": "Twisted Minds",
       "idSource": "131331"
@@ -1570,8 +1571,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1619648",
@@ -1579,6 +1579,7 @@
     "equipe": "gm-rl",
     "date": "2026-08-12T13:02:42Z",
     "evenement": "ps-s10850",
+    "phase": "Upper bracket quarterfinal 4",
     "adversaire": {
       "nom": "Five Fears",
       "idSource": "138083"
@@ -1613,8 +1614,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 4"
+    ]
   },
   {
     "id": "ps-1619650",
@@ -1622,6 +1622,7 @@
     "equipe": "gm-rl",
     "date": "2026-08-13T11:06:41Z",
     "evenement": "ps-s10850",
+    "phase": "Upper bracket semifinal 2",
     "adversaire": {
       "nom": "Team Falcons",
       "idSource": "131231"
@@ -1666,8 +1667,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 2"
+    ]
   },
   {
     "id": "ps-1619653",
@@ -1675,6 +1675,7 @@
     "equipe": "gm-rl",
     "date": "2026-08-14T13:20:28Z",
     "evenement": "ps-s10850",
+    "phase": "Lower bracket semifinal 1",
     "adversaire": {
       "nom": "MIBR.LOS",
       "idSource": "139050"
@@ -1714,8 +1715,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket semifinal 1"
+    ]
   },
   {
     "id": "ps-1619658",
@@ -1723,6 +1723,7 @@
     "equipe": "gm-rl",
     "date": "2026-08-15T15:32:41Z",
     "evenement": "ps-s10850",
+    "phase": "Quarterfinal 4",
     "adversaire": {
       "nom": "NIP.eStar",
       "idSource": "139049"
@@ -1772,8 +1773,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 4"
+    ]
   },
   {
     "id": "ps-1693709",
@@ -1922,6 +1922,7 @@
     "equipe": "gm-rl",
     "date": "2026-09-18T17:37:49Z",
     "evenement": "ps-s10903",
+    "phase": "Lower Bracket Round 1 Match 2",
     "adversaire": {
       "nom": "Manchester City Esports",
       "idSource": "137662"
@@ -1971,8 +1972,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower Bracket Round 1 Match 2"
+    ]
   },
   {
     "id": "ps-1699287",
@@ -1980,6 +1980,7 @@
     "equipe": "gm-rl",
     "date": "2026-09-19T16:05:08Z",
     "evenement": "ps-s10903",
+    "phase": "Lower Bracket Round 2 Match 1",
     "adversaire": {
       "nom": "Spacestation Gaming",
       "idSource": "126303"
@@ -2029,8 +2030,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower Bracket Round 2 Match 1"
+    ]
   },
   {
     "id": "ps-1855707",
@@ -2038,6 +2038,7 @@
     "equipe": "gm-rl",
     "date": "2026-12-09T20:08:10Z",
     "evenement": "ps-s11262",
+    "phase": "Upper Bracket Round 2 Match 7",
     "adversaire": {
       "nom": "PWR",
       "idSource": "131229"
@@ -2072,8 +2073,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper Bracket Round 2 Match 7"
+    ]
   },
   {
     "id": "ps-1865005",
@@ -2081,6 +2081,7 @@
     "equipe": "gm-rl",
     "date": "2026-12-10T15:11:25Z",
     "evenement": "ps-s11262",
+    "phase": "Upper Bracket Quarterfinals 4",
     "adversaire": {
       "nom": "Twisted Minds",
       "idSource": "131331"
@@ -2125,8 +2126,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper Bracket Quarterfinals 4"
+    ]
   },
   {
     "id": "ps-1866447",
@@ -2134,6 +2134,7 @@
     "equipe": "gm-rl",
     "date": "2026-12-12T15:01:47Z",
     "evenement": "ps-s11262",
+    "phase": "Upper Bracket Semifinals 2",
     "adversaire": {
       "nom": "FURIA Esports",
       "idSource": "128933"
@@ -2173,8 +2174,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper Bracket Semifinals 2"
+    ]
   },
   {
     "id": "ps-1868421",
@@ -2182,6 +2182,7 @@
     "equipe": "gm-rl",
     "date": "2026-12-12T20:26:15Z",
     "evenement": "ps-s11262",
+    "phase": "Upper bracket final",
     "adversaire": {
       "nom": "Gen.G Mobil1 Racing",
       "idSource": "133385"
@@ -2221,8 +2222,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket final"
+    ]
   },
   {
     "id": "ps-1868430",
@@ -2230,6 +2230,7 @@
     "equipe": "gm-rl",
     "date": "2026-12-13T20:52:18Z",
     "evenement": "ps-s11262",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "Twisted Minds",
       "idSource": "131331"
@@ -2274,7 +2275,6 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   }
 ]

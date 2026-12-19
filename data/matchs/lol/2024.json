@@ -3263,6 +3263,7 @@
     "equipe": "gm-lol",
     "date": "2024-03-20T17:05:12Z",
     "evenement": "ps-s7066",
+    "phase": "Round 1 match 1",
     "adversaire": {
       "nom": "BK ROG Esports",
       "idSource": "130383"
@@ -3883,8 +3884,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2024_Season/Spring_Playoffs",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1 match 1"
+    ]
   },
   {
     "id": "ps-937055",
@@ -3892,6 +3892,7 @@
     "equipe": "gm-lol",
     "date": "2024-03-28T17:01:55Z",
     "evenement": "ps-s7066",
+    "phase": "Lower bracket semifinal",
     "adversaire": {
       "nom": "Vitality.Bee",
       "idSource": "126204"
@@ -4363,8 +4364,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2024_Season/Spring_Playoffs",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket semifinal"
+    ]
   },
   {
     "id": "ps-937057",
@@ -4372,6 +4372,7 @@
     "equipe": "gm-lol",
     "date": "2024-03-29T17:01:16Z",
     "evenement": "ps-s7066",
+    "phase": "Lower bracket final",
     "adversaire": {
       "nom": "Karmine Corp Blue",
       "idSource": "128268"
@@ -4992,8 +4993,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2024_Season/Spring_Playoffs",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket final"
+    ]
   },
   {
     "id": "ps-952792",
@@ -9122,6 +9122,7 @@
     "equipe": "gm-lol",
     "date": "2024-09-19T13:02:51Z",
     "evenement": "ps-s7952",
+    "phase": "Round 2 match 8",
     "adversaire": {
       "nom": "Ici Japon Corp. Esport",
       "idSource": "134337"
@@ -9593,8 +9594,7 @@
         "url": "https://lol.fandom.com/wiki/Coupe_de_France_2024",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2 match 8"
+    ]
   },
   {
     "id": "ps-1041378",
@@ -9602,6 +9602,7 @@
     "equipe": "gm-lol",
     "date": "2024-09-22T16:03:17Z",
     "evenement": "ps-s7952",
+    "phase": "Quarterfinal 4",
     "adversaire": {
       "nom": "Vitality.Bee",
       "idSource": "126204"
@@ -10073,8 +10074,7 @@
         "url": "https://lol.fandom.com/wiki/Coupe_de_France_2024",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 4"
+    ]
   },
   {
     "id": "ps-1087174",

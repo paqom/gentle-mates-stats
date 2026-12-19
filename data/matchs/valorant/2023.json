@@ -453,6 +453,7 @@
     "equipe": "gm-val",
     "date": "2023-06-08T15:10:15Z",
     "evenement": "ps-s5843",
+    "phase": "Semifinal 1",
     "adversaire": {
       "nom": "WYLDE",
       "idSource": "130452"
@@ -492,8 +493,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 1"
+    ]
   },
   {
     "id": "ps-782184",
@@ -501,6 +501,7 @@
     "equipe": "gm-val",
     "date": "2023-06-10T15:09:49Z",
     "evenement": "ps-s5843",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "Mandatory",
       "idSource": "130451"
@@ -545,8 +546,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   },
   {
     "id": "ps-799665",
@@ -707,6 +707,7 @@
     "equipe": "gm-val",
     "date": "2023-07-13T15:05:30Z",
     "evenement": "ps-s6065",
+    "phase": "Upper bracket semifinal 1",
     "adversaire": {
       "nom": "Acend",
       "idSource": "128715"
@@ -736,8 +737,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 1"
+    ]
   },
   {
     "id": "ps-799685",
@@ -745,6 +745,7 @@
     "equipe": "gm-val",
     "date": "2023-07-14T18:44:22Z",
     "evenement": "ps-s6065",
+    "phase": "Lower bracket semifinal",
     "adversaire": {
       "nom": "SAW",
       "idSource": "129104"
@@ -779,8 +780,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket semifinal"
+    ]
   },
   {
     "id": "ps-799686",
@@ -788,6 +788,7 @@
     "equipe": "gm-val",
     "date": "2023-07-15T14:56:29Z",
     "evenement": "ps-s6065",
+    "phase": "Lower bracket final",
     "adversaire": {
       "nom": "Acend",
       "idSource": "128715"
@@ -822,8 +823,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket final"
+    ]
   },
   {
     "id": "ps-799687",
@@ -831,6 +831,7 @@
     "equipe": "gm-val",
     "date": "2023-07-16T15:04:44Z",
     "evenement": "ps-s6065",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "Apeks",
       "idSource": "132560"
@@ -865,7 +866,6 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   }
 ]

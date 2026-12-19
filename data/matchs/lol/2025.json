@@ -729,6 +729,7 @@
     "equipe": "gm-lol",
     "date": "2025-02-06T16:57:56Z",
     "evenement": "ps-s8829",
+    "phase": "Round 1",
     "adversaire": {
       "nom": "Solary",
       "idSource": "1449"
@@ -1200,8 +1201,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2025_Season/Flash_In_Swiss",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1"
+    ]
   },
   {
     "id": "ps-1121368",
@@ -1209,6 +1209,7 @@
     "equipe": "gm-lol",
     "date": "2025-02-12T18:51:48Z",
     "evenement": "ps-s8829",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "Joblife",
       "idSource": "130384"
@@ -1531,8 +1532,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2025_Season/Flash_In_Swiss",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-1121372",
@@ -1540,6 +1540,7 @@
     "equipe": "gm-lol",
     "date": "2025-02-14T19:51:57Z",
     "evenement": "ps-s8829",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "Galions",
       "idSource": "136019"
@@ -1862,8 +1863,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2025_Season/Flash_In_Swiss",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-1146361",
@@ -3500,6 +3500,7 @@
     "equipe": "gm-lol",
     "date": "2025-04-26T14:17:07Z",
     "evenement": "ps-s9163",
+    "phase": "Tiebreaker",
     "adversaire": {
       "nom": "Galions",
       "idSource": "136019"
@@ -3524,8 +3525,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Tiebreaker"
+    ]
   },
   {
     "id": "ps-1169642",
@@ -3533,6 +3533,7 @@
     "equipe": "gm-lol",
     "date": "2025-04-26T15:26:55Z",
     "evenement": "ps-s9163",
+    "phase": "Tiebreaker",
     "adversaire": {
       "nom": "Karmine Corp Blue",
       "idSource": "128268"
@@ -3557,8 +3558,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Tiebreaker"
+    ]
   },
   {
     "id": "ps-1170113",
@@ -3566,6 +3566,7 @@
     "equipe": "gm-lol",
     "date": "2025-04-30T18:50:21Z",
     "evenement": "ps-s9163",
+    "phase": "Round 1",
     "adversaire": {
       "nom": "Solary",
       "idSource": "1449"
@@ -4037,8 +4038,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2025_Season/Spring_Swiss",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1"
+    ]
   },
   {
     "id": "ps-1172015",
@@ -4046,6 +4046,7 @@
     "equipe": "gm-lol",
     "date": "2025-05-07T16:03:52Z",
     "evenement": "ps-s9163",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "Ici Japon Corp. Esport",
       "idSource": "134337"
@@ -4517,8 +4518,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2025_Season/Spring_Swiss",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-1181312",
@@ -4526,6 +4526,7 @@
     "equipe": "gm-lol",
     "date": "2025-05-22T16:03:14Z",
     "evenement": "ps-s9163",
+    "phase": "Upper bracket final",
     "adversaire": {
       "nom": "Karmine Corp Blue",
       "idSource": "128268"
@@ -4997,8 +4998,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2025_Season/Spring_Playoffs",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket final"
+    ]
   },
   {
     "id": "ps-1181313",
@@ -5006,6 +5006,7 @@
     "equipe": "gm-lol",
     "date": "2025-05-28T16:02:34Z",
     "evenement": "ps-s9163",
+    "phase": "Lower bracket final",
     "adversaire": {
       "nom": "BK ROG Esports",
       "idSource": "130383"
@@ -5626,8 +5627,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2025_Season/Spring_Playoffs",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket final"
+    ]
   },
   {
     "id": "ps-1190532",
@@ -5635,6 +5635,7 @@
     "equipe": "gm-lol",
     "date": "2025-06-04T16:54:13Z",
     "evenement": "ps-s9369",
+    "phase": "Upper bracket quarterfinal 2",
     "adversaire": {
       "nom": "Crvena zvezda Esports",
       "idSource": "3340"
@@ -5957,8 +5958,7 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Spring",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 2"
+    ]
   },
   {
     "id": "ps-1190700",
@@ -5966,6 +5966,7 @@
     "equipe": "gm-lol",
     "date": "2025-06-05T16:54:23Z",
     "evenement": "ps-s9369",
+    "phase": "Upper bracket final",
     "adversaire": {
       "nom": "BoostGate Esports",
       "idSource": "134235"
@@ -6437,8 +6438,7 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Spring",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket final"
+    ]
   },
   {
     "id": "ps-1190706",
@@ -6446,6 +6446,7 @@
     "equipe": "gm-lol",
     "date": "2025-06-09T15:01:04Z",
     "evenement": "ps-s9369",
+    "phase": "Lower bracket final",
     "adversaire": {
       "nom": "Gamespace Mediterranean College Esports",
       "idSource": "128776"
@@ -6768,8 +6769,7 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Spring",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket final"
+    ]
   },
   {
     "id": "ps-1190554",
@@ -6777,6 +6777,7 @@
     "equipe": "gm-lol",
     "date": "2025-06-14T14:58:20Z",
     "evenement": "ps-s9369",
+    "phase": "Round 1 match 7",
     "adversaire": {
       "nom": "GIANTX iTero",
       "idSource": "134097"
@@ -7397,8 +7398,7 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Spring",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1 match 7"
+    ]
   },
   {
     "id": "ps-1190559",
@@ -7406,6 +7406,7 @@
     "equipe": "gm-lol",
     "date": "2025-06-17T15:03:35Z",
     "evenement": "ps-s9369",
+    "phase": "Quarterfinal 4",
     "adversaire": {
       "nom": "Barça eSports",
       "idSource": "130103"
@@ -8026,8 +8027,7 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Spring",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 4"
+    ]
   },
   {
     "id": "ps-1213389",
@@ -11750,6 +11750,7 @@
     "equipe": "gm-lol",
     "date": "2025-09-02T16:05:08Z",
     "evenement": "ps-s9531",
+    "phase": "Lower bracket quarterfinal 1",
     "adversaire": {
       "nom": "Solary",
       "idSource": "1449"
@@ -12221,8 +12222,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2025_Season/Summer_Playoffs",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1231938",
@@ -12230,6 +12230,7 @@
     "equipe": "gm-lol",
     "date": "2025-09-10T16:02:17Z",
     "evenement": "ps-s9531",
+    "phase": "Lower bracket semifinal",
     "adversaire": {
       "nom": "Vitality.Bee",
       "idSource": "126204"
@@ -12850,8 +12851,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2025_Season/Summer_Playoffs",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket semifinal"
+    ]
   },
   {
     "id": "ps-1231939",
@@ -12859,6 +12859,7 @@
     "equipe": "gm-lol",
     "date": "2025-09-11T16:00:14Z",
     "evenement": "ps-s9531",
+    "phase": "Lower bracket final",
     "adversaire": {
       "nom": "Karmine Corp Blue",
       "idSource": "128268"
@@ -13628,8 +13629,7 @@
         "url": "https://lol.fandom.com/wiki/LFL/2025_Season/Summer_Playoffs",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket final"
+    ]
   },
   {
     "id": "ps-1242536",
@@ -13637,6 +13637,7 @@
     "equipe": "gm-lol",
     "date": "2025-09-29T15:02:27Z",
     "evenement": "ps-s9696",
+    "phase": "Round 1",
     "adversaire": {
       "nom": "eSuba",
       "idSource": "3344"
@@ -13810,8 +13811,7 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Summer_Main_Event",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1"
+    ]
   },
   {
     "id": "ps-1242543",
@@ -13819,6 +13819,7 @@
     "equipe": "gm-lol",
     "date": "2025-09-30T15:55:08Z",
     "evenement": "ps-s9696",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "Karmine Corp Blue",
       "idSource": "128268"
@@ -13992,8 +13993,7 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Summer_Main_Event",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-1242558",
@@ -14001,6 +14001,7 @@
     "equipe": "gm-lol",
     "date": "2025-10-01T17:05:32Z",
     "evenement": "ps-s9696",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "BIG",
       "idSource": "125905"
@@ -14174,8 +14175,7 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Summer_Main_Event",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-1242574",
@@ -14183,6 +14183,7 @@
     "equipe": "gm-lol",
     "date": "2025-10-02T15:54:18Z",
     "evenement": "ps-s9696",
+    "phase": "Round 4",
     "adversaire": {
       "nom": "Odivelas Sports Club",
       "idSource": "130168"
@@ -14356,8 +14357,7 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Summer_Main_Event",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 4"
+    ]
   },
   {
     "id": "ps-1242599",
@@ -14365,6 +14365,7 @@
     "equipe": "gm-lol",
     "date": "2025-10-06T14:59:56Z",
     "evenement": "ps-s9696",
+    "phase": "Round 5",
     "adversaire": {
       "nom": "Verdant",
       "idSource": "130202"
@@ -14836,8 +14837,7 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Summer_Main_Event",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 5"
+    ]
   },
   {
     "id": "ps-1242606",
@@ -14845,6 +14845,7 @@
     "equipe": "gm-lol",
     "date": "2025-10-07T14:53:41Z",
     "evenement": "ps-s9696",
+    "phase": "Round 6",
     "adversaire": {
       "nom": "StormMedia Fajnie Mieć Skład",
       "idSource": "136773"
@@ -15167,8 +15168,7 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Summer_Main_Event",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 6"
+    ]
   },
   {
     "id": "ps-1242631",
@@ -15176,6 +15176,7 @@
     "equipe": "gm-lol",
     "date": "2025-10-12T16:01:18Z",
     "evenement": "ps-s9696",
+    "phase": "Round of 16 match 7",
     "adversaire": {
       "nom": "ROSSMANN Centaurs",
       "idSource": "135653"
@@ -15796,7 +15797,6 @@
         "url": "https://lol.fandom.com/wiki/EMEA_Masters/2025_Season/Summer_Main_Event",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round of 16 match 7"
+    ]
   }
 ]

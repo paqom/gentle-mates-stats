@@ -42,6 +42,7 @@
     "equipe": "gm-val",
     "date": "2024-02-25T13:06:26Z",
     "evenement": "ps-s7178",
+    "phase": "Decider match",
     "adversaire": {
       "nom": "Team Vitality",
       "idSource": "128796"
@@ -76,8 +77,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Decider match"
+    ]
   },
   {
     "id": "ps-942994",

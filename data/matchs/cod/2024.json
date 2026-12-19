@@ -52,6 +52,7 @@
     "equipe": "gm-cod-ewc",
     "date": "2024-08-15T18:43:11Z",
     "evenement": "ps-s7824",
+    "phase": "Elimination match",
     "adversaire": {
       "nom": "G2 Esports",
       "idSource": "135375"
@@ -96,8 +97,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Elimination match"
+    ]
   },
   {
     "id": "ps-1021011",
@@ -105,6 +105,7 @@
     "equipe": "gm-cod-ewc",
     "date": "2024-08-16T16:57:14Z",
     "evenement": "ps-s7824",
+    "phase": "Decider match",
     "adversaire": {
       "nom": "Cloud9",
       "idSource": "135373"
@@ -144,8 +145,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Decider match"
+    ]
   },
   {
     "id": "ps-1073284",

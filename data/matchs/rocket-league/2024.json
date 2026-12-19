@@ -47,6 +47,7 @@
     "equipe": "gm-rl",
     "date": "2024-02-09T16:53:29Z",
     "evenement": "ps-s7197",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "Redemption",
       "idSource": "128033"
@@ -86,8 +87,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-915085",
@@ -95,6 +95,7 @@
     "equipe": "gm-rl",
     "date": "2024-02-09T17:54:35Z",
     "evenement": "ps-s7197",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "Endpoint",
       "idSource": "126809"
@@ -139,8 +140,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-915107",
@@ -148,6 +148,7 @@
     "equipe": "gm-rl",
     "date": "2024-02-10T17:09:09Z",
     "evenement": "ps-s7197",
+    "phase": "Quarterfinal 3",
     "adversaire": {
       "nom": "Team3",
       "idSource": "134453"
@@ -192,8 +193,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 3"
+    ]
   },
   {
     "id": "ps-915110",
@@ -201,6 +201,7 @@
     "equipe": "gm-rl",
     "date": "2024-02-11T16:01:15Z",
     "evenement": "ps-s7197",
+    "phase": "Semifinal 2",
     "adversaire": {
       "nom": "Vitality",
       "idSource": "129919"
@@ -255,8 +256,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 2"
+    ]
   },
   {
     "id": "ps-915111",
@@ -264,6 +264,7 @@
     "equipe": "gm-rl",
     "date": "2024-02-11T18:45:16Z",
     "evenement": "ps-s7197",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "Karmine Corp",
       "idSource": "129570"
@@ -313,8 +314,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   },
   {
     "id": "ps-923349",
@@ -322,6 +322,7 @@
     "equipe": "gm-rl",
     "date": "2024-02-23T16:07:46Z",
     "evenement": "ps-s7245",
+    "phase": "Round 1",
     "adversaire": {
       "nom": "Karmine Corp",
       "idSource": "129570"
@@ -366,8 +367,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1"
+    ]
   },
   {
     "id": "ps-923362",
@@ -375,6 +375,7 @@
     "equipe": "gm-rl",
     "date": "2024-02-23T16:56:02Z",
     "evenement": "ps-s7245",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "CALIENTE",
       "idSource": "134532"
@@ -414,8 +415,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-923372",
@@ -423,6 +423,7 @@
     "equipe": "gm-rl",
     "date": "2024-02-23T17:51:47Z",
     "evenement": "ps-s7245",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "F4WD",
       "idSource": "133246"
@@ -462,8 +463,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-923380",
@@ -471,6 +471,7 @@
     "equipe": "gm-rl",
     "date": "2024-02-23T18:50:03Z",
     "evenement": "ps-s7245",
+    "phase": "Round 4",
     "adversaire": {
       "nom": "Oxygen Esports",
       "idSource": "127530"
@@ -510,8 +511,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 4"
+    ]
   },
   {
     "id": "ps-923387",
@@ -519,6 +519,7 @@
     "equipe": "gm-rl",
     "date": "2024-02-23T19:50:53Z",
     "evenement": "ps-s7245",
+    "phase": "Round 5",
     "adversaire": {
       "nom": "Top Cougars",
       "idSource": "133806"
@@ -563,8 +564,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 5"
+    ]
   },
   {
     "id": "ps-923388",
@@ -572,6 +572,7 @@
     "equipe": "gm-rl",
     "date": "2024-02-24T19:06:14Z",
     "evenement": "ps-s7245",
+    "phase": "Quarterfinal 1",
     "adversaire": {
       "nom": "Team BDS",
       "idSource": "127413"
@@ -616,8 +617,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 1"
+    ]
   },
   {
     "id": "ps-932045",
@@ -625,6 +625,7 @@
     "equipe": "gm-rl",
     "date": "2024-03-08T16:01:14Z",
     "evenement": "ps-s7291",
+    "phase": "Round 1",
     "adversaire": {
       "nom": "Moist Esports",
       "idSource": "130923"
@@ -659,8 +660,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1"
+    ]
   },
   {
     "id": "ps-932058",
@@ -668,6 +668,7 @@
     "equipe": "gm-rl",
     "date": "2024-03-08T17:01:50Z",
     "evenement": "ps-s7291",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "F4WD",
       "idSource": "133246"
@@ -702,8 +703,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-932064",
@@ -711,6 +711,7 @@
     "equipe": "gm-rl",
     "date": "2024-03-08T18:04:44Z",
     "evenement": "ps-s7291",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "Oxygen Esports",
       "idSource": "127530"
@@ -750,8 +751,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-932069",
@@ -759,6 +759,7 @@
     "equipe": "gm-rl",
     "date": "2024-03-08T19:12:54Z",
     "evenement": "ps-s7291",
+    "phase": "Round 4",
     "adversaire": {
       "nom": "Top Cougars",
       "idSource": "133806"
@@ -793,8 +794,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 4"
+    ]
   },
   {
     "id": "ps-932078",
@@ -802,6 +802,7 @@
     "equipe": "gm-rl",
     "date": "2024-03-09T16:00:58Z",
     "evenement": "ps-s7291",
+    "phase": "Quarterfinal 1",
     "adversaire": {
       "nom": "Team BDS",
       "idSource": "127413"
@@ -841,8 +842,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 1"
+    ]
   },
   {
     "id": "ps-941410",
@@ -850,6 +850,7 @@
     "equipe": "gm-rl",
     "date": "2024-03-28T13:04:35Z",
     "evenement": "ps-s7365",
+    "phase": "Round 1",
     "adversaire": {
       "nom": "Rule One",
       "idSource": "131998"
@@ -889,8 +890,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1"
+    ]
   },
   {
     "id": "ps-941418",
@@ -898,6 +898,7 @@
     "equipe": "gm-rl",
     "date": "2024-03-28T19:55:29Z",
     "evenement": "ps-s7365",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "Team BDS",
       "idSource": "127413"
@@ -937,8 +938,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-941428",
@@ -946,6 +946,7 @@
     "equipe": "gm-rl",
     "date": "2024-03-29T14:54:16Z",
     "evenement": "ps-s7365",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "Team Falcons",
       "idSource": "131231"
@@ -980,8 +981,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-941442",
@@ -989,6 +989,7 @@
     "equipe": "gm-rl",
     "date": "2024-03-30T16:13:50Z",
     "evenement": "ps-s7365",
+    "phase": "Quarterfinal 1",
     "adversaire": {
       "nom": "Gen.G Mobil1 Racing",
       "idSource": "133385"
@@ -1043,8 +1044,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 1"
+    ]
   },
   {
     "id": "ps-941447",
@@ -1052,6 +1052,7 @@
     "equipe": "gm-rl",
     "date": "2024-03-31T17:37:07Z",
     "evenement": "ps-s7365",
+    "phase": "Semifinal 1",
     "adversaire": {
       "nom": "Karmine Corp",
       "idSource": "129570"
@@ -1106,8 +1107,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 1"
+    ]
   },
   {
     "id": "ps-941449",
@@ -1115,6 +1115,7 @@
     "equipe": "gm-rl",
     "date": "2024-03-31T19:18:34Z",
     "evenement": "ps-s7365",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "G2 Stride",
       "idSource": "134435"
@@ -1164,8 +1165,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   },
   {
     "id": "ps-962897",
@@ -1173,6 +1173,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-03T15:01:31Z",
     "evenement": "ps-s7476",
+    "phase": "Round 1",
     "adversaire": {
       "nom": "Nordschleife",
       "idSource": "134866"
@@ -1207,8 +1208,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1"
+    ]
   },
   {
     "id": "ps-962905",
@@ -1216,6 +1216,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-03T15:57:43Z",
     "evenement": "ps-s7476",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "Team3",
       "idSource": "134453"
@@ -1255,8 +1256,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-962914",
@@ -1264,6 +1264,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-03T16:50:26Z",
     "evenement": "ps-s7476",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "Karmine Corp",
       "idSource": "129570"
@@ -1303,8 +1304,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-962923",
@@ -1312,6 +1312,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-03T17:44:47Z",
     "evenement": "ps-s7476",
+    "phase": "Round 4",
     "adversaire": {
       "nom": "Jobless",
       "idSource": "134864"
@@ -1351,8 +1352,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 4"
+    ]
   },
   {
     "id": "ps-962933",
@@ -1360,6 +1360,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-04T18:25:25Z",
     "evenement": "ps-s7476",
+    "phase": "Quarterfinal 2",
     "adversaire": {
       "nom": "Luna Galaxy",
       "idSource": "133322"
@@ -1404,8 +1405,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 2"
+    ]
   },
   {
     "id": "ps-962937",
@@ -1413,6 +1413,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-05T15:51:10Z",
     "evenement": "ps-s7476",
+    "phase": "Semifinal 1",
     "adversaire": {
       "nom": "Oxygen Esports",
       "idSource": "127530"
@@ -1467,8 +1468,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 1"
+    ]
   },
   {
     "id": "ps-962939",
@@ -1476,6 +1476,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-05T17:10:45Z",
     "evenement": "ps-s7476",
+    "phase": "Grand Final",
     "adversaire": {
       "nom": "Vitality",
       "idSource": "129919"
@@ -1520,8 +1521,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand Final"
+    ]
   },
   {
     "id": "ps-971450",
@@ -1529,6 +1529,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-17T15:01:51Z",
     "evenement": "ps-s7527",
+    "phase": "Round 1",
     "adversaire": {
       "nom": "Low Block",
       "idSource": "134922"
@@ -1568,8 +1569,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1"
+    ]
   },
   {
     "id": "ps-971468",
@@ -1577,6 +1577,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-17T15:55:59Z",
     "evenement": "ps-s7527",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "suhhh",
       "idSource": "130910"
@@ -1616,8 +1617,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-971474",
@@ -1625,6 +1625,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-17T16:50:09Z",
     "evenement": "ps-s7527",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "Renault Vitality",
       "idSource": "126309"
@@ -1659,8 +1660,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-971484",
@@ -1668,6 +1668,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-17T17:43:39Z",
     "evenement": "ps-s7527",
+    "phase": "Round 4",
     "adversaire": {
       "nom": "Luna Galaxy",
       "idSource": "133322"
@@ -1702,8 +1703,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 4"
+    ]
   },
   {
     "id": "ps-971494",
@@ -1711,6 +1711,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-18T17:45:22Z",
     "evenement": "ps-s7527",
+    "phase": "Quarterfinal 2",
     "adversaire": {
       "nom": "Jobless",
       "idSource": "134864"
@@ -1760,8 +1761,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 2"
+    ]
   },
   {
     "id": "ps-971497",
@@ -1769,6 +1769,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-19T16:09:32Z",
     "evenement": "ps-s7527",
+    "phase": "Semifinal 1",
     "adversaire": {
       "nom": "Oxygen Esports",
       "idSource": "127530"
@@ -1813,8 +1814,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 1"
+    ]
   },
   {
     "id": "ps-975897",
@@ -1822,6 +1822,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-31T15:04:42Z",
     "evenement": "ps-s7568",
+    "phase": "Round 1",
     "adversaire": {
       "nom": "NOVO Esports",
       "idSource": "134598"
@@ -1861,8 +1862,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1"
+    ]
   },
   {
     "id": "ps-975907",
@@ -1870,6 +1870,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-31T15:52:15Z",
     "evenement": "ps-s7568",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "Jobless",
       "idSource": "134864"
@@ -1904,8 +1905,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-975917",
@@ -1913,6 +1913,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-31T16:44:05Z",
     "evenement": "ps-s7568",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "Vitality",
       "idSource": "129919"
@@ -1952,8 +1953,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-975926",
@@ -1961,6 +1961,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-31T17:38:02Z",
     "evenement": "ps-s7568",
+    "phase": "Round 4",
     "adversaire": {
       "nom": "Oxygen Esports",
       "idSource": "127530"
@@ -1995,8 +1996,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 4"
+    ]
   },
   {
     "id": "ps-975931",
@@ -2004,6 +2004,7 @@
     "equipe": "gm-rl",
     "date": "2024-05-31T18:30:47Z",
     "evenement": "ps-s7568",
+    "phase": "Round 5",
     "adversaire": {
       "nom": "GRIDSERVE Resolve",
       "idSource": "134867"
@@ -2043,8 +2044,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 5"
+    ]
   },
   {
     "id": "ps-975936",
@@ -2052,6 +2052,7 @@
     "equipe": "gm-rl",
     "date": "2024-06-01T17:33:49Z",
     "evenement": "ps-s7568",
+    "phase": "Quarterfinal 4",
     "adversaire": {
       "nom": "Luna Galaxy",
       "idSource": "133322"
@@ -2096,8 +2097,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 4"
+    ]
   },
   {
     "id": "ps-983932",
@@ -2105,6 +2105,7 @@
     "equipe": "gm-rl",
     "date": "2024-06-20T15:34:16Z",
     "evenement": "ps-s7629",
+    "phase": "Round 1",
     "adversaire": {
       "nom": "Twisted Minds",
       "idSource": "131331"
@@ -2139,8 +2140,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1"
+    ]
   },
   {
     "id": "ps-992398",
@@ -2148,6 +2148,7 @@
     "equipe": "gm-rl",
     "date": "2024-06-20T20:31:09Z",
     "evenement": "ps-s7629",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "FURIA Esports",
       "idSource": "128933"
@@ -2187,8 +2188,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-992408",
@@ -2196,6 +2196,7 @@
     "equipe": "gm-rl",
     "date": "2024-06-21T14:04:54Z",
     "evenement": "ps-s7629",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "Team Secret",
       "idSource": "130656"
@@ -2230,8 +2231,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-992417",
@@ -2239,6 +2239,7 @@
     "equipe": "gm-rl",
     "date": "2024-06-21T18:03:26Z",
     "evenement": "ps-s7629",
+    "phase": "Round 4",
     "adversaire": {
       "nom": "Team BDS",
       "idSource": "127413"
@@ -2278,8 +2279,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 4"
+    ]
   },
   {
     "id": "ps-992428",
@@ -2287,6 +2287,7 @@
     "equipe": "gm-rl",
     "date": "2024-06-22T18:37:37Z",
     "evenement": "ps-s7629",
+    "phase": "Quarterfinal 4",
     "adversaire": {
       "nom": "Team BDS",
       "idSource": "127413"
@@ -2326,8 +2327,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 4"
+    ]
   },
   {
     "id": "ps-992432",
@@ -2335,6 +2335,7 @@
     "equipe": "gm-rl",
     "date": "2024-06-23T17:08:04Z",
     "evenement": "ps-s7629",
+    "phase": "Semifinal 2",
     "adversaire": {
       "nom": "Team Falcons",
       "idSource": "131231"
@@ -2389,8 +2390,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 2"
+    ]
   },
   {
     "id": "ps-1020720",
@@ -2398,6 +2398,7 @@
     "equipe": "gm-rl",
     "date": "2024-08-22T17:01:49Z",
     "evenement": "ps-s7829",
+    "phase": "Upper bracket semifinal 1",
     "adversaire": {
       "nom": "Chiefs",
       "idSource": "135056"
@@ -2442,8 +2443,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 1"
+    ]
   },
   {
     "id": "ps-1020724",
@@ -2451,6 +2451,7 @@
     "equipe": "gm-rl",
     "date": "2024-08-23T18:04:43Z",
     "evenement": "ps-s7829",
+    "phase": "Lower bracket semifinal",
     "adversaire": {
       "nom": "Gaimin Gladiators",
       "idSource": "131230"
@@ -2485,8 +2486,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket semifinal"
+    ]
   },
   {
     "id": "ps-1020725",
@@ -2494,6 +2494,7 @@
     "equipe": "gm-rl",
     "date": "2024-08-24T13:49:49Z",
     "evenement": "ps-s7829",
+    "phase": "Lower bracket final",
     "adversaire": {
       "nom": "Chiefs",
       "idSource": "135056"
@@ -2528,8 +2529,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket final"
+    ]
   },
   {
     "id": "ps-1032250",
@@ -2579,6 +2579,7 @@
     "equipe": "gm-rl",
     "date": "2024-09-11T21:14:54Z",
     "evenement": "ps-s7907",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "Vitality",
       "idSource": "129919"
@@ -2623,8 +2624,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-1034101",
@@ -2632,6 +2632,7 @@
     "equipe": "gm-rl",
     "date": "2024-09-12T16:46:58Z",
     "evenement": "ps-s7907",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "G2 Stride",
       "idSource": "134435"
@@ -2671,8 +2672,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-1034110",
@@ -2680,6 +2680,7 @@
     "equipe": "gm-rl",
     "date": "2024-09-12T22:38:13Z",
     "evenement": "ps-s7907",
+    "phase": "Round 4",
     "adversaire": {
       "nom": "Team BDS",
       "idSource": "127413"
@@ -2719,8 +2720,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 4"
+    ]
   },
   {
     "id": "ps-1034114",
@@ -2728,6 +2728,7 @@
     "equipe": "gm-rl",
     "date": "2024-09-13T21:11:40Z",
     "evenement": "ps-s7907",
+    "phase": "Round 5",
     "adversaire": {
       "nom": "PWR",
       "idSource": "131229"
@@ -2762,8 +2763,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 5"
+    ]
   },
   {
     "id": "ps-1032263",
@@ -2771,6 +2771,7 @@
     "equipe": "gm-rl",
     "date": "2024-09-14T19:23:07Z",
     "evenement": "ps-s7907",
+    "phase": "Lower bracket round 1 match 2",
     "adversaire": {
       "nom": "Oxygen Esports",
       "idSource": "127530"
@@ -2820,7 +2821,6 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 1 match 2"
+    ]
   }
 ]

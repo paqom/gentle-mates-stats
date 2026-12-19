@@ -5,6 +5,7 @@
     "equipe": "gm-val",
     "date": "2025-01-16T20:16:58Z",
     "evenement": "ps-s8798",
+    "phase": "Upper bracket Round 1 match 4",
     "adversaire": {
       "nom": "Apeks",
       "idSource": "132560"
@@ -34,8 +35,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket Round 1 match 4"
+    ]
   },
   {
     "id": "ps-1089166",
@@ -43,6 +43,7 @@
     "equipe": "gm-val",
     "date": "2025-01-22T19:14:42Z",
     "evenement": "ps-s8798",
+    "phase": "Upper bracket quarterfinal 4",
     "adversaire": {
       "nom": "Team Heretics",
       "idSource": "128622"
@@ -77,8 +78,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 4"
+    ]
   },
   {
     "id": "ps-1093179",
@@ -86,6 +86,7 @@
     "equipe": "gm-val",
     "date": "2025-01-24T20:09:40Z",
     "evenement": "ps-s8798",
+    "phase": "Lower bracket round 1 match 1",
     "adversaire": {
       "nom": "KOI",
       "idSource": "135651"
@@ -120,8 +121,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 1 match 1"
+    ]
   },
   {
     "id": "ps-1093187",
@@ -129,6 +129,7 @@
     "equipe": "gm-val",
     "date": "2025-01-30T17:04:38Z",
     "evenement": "ps-s8798",
+    "phase": "Lower bracket round 2 match 1",
     "adversaire": {
       "nom": "Fnatic",
       "idSource": "128537"
@@ -158,8 +159,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 2 match 1"
+    ]
   },
   {
     "id": "ps-1139927",
@@ -367,6 +367,7 @@
     "equipe": "gm-val",
     "date": "2025-05-16T16:09:06Z",
     "evenement": "ps-s9335",
+    "phase": "Upper bracket quarterfinal 3",
     "adversaire": {
       "nom": "Natus Vincere",
       "idSource": "129355"
@@ -396,8 +397,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 3"
+    ]
   },
   {
     "id": "ps-1180534",
@@ -405,6 +405,7 @@
     "equipe": "gm-val",
     "date": "2025-05-17T12:22:53Z",
     "evenement": "ps-s9335",
+    "phase": "Lower bracket round 1 match 2",
     "adversaire": {
       "nom": "KOI",
       "idSource": "135651"
@@ -434,8 +435,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 1 match 2"
+    ]
   },
   {
     "id": "ps-1180532",
@@ -443,6 +443,7 @@
     "equipe": "gm-val",
     "date": "2025-05-18T12:13:19Z",
     "evenement": "ps-s9335",
+    "phase": "Lower bracket quarterfinal 2",
     "adversaire": {
       "nom": "Team Vitality",
       "idSource": "128796"
@@ -477,8 +478,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket quarterfinal 2"
+    ]
   },
   {
     "id": "ps-1180530",
@@ -486,6 +486,7 @@
     "equipe": "gm-val",
     "date": "2025-05-19T16:19:47Z",
     "evenement": "ps-s9335",
+    "phase": "Lower bracket semifinal",
     "adversaire": {
       "nom": "Natus Vincere",
       "idSource": "129355"
@@ -520,8 +521,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket semifinal"
+    ]
   },
   {
     "id": "ps-1201329",
@@ -529,6 +529,7 @@
     "equipe": "gm-val",
     "date": "2025-06-28T16:11:02Z",
     "evenement": "ps-s9379",
+    "phase": "Semifinal 2",
     "adversaire": {
       "nom": "BBL PCIFIC",
       "idSource": "136248"
@@ -563,8 +564,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 2"
+    ]
   },
   {
     "id": "ps-1201330",
@@ -572,6 +572,7 @@
     "equipe": "gm-val",
     "date": "2025-06-29T15:10:34Z",
     "evenement": "ps-s9379",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "Natus Vincere",
       "idSource": "129355"
@@ -611,8 +612,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   },
   {
     "id": "ps-1201788",
@@ -825,6 +825,7 @@
     "equipe": "gm-val",
     "date": "2025-11-22T15:20:47Z",
     "evenement": "ps-s9891",
+    "phase": "Semifinal 1",
     "adversaire": {
       "nom": "CGN Esports",
       "idSource": "130398"
@@ -859,8 +860,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 1"
+    ]
   },
   {
     "id": "ps-1272456",
@@ -868,6 +868,7 @@
     "equipe": "gm-val",
     "date": "2025-12-03T16:06:06Z",
     "evenement": "ps-s9923",
+    "phase": "Round 1",
     "adversaire": {
       "nom": "Erah Esport",
       "idSource": "137653"
@@ -892,8 +893,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1"
+    ]
   },
   {
     "id": "ps-1272518",
@@ -901,6 +901,7 @@
     "equipe": "gm-val",
     "date": "2025-12-03T19:35:24Z",
     "evenement": "ps-s9923",
+    "phase": "Round 2",
     "adversaire": {
       "nom": "Galatasaray Esports",
       "idSource": "130231"
@@ -925,8 +926,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 2"
+    ]
   },
   {
     "id": "ps-1272548",
@@ -934,6 +934,7 @@
     "equipe": "gm-val",
     "date": "2025-12-04T16:09:33Z",
     "evenement": "ps-s9923",
+    "phase": "Round 3",
     "adversaire": {
       "nom": "Ramboot Club",
       "idSource": "131338"
@@ -958,8 +959,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 3"
+    ]
   },
   {
     "id": "ps-1272554",
@@ -967,6 +967,7 @@
     "equipe": "gm-val",
     "date": "2025-12-05T20:24:11Z",
     "evenement": "ps-s9923",
+    "phase": "Round 4",
     "adversaire": {
       "nom": "trashcan",
       "idSource": "134904"
@@ -996,8 +997,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 4"
+    ]
   },
   {
     "id": "ps-1275811",
@@ -1005,6 +1005,7 @@
     "equipe": "gm-val",
     "date": "2025-12-08T13:06:46Z",
     "evenement": "ps-s9923",
+    "phase": "Round 1 match 8",
     "adversaire": {
       "nom": "Natus Vincere",
       "idSource": "129355"
@@ -1039,7 +1040,6 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1 match 8"
+    ]
   }
 ]

@@ -203,6 +203,7 @@
     "equipe": "gm-cod",
     "date": "2026-01-29T18:38:04Z",
     "evenement": "ps-s10163",
+    "phase": "Upper bracket quarterfinal 1",
     "adversaire": {
       "nom": "Toronto KOI",
       "idSource": "137601"
@@ -242,8 +243,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1335466",
@@ -251,6 +251,7 @@
     "equipe": "gm-cod",
     "date": "2026-01-31T20:30:03Z",
     "evenement": "ps-s10163",
+    "phase": "Upper bracket semifinal 1",
     "adversaire": {
       "nom": "Los Angeles Thieves",
       "idSource": "128027"
@@ -285,8 +286,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 1"
+    ]
   },
   {
     "id": "ps-1335468",
@@ -294,6 +294,7 @@
     "equipe": "gm-cod",
     "date": "2026-02-01T20:39:37Z",
     "evenement": "ps-s10163",
+    "phase": "Upper bracket final",
     "adversaire": {
       "nom": "OpTic Texas",
       "idSource": "130157"
@@ -328,8 +329,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket final"
+    ]
   },
   {
     "id": "ps-1335479",
@@ -337,6 +337,7 @@
     "equipe": "gm-cod",
     "date": "2026-02-01T22:02:15Z",
     "evenement": "ps-s10163",
+    "phase": "Lower bracket final",
     "adversaire": {
       "nom": "FaZe Vegas",
       "idSource": "137602"
@@ -381,8 +382,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket final"
+    ]
   },
   {
     "id": "ps-1335469",
@@ -390,6 +390,7 @@
     "equipe": "gm-cod",
     "date": "2026-02-02T00:06:59Z",
     "evenement": "ps-s10163",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "OpTic Texas",
       "idSource": "130157"
@@ -444,8 +445,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   },
   {
     "id": "ps-1350362",
@@ -980,6 +980,7 @@
     "equipe": "gm-cod",
     "date": "2026-03-27T14:15:37Z",
     "evenement": "ps-s10411",
+    "phase": "Play-In match 2",
     "adversaire": {
       "nom": "Carolina Royal Ravens",
       "idSource": "133864"
@@ -1019,8 +1020,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Play-In match 2"
+    ]
   },
   {
     "id": "ps-1411886",
@@ -1028,6 +1028,7 @@
     "equipe": "gm-cod",
     "date": "2026-03-27T16:12:20Z",
     "evenement": "ps-s10411",
+    "phase": "Upper bracket quarterfinal 4",
     "adversaire": {
       "nom": "Miami Heretics",
       "idSource": "133927"
@@ -1067,8 +1068,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 4"
+    ]
   },
   {
     "id": "ps-1411888",
@@ -1076,6 +1076,7 @@
     "equipe": "gm-cod",
     "date": "2026-03-28T14:07:05Z",
     "evenement": "ps-s10411",
+    "phase": "Upper bracket semifinal 2",
     "adversaire": {
       "nom": "FaZe Vegas",
       "idSource": "137602"
@@ -1110,8 +1111,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 2"
+    ]
   },
   {
     "id": "ps-1411892",
@@ -1119,6 +1119,7 @@
     "equipe": "gm-cod",
     "date": "2026-03-28T16:36:05Z",
     "evenement": "ps-s10411",
+    "phase": "Lower bracket quarterfinal 1",
     "adversaire": {
       "nom": "Toronto KOI",
       "idSource": "137601"
@@ -1158,8 +1159,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1428599",
@@ -1261,6 +1261,7 @@
     "equipe": "gm-cod",
     "date": "2026-04-25T19:02:35Z",
     "evenement": "ps-s10540",
+    "phase": "Quarterfinal 4",
     "adversaire": {
       "nom": "Miami Heretics",
       "idSource": "133927"
@@ -1300,8 +1301,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 4"
+    ]
   },
   {
     "id": "ps-1428618",
@@ -1502,6 +1502,7 @@
     "equipe": "gm-cod",
     "date": "2026-05-15T22:29:53Z",
     "evenement": "ps-s10606",
+    "phase": "Elimination match",
     "adversaire": {
       "nom": "Project Notorious",
       "idSource": "138267"
@@ -1546,8 +1547,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Elimination match"
+    ]
   },
   {
     "id": "ps-1487750",
@@ -1555,6 +1555,7 @@
     "equipe": "gm-cod",
     "date": "2026-05-16T00:22:50Z",
     "evenement": "ps-s10606",
+    "phase": "Decider match",
     "adversaire": {
       "nom": "Boston Breach",
       "idSource": "130158"
@@ -1594,8 +1595,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Decider match"
+    ]
   },
   {
     "id": "ps-1487757",
@@ -1603,6 +1603,7 @@
     "equipe": "gm-cod",
     "date": "2026-05-16T18:58:42Z",
     "evenement": "ps-s10606",
+    "phase": "Upper bracket quarterfinal 2",
     "adversaire": {
       "nom": "Riyadh Falcons",
       "idSource": "137362"
@@ -1637,8 +1638,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 2"
+    ]
   },
   {
     "id": "ps-1487764",
@@ -1646,6 +1646,7 @@
     "equipe": "gm-cod",
     "date": "2026-05-16T21:27:07Z",
     "evenement": "ps-s10606",
+    "phase": "Lower bracket round 1 match 1",
     "adversaire": {
       "nom": "Miami Heretics",
       "idSource": "133927"
@@ -1690,8 +1691,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 1 match 1"
+    ]
   },
   {
     "id": "ps-1487766",
@@ -1699,6 +1699,7 @@
     "equipe": "gm-cod",
     "date": "2026-05-16T23:53:45Z",
     "evenement": "ps-s10606",
+    "phase": "Lower bracket quarterfinal 1",
     "adversaire": {
       "nom": "FaZe Vegas",
       "idSource": "137602"
@@ -1738,8 +1739,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1497510",
@@ -1831,6 +1831,7 @@
     "equipe": "gm-cod",
     "date": "2026-06-06T19:04:36Z",
     "evenement": "ps-s10659",
+    "phase": "Quarterfinal 2",
     "adversaire": {
       "nom": "Toronto KOI",
       "idSource": "137601"
@@ -1865,8 +1866,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 2"
+    ]
   },
   {
     "id": "ps-1518430",
@@ -1874,6 +1874,7 @@
     "equipe": "gm-cod",
     "date": "2026-06-07T20:07:29Z",
     "evenement": "ps-s10659",
+    "phase": "Semifinal 1",
     "adversaire": {
       "nom": "OpTic Texas",
       "idSource": "130157"
@@ -1908,8 +1909,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Semifinal 1"
+    ]
   },
   {
     "id": "ps-1497517",
@@ -2058,6 +2058,7 @@
     "equipe": "gm-cod",
     "date": "2026-06-26T13:43:35Z",
     "evenement": "ps-s10734",
+    "phase": "Upper bracket quarterfinal 2",
     "adversaire": {
       "nom": "FaZe Vegas",
       "idSource": "137602"
@@ -2097,8 +2098,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 2"
+    ]
   },
   {
     "id": "ps-1551718",
@@ -2106,6 +2106,7 @@
     "equipe": "gm-cod",
     "date": "2026-06-26T16:37:09Z",
     "evenement": "ps-s10734",
+    "phase": "Lower bracket round 1 match 2",
     "adversaire": {
       "nom": "Cloud9 New York",
       "idSource": "135904"
@@ -2140,8 +2141,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 1 match 2"
+    ]
   },
   {
     "id": "ps-1551721",
@@ -2149,6 +2149,7 @@
     "equipe": "gm-cod",
     "date": "2026-06-27T12:00:00Z",
     "evenement": "ps-s10734",
+    "phase": "Lower bracket round 2 match 1",
     "adversaire": {
       "nom": "Miami Heretics",
       "idSource": "133927"
@@ -2193,8 +2194,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 2 match 1"
+    ]
   },
   {
     "id": "ps-1551723",
@@ -2202,6 +2202,7 @@
     "equipe": "gm-cod",
     "date": "2026-06-27T17:23:22Z",
     "evenement": "ps-s10734",
+    "phase": "Lower bracket quarterfinal 1",
     "adversaire": {
       "nom": "G2 Minnesota",
       "idSource": "137600"
@@ -2241,8 +2242,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket quarterfinal 1"
+    ]
   },
   {
     "id": "ps-1551725",
@@ -2250,6 +2250,7 @@
     "equipe": "gm-cod",
     "date": "2026-06-28T12:09:28Z",
     "evenement": "ps-s10734",
+    "phase": "Lower bracket semifinal",
     "adversaire": {
       "nom": "FaZe Vegas",
       "idSource": "137602"
@@ -2294,8 +2295,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket semifinal"
+    ]
   },
   {
     "id": "ps-1551726",
@@ -2303,6 +2303,7 @@
     "equipe": "gm-cod",
     "date": "2026-06-28T15:47:49Z",
     "evenement": "ps-s10734",
+    "phase": "Lower bracket final",
     "adversaire": {
       "nom": "OpTic Texas",
       "idSource": "130157"
@@ -2337,8 +2338,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket final"
+    ]
   },
   {
     "id": "ps-1563462",
@@ -2346,6 +2346,7 @@
     "equipe": "gm-cod",
     "date": "2026-07-16T19:00:00Z",
     "evenement": "ps-s9881",
+    "phase": "Upper bracket quarterfinal 2",
     "adversaire": {
       "nom": "Toronto KOI",
       "idSource": "137601"
@@ -2380,8 +2381,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 2"
+    ]
   },
   {
     "id": "ps-1567949",
@@ -2389,6 +2389,7 @@
     "equipe": "gm-cod",
     "date": "2026-07-18T01:01:28Z",
     "evenement": "ps-s9881",
+    "phase": "Upper bracket semifinal 1",
     "adversaire": {
       "nom": "OpTic Texas",
       "idSource": "130157"
@@ -2428,8 +2429,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 1"
+    ]
   },
   {
     "id": "ps-1567956",
@@ -2437,6 +2437,7 @@
     "equipe": "gm-cod",
     "date": "2026-07-18T19:08:14Z",
     "evenement": "ps-s9881",
+    "phase": "Lower bracket quarterfinal 2",
     "adversaire": {
       "nom": "G2 Minnesota",
       "idSource": "137600"
@@ -2471,8 +2472,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket quarterfinal 2"
+    ]
   },
   {
     "id": "ps-1567954",
@@ -2480,6 +2480,7 @@
     "equipe": "gm-cod",
     "date": "2026-07-18T23:53:35Z",
     "evenement": "ps-s9881",
+    "phase": "Lower bracket semifinal",
     "adversaire": {
       "nom": "Riyadh Falcons",
       "idSource": "137362"
@@ -2524,8 +2525,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket semifinal"
+    ]
   },
   {
     "id": "ps-1609925",
@@ -2533,6 +2533,7 @@
     "equipe": "gm-cod-ewc",
     "date": "2026-08-05T17:47:44Z",
     "evenement": "ps-s10834",
+    "phase": "Upper bracket quarterfinal 4",
     "adversaire": {
       "nom": "OMiT",
       "idSource": "133350"
@@ -2567,8 +2568,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 4"
+    ]
   },
   {
     "id": "ps-1609927",
@@ -2576,6 +2576,7 @@
     "equipe": "gm-cod-ewc",
     "date": "2026-08-06T16:09:30Z",
     "evenement": "ps-s10834",
+    "phase": "Upper bracket semifinal 2",
     "adversaire": {
       "nom": "G2 Esports",
       "idSource": "135375"
@@ -2610,8 +2611,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 2"
+    ]
   },
   {
     "id": "ps-1609930",
@@ -2619,6 +2619,7 @@
     "equipe": "gm-cod-ewc",
     "date": "2026-08-07T15:44:03Z",
     "evenement": "ps-s10834",
+    "phase": "Lower bracket semifinal 1",
     "adversaire": {
       "nom": "The Pit",
       "idSource": "139047"
@@ -2658,8 +2659,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket semifinal 1"
+    ]
   },
   {
     "id": "ps-1609943",
@@ -2667,6 +2667,7 @@
     "equipe": "gm-cod-ewc",
     "date": "2026-08-08T18:01:39Z",
     "evenement": "ps-s10834",
+    "phase": "Quarterfinal 2",
     "adversaire": {
       "nom": "Team Falcons",
       "idSource": "135379"
@@ -2721,8 +2722,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal 2"
+    ]
   },
   {
     "id": "ps-1774502",
@@ -2772,6 +2772,7 @@
     "equipe": "gm-cod",
     "date": "2026-11-06T21:51:57Z",
     "evenement": "ps-s11150",
+    "phase": "Winners Match",
     "adversaire": {
       "nom": "Los Angeles Thieves",
       "idSource": "128027"
@@ -2816,8 +2817,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Winners Match"
+    ]
   },
   {
     "id": "ps-1776492",
@@ -2825,6 +2825,7 @@
     "equipe": "gm-cod",
     "date": "2026-11-07T18:06:41Z",
     "evenement": "ps-s11150",
+    "phase": "Upper bracket quarterfinal 4",
     "adversaire": {
       "nom": "G2 Minnesota",
       "idSource": "137600"
@@ -2859,8 +2860,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 4"
+    ]
   },
   {
     "id": "ps-1776494",
@@ -2868,6 +2868,7 @@
     "equipe": "gm-cod",
     "date": "2026-11-07T20:23:00Z",
     "evenement": "ps-s11150",
+    "phase": "Upper bracket semifinal 2",
     "adversaire": {
       "nom": "FaZe Vegas",
       "idSource": "137602"
@@ -2907,8 +2908,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket semifinal 2"
+    ]
   },
   {
     "id": "ps-1776495",
@@ -2916,6 +2916,7 @@
     "equipe": "gm-cod",
     "date": "2026-11-08T20:11:11Z",
     "evenement": "ps-s11150",
+    "phase": "Upper bracket final",
     "adversaire": {
       "nom": "Toronto KOI",
       "idSource": "137601"
@@ -2955,8 +2956,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket final"
+    ]
   },
   {
     "id": "ps-1776506",
@@ -2964,6 +2964,7 @@
     "equipe": "gm-cod",
     "date": "2026-11-08T21:52:54Z",
     "evenement": "ps-s11150",
+    "phase": "Lower bracket final",
     "adversaire": {
       "nom": "Cloud9 New York",
       "idSource": "135904"
@@ -3003,8 +3004,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket final"
+    ]
   },
   {
     "id": "ps-1776507",
@@ -3012,6 +3012,7 @@
     "equipe": "gm-cod",
     "date": "2026-11-08T23:15:48Z",
     "evenement": "ps-s11150",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "Toronto KOI",
       "idSource": "137601"
@@ -3056,8 +3057,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   },
   {
     "id": "ps-1834872",
@@ -3112,6 +3112,7 @@
     "equipe": "gm-cod",
     "date": "2026-12-05T19:03:25Z",
     "evenement": "ps-s11239",
+    "phase": "Winners match",
     "adversaire": {
       "nom": "Houston Empire",
       "idSource": "139709"
@@ -3151,8 +3152,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Winners match"
+    ]
   },
   {
     "id": "ps-1834876",
@@ -3160,6 +3160,7 @@
     "equipe": "gm-cod",
     "date": "2026-12-06T19:03:14Z",
     "evenement": "ps-s11239",
+    "phase": "Decider match",
     "adversaire": {
       "nom": "Huntsmen",
       "idSource": "138658"
@@ -3194,8 +3195,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Decider match"
+    ]
   },
   {
     "id": "ps-1834897",
@@ -3203,6 +3203,7 @@
     "equipe": "gm-cod",
     "date": "2026-12-11T19:05:23Z",
     "evenement": "ps-s11239",
+    "phase": "Upper bracket quarterfinal 3",
     "adversaire": {
       "nom": "Toronto KOI",
       "idSource": "137601"
@@ -3237,8 +3238,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Upper bracket quarterfinal 3"
+    ]
   },
   {
     "id": "ps-1834905",
@@ -3246,6 +3246,7 @@
     "equipe": "gm-cod",
     "date": "2026-12-12T19:02:33Z",
     "evenement": "ps-s11239",
+    "phase": "Lower bracket round 1 match 2",
     "adversaire": {
       "nom": "Los Angeles Thieves",
       "idSource": "128027"
@@ -3285,8 +3286,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 1 match 2"
+    ]
   },
   {
     "id": "ps-1834907",
@@ -3294,6 +3294,7 @@
     "equipe": "gm-cod",
     "date": "2026-12-12T22:55:46Z",
     "evenement": "ps-s11239",
+    "phase": "Lower bracket quarterfinal 2",
     "adversaire": {
       "nom": "M80 Boston",
       "idSource": "139464"
@@ -3328,8 +3329,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket quarterfinal 2"
+    ]
   },
   {
     "id": "ps-1834908",
@@ -3337,6 +3337,7 @@
     "equipe": "gm-cod",
     "date": "2026-12-13T19:01:54Z",
     "evenement": "ps-s11239",
+    "phase": "Lower bracket semifinal",
     "adversaire": {
       "nom": "OpTic Texas",
       "idSource": "130157"
@@ -3376,8 +3377,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket semifinal"
+    ]
   },
   {
     "id": "ps-1834909",
@@ -3385,6 +3385,7 @@
     "equipe": "gm-cod",
     "date": "2026-12-13T22:24:09Z",
     "evenement": "ps-s11239",
+    "phase": "Lower bracket final",
     "adversaire": {
       "nom": "Toronto KOI",
       "idSource": "137601"
@@ -3429,8 +3430,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket final"
+    ]
   },
   {
     "id": "ps-1834910",
@@ -3438,6 +3438,7 @@
     "equipe": "gm-cod",
     "date": "2026-12-14T00:18:37Z",
     "evenement": "ps-s11239",
+    "phase": "Grand final",
     "adversaire": {
       "nom": "FaZe Vegas",
       "idSource": "137602"
@@ -3482,7 +3483,6 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Grand final"
+    ]
   }
 ]

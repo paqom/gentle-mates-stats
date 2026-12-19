@@ -5,6 +5,7 @@
     "equipe": "gm-cod-la",
     "date": "2025-01-10T20:01:36Z",
     "evenement": "ps-s8817",
+    "phase": "Round 1 match 4",
     "adversaire": {
       "nom": "Minnesota RØKKR",
       "idSource": "126839"
@@ -49,8 +50,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1 match 4"
+    ]
   },
   {
     "id": "ps-1073309",
@@ -189,6 +189,7 @@
     "equipe": "gm-cod-la",
     "date": "2025-01-31T16:31:45Z",
     "evenement": "ps-s8975",
+    "phase": "Lower bracket round 1 match 1",
     "adversaire": {
       "nom": "OpTic Texas",
       "idSource": "130157"
@@ -233,8 +234,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 1 match 1"
+    ]
   },
   {
     "id": "ps-1114784",
@@ -383,6 +383,7 @@
     "equipe": "gm-cod-la",
     "date": "2025-02-28T20:02:24Z",
     "evenement": "ps-s9084",
+    "phase": "Round 1 match 4",
     "adversaire": {
       "nom": "Miami Heretics",
       "idSource": "133927"
@@ -427,8 +428,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Round 1 match 4"
+    ]
   },
   {
     "id": "ps-1129183",
@@ -436,6 +436,7 @@
     "equipe": "gm-cod-la",
     "date": "2025-03-01T20:23:41Z",
     "evenement": "ps-s9084",
+    "phase": "Quarterfinal match 4",
     "adversaire": {
       "nom": "Carolina Royal Ravens",
       "idSource": "133864"
@@ -470,8 +471,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Quarterfinal match 4"
+    ]
   },
   {
     "id": "ps-1114807",
@@ -657,6 +657,7 @@
     "equipe": "gm-cod-la",
     "date": "2025-03-21T21:29:26Z",
     "evenement": "ps-s9148",
+    "phase": "Lower bracket round 1 match 4",
     "adversaire": {
       "nom": "Toronto Ultra",
       "idSource": "126844"
@@ -691,8 +692,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 1 match 4"
+    ]
   },
   {
     "id": "ps-1147961",
@@ -925,6 +925,7 @@
     "equipe": "gm-cod-la",
     "date": "2025-04-25T19:56:30Z",
     "evenement": "ps-s9274",
+    "phase": "Lower bracket round 1 match 2",
     "adversaire": {
       "nom": "Toronto Ultra",
       "idSource": "126844"
@@ -959,8 +960,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 1 match 2"
+    ]
   },
   {
     "id": "ps-1152563",
@@ -1208,6 +1208,7 @@
     "equipe": "gm-cod-la",
     "date": "2025-05-23T22:22:01Z",
     "evenement": "ps-s9344",
+    "phase": "Lower bracket round 1 match 3",
     "adversaire": {
       "nom": "Cloud9 New York",
       "idSource": "135904"
@@ -1242,8 +1243,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 1 match 3"
+    ]
   },
   {
     "id": "ps-1183234",
@@ -1251,6 +1251,7 @@
     "equipe": "gm-cod-la",
     "date": "2025-05-24T17:31:17Z",
     "evenement": "ps-s9344",
+    "phase": "Lower bracket round 2 match 2",
     "adversaire": {
       "nom": "Toronto Ultra",
       "idSource": "126844"
@@ -1290,8 +1291,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Lower bracket round 2 match 2"
+    ]
   },
   {
     "id": "ps-1208853",
@@ -1341,6 +1341,7 @@
     "equipe": "gm-cod-ewc",
     "date": "2025-07-25T14:42:38Z",
     "evenement": "ps-s9498",
+    "phase": "Elimination match",
     "adversaire": {
       "nom": "Team Orchid",
       "idSource": "137161"
@@ -1380,8 +1381,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Elimination match"
+    ]
   },
   {
     "id": "ps-1208856",
@@ -1389,6 +1389,7 @@
     "equipe": "gm-cod-ewc",
     "date": "2025-07-25T17:28:17Z",
     "evenement": "ps-s9498",
+    "phase": "Decider match",
     "adversaire": {
       "nom": "100 Thieves",
       "idSource": "135378"
@@ -1428,8 +1429,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "phase": "Decider match"
+    ]
   },
   {
     "id": "ps-1270595",
