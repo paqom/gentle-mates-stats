@@ -1,0 +1,19 @@
+---
+// Barre d'onglets principale. « actif » = la rubrique de la page.
+interface Props {
+	actif: 'accueil' | 'jeux' | 'joueurs' | 'comparer' | 'plus';
+}
+const { actif } = Astro.props;
+const liens = [
+	{ id: 'accueil', href: '/', label: 'Accueil' },
+	{ id: 'jeux', href: '/jeux/', label: 'Jeux' },
+	{ id: 'joueurs', href: '/joueurs/', label: 'Joueurs' },
+	{ id: 'comparer', href: '/comparer/', label: 'Comparer' },
+	{ id: 'plus', href: '/plus/', label: 'Plus' },
+] as const;
+---
+<nav class="nav" aria-label="Navigation principale">
+	{liens.map((l) => (
+		<a class="bouton relief" href={l.href} aria-current={l.id === actif ? 'page' : undefined}>{l.label}</a>
+	))}
+</nav>

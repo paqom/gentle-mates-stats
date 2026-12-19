@@ -1,0 +1,21 @@
+---
+// Étiquette d'état : toujours un mot écrit, jamais la couleur seule.
+interface Props {
+	type: 'majeur' | 'une-source' | 'en-attente' | 'verifie' | 'V' | 'D' | 'annule' | 'forfait' | 'a-venir' | 'en-cours';
+}
+const { type } = Astro.props;
+const textes = {
+	majeur: ['Majeur', 'badge-majeur'],
+	'une-source': ['1 source', 'badge-neutre'],
+	'en-attente': ['En attente de vérification', 'badge-neutre'],
+	verifie: ['Vérifié', 'badge-neutre'],
+	V: ['Victoire', 'badge-V'],
+	D: ['Défaite', 'badge-D'],
+	annule: ['Annulé', 'badge-neutre'],
+	forfait: ['Forfait', 'badge-neutre'],
+	'a-venir': ['À venir', 'badge-neutre'],
+	'en-cours': ['En cours', 'badge-neutre'],
+} as const;
+const [texte, classe] = textes[type];
+---
+<span class:list={['badge', classe]}>{texte}</span>

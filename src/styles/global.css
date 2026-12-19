@@ -1,0 +1,272 @@
+/* Mise en page et composants. Les couleurs sont dans /theme.css (src/lib/theme.ts). */
+@import '@fontsource/barlow/400.css';
+@import '@fontsource/barlow/500.css';
+@import '@fontsource/barlow/600.css';
+@import '@fontsource/barlow-condensed/600.css';
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	background: var(--fond);
+	color: var(--texte);
+	font: 400 1rem/1.5 'Barlow', system-ui, sans-serif;
+	min-height: 100dvh;
+	padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+a {
+	color: inherit;
+}
+
+:focus-visible {
+	outline: 3px solid var(--texte);
+	outline-offset: 3px;
+	border-radius: 6px;
+}
+
+.page {
+	max-width: 72rem;
+	margin: 0 auto;
+	padding: calc(1rem + env(safe-area-inset-top)) 1rem 2rem;
+}
+
+/* Titres : capitales espacées, comme la marque */
+h1,
+h2,
+h3,
+.titre {
+	font-family: 'Barlow Condensed', 'Barlow', sans-serif;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	line-height: 1.1;
+	margin: 0;
+}
+h1 {
+	font-size: clamp(1.6rem, 5vw, 2.4rem);
+}
+h2 {
+	font-size: 1.25rem;
+	margin-top: 2rem;
+	margin-bottom: 0.75rem;
+}
+h3 {
+	font-size: 1rem;
+}
+
+.sur-titre {
+	font-size: 0.8rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+	color: var(--texte-2);
+	margin: 0 0 0.25rem;
+}
+
+.discret {
+	color: var(--texte-2);
+}
+.chiffres {
+	font-variant-numeric: tabular-nums;
+}
+
+/* Neumorphisme : surface en saillie / en creux, de la couleur du fond */
+.relief {
+	background: var(--fond);
+	border-radius: 1.1rem;
+	box-shadow:
+		6px 6px 14px var(--ombre-sombre),
+		-6px -6px 14px var(--ombre-claire);
+}
+.creux {
+	background: var(--fond);
+	border-radius: 1.1rem;
+	box-shadow:
+		inset 4px 4px 9px var(--ombre-sombre),
+		inset -4px -4px 9px var(--ombre-claire);
+}
+.carte {
+	padding: 1rem 1.1rem;
+}
+
+.grille {
+	display: grid;
+	gap: 1.25rem;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+}
+
+/* Boutons et onglets */
+.bouton {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.4rem;
+	min-height: 2.75rem;
+	padding: 0.5rem 1rem;
+	border: 0;
+	font: 600 0.85rem/1 'Barlow', sans-serif;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--texte);
+	text-decoration: none;
+	cursor: pointer;
+}
+.bouton[aria-current='page'],
+.bouton[aria-pressed='true'],
+.bouton[aria-selected='true'] {
+	background: var(--accent);
+	color: var(--sur-texte-accent);
+	box-shadow: none;
+}
+
+.onglets {
+	display: flex;
+	gap: 0.6rem;
+	flex-wrap: wrap;
+	margin: 1rem 0;
+}
+
+/* Barre de navigation : en bas sur téléphone, en haut sur grand écran */
+.nav {
+	position: fixed;
+	inset: auto 0 0 0;
+	z-index: 10;
+	display: grid;
+	grid-template-columns: repeat(5, 1fr);
+	gap: 0.35rem;
+	padding: 0.5rem 0.5rem calc(0.5rem + env(safe-area-inset-bottom));
+	background: var(--fond);
+	box-shadow: 0 -6px 14px var(--ombre-sombre);
+}
+.nav a {
+	min-height: 3rem;
+	padding: 0.4rem 0.2rem;
+	font-size: 0.72rem;
+	border-radius: 0.8rem;
+}
+@media (min-width: 900px) {
+	body {
+		padding-bottom: 2rem;
+	}
+	.nav {
+		position: sticky;
+		top: 0;
+		inset: 0 0 auto 0;
+		max-width: 72rem;
+		margin: 0 auto;
+		grid-template-columns: repeat(5, auto);
+		justify-content: start;
+		box-shadow: none;
+		padding: 1rem;
+	}
+	.nav a {
+		font-size: 0.85rem;
+		padding: 0.5rem 1.1rem;
+	}
+}
+
+/* En-tête de page */
+.entete {
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 1rem;
+	flex-wrap: wrap;
+	margin-bottom: 1.5rem;
+}
+
+/* Badges : toujours un mot, jamais la couleur seule */
+.badge {
+	display: inline-block;
+	padding: 0.15rem 0.5rem;
+	border-radius: 999px;
+	font: 600 0.72rem/1.4 'Barlow', sans-serif;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	border: 1.5px solid currentColor;
+	white-space: nowrap;
+}
+.badge-V {
+	color: var(--victoire);
+}
+.badge-D {
+	color: var(--defaite);
+}
+.badge-majeur {
+	color: var(--majeur-texte);
+}
+.badge-neutre {
+	color: var(--texte-2);
+}
+
+/* Tableaux */
+.tableau {
+	width: 100%;
+	border-collapse: collapse;
+	font-variant-numeric: tabular-nums;
+}
+.tableau th,
+.tableau td {
+	padding: 0.5rem 0.6rem;
+	text-align: right;
+	border-bottom: 1px solid var(--trait);
+}
+.tableau th:first-child,
+.tableau td:first-child {
+	text-align: left;
+}
+.tableau th {
+	font-size: 0.75rem;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--texte-2);
+	font-weight: 600;
+}
+.defile {
+	overflow-x: auto;
+}
+
+/* Pied de page */
+.pied {
+	max-width: 72rem;
+	margin: 2rem auto 0;
+	padding: 1rem;
+	font-size: 0.8rem;
+	color: var(--texte-2);
+}
+
+.visuellement-cache {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		transition: none !important;
+		animation: none !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+@media (forced-colors: active) {
+	.relief,
+	.creux,
+	.nav {
+		border: 1px solid CanvasText;
+	}
+}

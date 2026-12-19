@@ -1,7 +1,11 @@
 ---
+import Base from '../layouts/Base.astro';
+import Badge from '../components/Badge.astro';
 ---
-<!doctype html>
-<html lang="fr">
-	<head><meta charset="utf-8" /><title>Gentle Mates Stats</title></head>
-	<body><h1>Gentle Mates Stats</h1></body>
-</html>
+<Base titre="Accueil" rubrique="accueil">
+	<div class="entete"><div><p class="sur-titre">Gentle Mates Stats</p><h1>Aperçu du design</h1></div></div>
+	<div class="grille">
+		<section class="relief carte"><h3>Carte en relief</h3><p class="discret">Texte secondaire bien lisible.</p><Badge type="V" /> <Badge type="D" /> <Badge type="majeur" /> <Badge type="une-source" /></section>
+		<section class="creux carte"><h3>Zone en creux</h3><p class="chiffres">12 V – 7 D · 63 %</p></section>
+	</div>
+</Base>

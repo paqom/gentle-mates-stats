@@ -1,0 +1,36 @@
+---
+import '../styles/global.css';
+import Nav from '../components/Nav.astro';
+import PiedDePage from '../components/PiedDePage.astro';
+
+interface Props {
+	titre: string;
+	rubrique: 'accueil' | 'jeux' | 'joueurs' | 'comparer' | 'plus';
+	description?: string;
+}
+const { titre, rubrique, description = 'Résultats et stats de Gentle Mates, tous jeux, toutes saisons.' } = Astro.props;
+---
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="description" content={description} />
+		<meta name="color-scheme" content="light dark" />
+		<meta name="referrer" content="no-referrer" />
+		<title>{titre === 'Accueil' ? 'Gentle Mates Stats' : `${titre} · Gentle Mates Stats`}</title>
+		<script is:inline src="/theme-init.js"></script>
+		<link rel="stylesheet" href="/theme.css" />
+		<slot name="tete" />
+	</head>
+	<body>
+		<Nav actif={rubrique} />
+		<main class="page">
+			<slot />
+		</main>
+		<PiedDePage />
+		<script>
+			import '../scripts/theme.ts';
+		</script>
+	</body>
+</html>
