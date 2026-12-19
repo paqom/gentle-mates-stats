@@ -11,7 +11,7 @@
 		"build": "astro build",
 		"preview": "astro preview",
 		"astro": "astro",
-		"test": "node --test --test-reporter=dot \"tests/**/*.test.ts\"",
+		"test": "GM_DATA=tests/fixtures/donnees-exemple astro build --outDir dist-test --silent && node --test --test-reporter=dot \"tests/**/*.test.ts\"",
 		"robot": "node robot/main.ts"
 	},
 	"dependencies": {

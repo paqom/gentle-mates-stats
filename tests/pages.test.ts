@@ -24,7 +24,7 @@ test('accueil : le prochain match est annoncé', () => {
 
 test('saison : courbe, bande et badge pour l’événement majeur', () => {
 	const html = page('jeux/gm-val/2025');
-	assert.match(html, /<svg[^>]*class="courbe"/);
+	assert.match(html, /<svg[^>]*class="courbe courbe-mobile"/);
 	assert.match(html, /data-majeur="Masters Test 2025"/);
 	assert.match(html, /class="badge badge-majeur[^"]*"[^>]*>Majeur</);
 });
