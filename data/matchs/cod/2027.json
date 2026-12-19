@@ -11,6 +11,7 @@
     },
     "bestOf": 5,
     "etat": "a-venir",
+    "games": [],
     "verification": "une-source",
     "sources": [
       {
@@ -18,8 +19,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "games": []
+    ]
   },
   {
     "id": "ps-1845243",
@@ -33,6 +33,7 @@
     },
     "bestOf": 5,
     "etat": "a-venir",
+    "games": [],
     "verification": "une-source",
     "sources": [
       {
@@ -40,7 +41,6 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ],
-    "games": []
+    ]
   }
 ]
