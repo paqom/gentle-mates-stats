@@ -1,0 +1,18 @@
+{
+	"name": "Gentle Mates Stats",
+	"short_name": "GM Stats",
+	"description": "Résultats et stats de Gentle Mates, tous jeux, toutes saisons. Site de fan non officiel.",
+	"lang": "fr",
+	"id": "/",
+	"start_url": "/",
+	"scope": "/",
+	"display": "standalone",
+	"orientation": "portrait",
+	"background_color": "#e8ebea",
+	"theme_color": "#e8ebea",
+	"icons": [
+		{ "src": "/icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+		{ "src": "/icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+		{ "src": "/icones/icone-masquable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+	]
+}

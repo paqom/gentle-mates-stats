@@ -22,8 +22,9 @@ const lignes = (ps: Participation[] | undefined) => ps ?? [];
 <Base titre={`Gentle Mates – ${m.adversaire.nom}`} rubrique="jeux">
 	<p class="sur-titre"><a href={`/jeux/${e.id}/${new Date(m.date).getUTCFullYear()}/`}>{nomEquipe(e)}</a> · {evt.nom}{m.phase ? ` · ${m.phase}` : ''}</p>
 	<h1>Gentle Mates – {m.adversaire.nom}</h1>
-	<p class="discret chiffres">{dateHeure(m.date)} · BO{m.bestOf}</p>
+	<p class="discret chiffres"><time datetime={m.date} data-date-match={m.date}>{dateHeure(m.date)}</time> · BO{m.bestOf}</p>
 
+	<div data-partage-zone>
 	<div class="tableau-score relief carte">
 		<span class="equipe-nom">Gentle Mates</span>
 		<span class="score chiffres">{m.score ? `${m.score[0]} – ${m.score[1]}` : '–'}</span>
@@ -35,6 +36,9 @@ const lignes = (ps: Participation[] | undefined) => ps ?? [];
 		{matchMajeur(m) && <Badge type="majeur" />}
 		{m.etat !== 'a-venir' && <Badge type={m.verification} />}
 	</p>
+	<p class="visuellement-cache">{evt.nom} · {dateHeure(m.date)}</p>
+	<button class="bouton relief" type="button" data-partage>Partager en image</button>
+	</div>
 
 	{m.games.length > 0 && (
 		<section>

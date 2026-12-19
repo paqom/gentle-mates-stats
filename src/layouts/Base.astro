@@ -21,6 +21,14 @@ const { titre, rubrique, description = 'Résultats et stats de Gentle Mates, tou
 		<title>{titre === 'Accueil' ? 'Gentle Mates Stats' : `${titre} · Gentle Mates Stats`}</title>
 		<script is:inline src="/theme-init.js"></script>
 		<link rel="stylesheet" href="/theme.css" />
+		<link rel="manifest" href="/manifest.webmanifest" />
+		<link rel="icon" href="/favicon.png" type="image/png" />
+		<link rel="apple-touch-icon" href="/icones/icone-180.png" />
+		<meta name="apple-mobile-web-app-capable" content="yes" />
+		<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+		<meta name="apple-mobile-web-app-title" content="GM Stats" />
+		<meta name="theme-color" content="#e8ebea" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#1a1c20" media="(prefers-color-scheme: dark)" />
 		<slot name="tete" />
 	</head>
 	<body>
@@ -31,6 +39,9 @@ const { titre, rubrique, description = 'Résultats et stats de Gentle Mates, tou
 		<PiedDePage />
 		<script>
 			import '../scripts/theme.ts';
+			import '../scripts/partage.ts';
+			// Lecture hors ligne : seulement sur le site construit (pas en aperçu de développement).
+			if (import.meta.env.PROD && 'serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
 		</script>
 	</body>
 </html>

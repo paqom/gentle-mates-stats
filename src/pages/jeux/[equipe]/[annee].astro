@@ -28,11 +28,14 @@ const autresAnnees = [...new Set(matchsEquipe(e.id).map(anneeDe))].sort((a, b) =
 		{autresAnnees.map((a) => <a class="bouton relief" href={`/jeux/${e.id}/${a}/`} aria-current={a === annee ? 'page' : undefined}>{a}</a>)}
 	</nav>
 
+	<div data-partage-zone data-partage-titre={`${nomEquipe(e)} · saison ${annee}`}>
 	<div class="chiffres-cles">
 		<div class="creux carte"><p class="sur-titre">Bilan</p><p class="gros chiffres">{b.v} V – {b.d} D</p></div>
 		<div class="creux carte"><p class="sur-titre">Victoires</p><p class="gros chiffres">{pourcent(b.pct)}</p></div>
 		<div class="creux carte"><p class="sur-titre">Série en cours</p><p class="gros chiffres">{serie ? `${serie.longueur} ${serie.type}` : '—'}</p></div>
 		<div class="creux carte"><p class="sur-titre">Meilleure série</p><p class="gros chiffres">{record ? `${record.longueur} V` : '—'}</p></div>
+	</div>
+	<button class="bouton relief partager" type="button" data-partage>Partager en image</button>
 	</div>
 
 	<h2>Évolution de la saison</h2>
@@ -76,6 +79,9 @@ const autresAnnees = [...new Set(matchsEquipe(e.id).map(anneeDe))].sort((a, b) =
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
 		gap: 1rem;
+	}
+	.partager {
+		margin-top: 1rem;
 	}
 	.chiffres-cles p {
 		margin: 0;

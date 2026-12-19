@@ -11,7 +11,7 @@ const jeux = JEUX_IDS.filter((j) => joueursDuJeu(j).length > 0);
 	{jeux.length === 0 ? (
 		<p class="creux carte">Le comparateur s'ouvrira dès que des stats détaillées de joueurs seront disponibles.</p>
 	) : (
-		<div data-comparateur>
+		<div data-comparateur data-partage-zone data-partage-titre="Comparaison de joueurs">
 			<div class="choix relief carte">
 				<label>Jeu<select class="creux" data-choix="jeu">{jeux.map((j) => <option value={j}>{JEUX[j].nom}</option>)}</select></label>
 				<label><span><span class="pastille-a" aria-hidden="true"></span>Joueur A</span><select class="creux" data-choix="a"></select></label>
@@ -29,7 +29,7 @@ const jeux = JEUX_IDS.filter((j) => joueursDuJeu(j).length > 0);
 				</table>
 			</div>
 			<p class="discret" data-manquants></p>
-			<button class="bouton relief" type="button" data-partage="comparaison">Partager en image</button>
+			<button class="bouton relief" type="button" data-partage>Partager en image</button>
 		</div>
 	)}
 	<noscript><p class="creux carte">Le comparateur a besoin de JavaScript.</p></noscript>

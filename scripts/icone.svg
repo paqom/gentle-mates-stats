@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+	<rect width="512" height="512" fill="#0b0b0c"/>
+	<text x="256" y="268" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="190" letter-spacing="6" fill="#f1f3f2">GM</text>
+	<text x="256" y="350" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="600" font-size="64" letter-spacing="22" fill="#ec81f2">STATS</text>
+</svg>

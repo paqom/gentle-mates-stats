@@ -12,11 +12,15 @@
 		"preview": "astro preview",
 		"astro": "astro",
 		"test": "GM_DATA=tests/fixtures/donnees-exemple astro build --outDir dist-test --silent && node --test --test-reporter=dot \"tests/**/*.test.ts\"",
-		"robot": "node robot/main.ts"
+		"robot": "node robot/main.ts",
+		"icones": "node scripts/icones.mjs"
 	},
 	"dependencies": {
 		"@fontsource/barlow": "^5.3.1",
 		"@fontsource/barlow-condensed": "^5.3.1",
 		"astro": "^7.5.2"
+	},
+	"devDependencies": {
+		"sharp": "^0.35.6"
 	}
 }
