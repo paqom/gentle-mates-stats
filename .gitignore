@@ -4,3 +4,4 @@ dist/
 .superpowers/
 robot-journal.txt
 .env*
+dist-test/

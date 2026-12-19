@@ -2,13 +2,15 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import { fichiers, lire } from './aide.ts';
+import { construireSiteTest } from './site-test.ts';
 
 const CSP =
 	"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'";
 
 const pages = () => {
 	assert.ok(existsSync('dist'), 'lancer « npm run build » avant les tests');
-	return fichiers('dist', '.html');
+	// Le site réel et le site construit avec les données d'exemple (plus de pages).
+	return [...fichiers('dist', '.html'), ...fichiers(construireSiteTest(), '.html')];
 };
 
 test('aucun script inline dans dist', () => {

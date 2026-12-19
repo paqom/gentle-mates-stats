@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { donnees, matchsEquipe, nomEquipe } from '../../lib/site.ts';
+import { annee } from '../../lib/stats.ts';
+
+const equipes = donnees().equipes.map((e) => ({ e, annees: [...new Set(matchsEquipe(e.id).map(annee))].sort((a, b) => b - a) }));
+---
+<Base titre="Jeux" rubrique="jeux">
+	<div class="entete"><div><p class="sur-titre">Toutes les équipes</p><h1>Jeux</h1></div></div>
+	{equipes.length === 0 && <p class="creux carte">Les équipes apparaîtront ici dès les premières données.</p>}
+	<div class="grille">
+		{equipes.map(({ e, annees }) => (
+			<section class="relief carte">
+				<h3>{nomEquipe(e)}</h3>
+				<p class="discret">Depuis {e.debut.slice(0, 4)}{e.fin ? ` · jusqu'en ${e.fin.slice(0, 4)}` : ''}</p>
+				<div class="onglets">
+					{annees.length ? annees.map((a) => <a class="bouton creux" href={`/jeux/${e.id}/${a}/`}>{a}</a>) : <span class="discret">Pas encore de match</span>}
+				</div>
+			</section>
+		))}
+	</div>
+</Base>

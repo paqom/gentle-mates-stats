@@ -1,0 +1,54 @@
+---
+// Contenu de l'accueil pour une année donnée.
+import CarteEquipe from './CarteEquipe.astro';
+import LigneMatch from './LigneMatch.astro';
+import { annees, donnees, equipesDeLAnnee } from '../lib/site.ts';
+import { annee as anneeDe, compte } from '../lib/stats.ts';
+
+interface Props {
+	annee: number;
+}
+const { annee } = Astro.props;
+const equipes = equipesDeLAnnee(annee);
+const tous = donnees().matchs;
+const prochains = tous.filter((m) => m.etat === 'a-venir' || m.etat === 'en-cours').slice(0, 5);
+const derniers = tous.filter((m) => compte(m) && anneeDe(m) === annee).slice(-5).reverse();
+---
+<div class="entete">
+	<div>
+		<p class="sur-titre">Gentle Mates · tous les jeux</p>
+		<h1>Saison {annee}</h1>
+	</div>
+</div>
+<nav class="onglets" aria-label="Choisir l'année">
+	{annees().map((a) => (
+		<a class="bouton relief" href={`/annee/${a}/`} aria-current={a === annee ? 'page' : undefined}>{a}</a>
+	))}
+</nav>
+
+{equipes.length > 0 ? (
+	<div class="grille">{equipes.map((e) => <CarteEquipe e={e} annee={annee} />)}</div>
+) : (
+	<p class="creux carte">Aucun match enregistré pour {annee} pour l'instant. Les données arrivent automatiquement après chaque match.</p>
+)}
+
+{prochains.length > 0 && (
+	<section>
+		<h2>Prochains matchs</h2>
+		<ul class="liste">{prochains.map((m) => <LigneMatch m={m} />)}</ul>
+	</section>
+)}
+
+{derniers.length > 0 && (
+	<section>
+		<h2>Derniers résultats</h2>
+		<ul class="liste">{derniers.map((m) => <LigneMatch m={m} />)}</ul>
+	</section>
+)}
+<style>
+	.liste {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+</style>

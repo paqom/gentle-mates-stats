@@ -1,0 +1,136 @@
+---
+// Courbe de la saison : % de victoires cumulé après chaque match, événements
+// majeurs en bandes nommées. Chaque point est un lien vers le match.
+import { courbeSaison } from '../lib/graphe.ts';
+import type { Match } from '../lib/schema.ts';
+import { dateCourte, evenement, majeur, pourcent } from '../lib/site.ts';
+import { compte, resultat } from '../lib/stats.ts';
+
+interface Props {
+	matchs: Match[];
+}
+const { matchs } = Astro.props;
+const joues = matchs.filter(compte);
+let v = 0;
+const points = joues.map((m, i) => {
+	if (resultat(m) === 'V') v++;
+	return { date: m.date, valeur: v / (i + 1), matchId: m.id };
+});
+const evts = [...new Set(joues.map((m) => m.evenement))].map(evenement).filter(majeur);
+// Deux tailles dessinées (téléphone / grand écran) pour garder un texte lisible.
+const formats = [
+	{ classe: 'courbe-mobile', L: 360, H: 230 },
+	{ classe: 'courbe-large', L: 760, H: 280 },
+];
+const M = { haut: 30, droite: 12, bas: 26, gauche: 40 };
+const bandes = evts.map((e) => ({ debut: e.debut, fin: e.fin ?? e.debut, nom: e.nom }));
+const parId = new Map(joues.map((m) => [m.id, m]));
+const graphes = points.length
+	? formats.map((f) => ({ ...f, hu: f.H - M.haut - M.bas, lu: f.L - M.gauche - M.droite, c: courbeSaison(points, bandes, f.L - M.gauche - M.droite, f.H - M.haut - M.bas) }))
+	: [];
+---
+{graphes.length ? (
+	<figure class="courbe-fig relief carte">
+		<figcaption class="discret">% de victoires cumulé, match après match. Bandes : événements majeurs.</figcaption>
+		{graphes.map(({ classe, L, H, hu: hauteurUtile, lu, c }) => (
+		<svg class:list={['courbe', classe]} viewBox={`0 0 ${L} ${H}`} role="img" aria-label={`Évolution du pourcentage de victoires sur ${points.length} matchs`}>
+			<g transform={`translate(${M.gauche} ${M.haut})`}>
+				{c.bandes.map((b) => (
+					<g data-majeur={b.nom}>
+						<rect class="bande" x={b.x} y={-M.haut + 4} width={b.largeur} height={hauteurUtile + M.haut - 4} rx="4" />
+						<text class="bande-nom" x={b.x > lu / 2 ? b.x + b.largeur : b.x} y={-M.haut + 15} text-anchor={b.x > lu / 2 ? 'end' : 'start'}>{b.nom}</text>
+					</g>
+				))}
+				{[0, 0.5, 1].map((p) => (
+					<g>
+						<line class="grille" x1="0" x2={lu} y1={hauteurUtile * (1 - p)} y2={hauteurUtile * (1 - p)} />
+						<text class="axe" x="-8" y={hauteurUtile * (1 - p) + 4} text-anchor="end">{p * 100} %</text>
+					</g>
+				))}
+				{c.axeX.map((a) => (
+					<text class="axe" x={a.x} y={hauteurUtile + 20}>{a.label}</text>
+				))}
+				<path class="trace" d={c.chemin} />
+				{c.points.map((p) => {
+					const m = parId.get(p.matchId)!;
+					return (
+						<a href={`/matchs/${m.id}/`}>
+							<title>{`${dateCourte(m.date)} · ${m.adversaire.nom} · ${m.score ? m.score.join('–') : ''} · ${resultat(m) === 'V' ? 'Victoire' : 'Défaite'} · ${pourcent(points.find((x) => x.matchId === m.id)!.valeur)}`}</title>
+							<circle class="cible" cx={p.x} cy={p.y} r="12" />
+							<circle class:list={['point', resultat(m) === 'V' ? 'point-v' : 'point-d']} cx={p.x} cy={p.y} r="4.5" />
+						</a>
+					);
+				})}
+			</g>
+		</svg>
+		))}
+	</figure>
+) : (
+	<p class="discret">Pas encore de match joué cette saison.</p>
+)}
+<style>
+	.courbe-fig {
+		margin: 0;
+	}
+	figcaption {
+		font-size: 0.85rem;
+		margin-bottom: 0.5rem;
+	}
+	.courbe {
+		width: 100%;
+		height: auto;
+		overflow: visible;
+	}
+	.courbe-large {
+		display: none;
+	}
+	@media (min-width: 640px) {
+		.courbe-mobile {
+			display: none;
+		}
+		.courbe-large {
+			display: block;
+		}
+	}
+	.bande {
+		fill: var(--majeur-voile);
+		opacity: 0.18;
+	}
+	.bande-nom {
+		fill: var(--majeur-texte);
+		font: 600 11px 'Barlow', sans-serif;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+	}
+	.grille {
+		stroke: var(--trait);
+		stroke-width: 1;
+	}
+	.axe {
+		fill: var(--texte-2);
+		font: 12px 'Barlow', sans-serif;
+	}
+	.trace {
+		fill: none;
+		stroke: var(--texte);
+		stroke-width: 2;
+		stroke-linejoin: round;
+	}
+	.cible {
+		fill: transparent;
+	}
+	.point {
+		stroke: var(--fond);
+		stroke-width: 2;
+	}
+	.point-v {
+		fill: var(--victoire);
+	}
+	.point-d {
+		fill: var(--defaite);
+	}
+	a:hover .point,
+	a:focus-visible .point {
+		r: 7;
+	}
+</style>

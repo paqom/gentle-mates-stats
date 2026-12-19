@@ -1,0 +1,66 @@
+---
+// Résumé d'une équipe pour une année : bilan, dernier événement marquant, forme.
+import type { Equipe } from '../lib/schema.ts';
+import { matchsEquipe, meilleurResultat, majeur, nomEquipe, pourcent } from '../lib/site.ts';
+import { bilan, forme } from '../lib/stats.ts';
+
+interface Props {
+	e: Equipe;
+	annee: number;
+}
+const { e, annee } = Astro.props;
+const ms = matchsEquipe(e.id, annee);
+const b = bilan(ms);
+const f = forme(ms);
+const evt = meilleurResultat(ms);
+---
+<a class="carte-equipe relief carte" href={`/jeux/${e.id}/${annee}/`}>
+	<h3>{nomEquipe(e)}</h3>
+	<p class="ce-bilan chiffres"><span class="ce-v">{b.v} V</span> – <span class="ce-d">{b.d} D</span> <span class="discret">· {pourcent(b.pct)}</span></p>
+	{evt && <p class="discret">{majeur(evt) ? 'Majeur : ' : 'Dernier événement : '}{evt.nom}</p>}
+	{f.length > 0 && (
+		<p class="ce-forme" aria-label={`Forme : ${f.map((x) => (x === 'V' ? 'victoire' : 'défaite')).join(', ')}`}>
+			<span class="discret">Forme</span>
+			{f.map((x) => <span class:list={['pastille', x === 'V' ? 'p-v' : 'p-d']} aria-hidden="true">{x}</span>)}
+		</p>
+	)}
+</a>
+<style>
+	.carte-equipe {
+		display: block;
+		text-decoration: none;
+	}
+	.ce-bilan {
+		font: 600 1.6rem/1.2 'Barlow Condensed', sans-serif;
+		margin: 0.4rem 0;
+	}
+	.ce-v {
+		color: var(--victoire);
+	}
+	.ce-d {
+		color: var(--defaite);
+	}
+	p {
+		margin: 0.3rem 0;
+	}
+	.ce-forme {
+		display: flex;
+		align-items: center;
+		gap: 0.3rem;
+	}
+	.pastille {
+		display: inline-grid;
+		place-items: center;
+		width: 1.6rem;
+		height: 1.6rem;
+		border-radius: 50%;
+		font: 600 0.8rem/1 'Barlow', sans-serif;
+		color: #fff;
+	}
+	.p-v {
+		background: var(--victoire);
+	}
+	.p-d {
+		background: var(--defaite);
+	}
+</style>

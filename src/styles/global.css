@@ -216,6 +216,7 @@ h3 {
 }
 .tableau th,
 .tableau td {
+	white-space: nowrap;
 	padding: 0.5rem 0.6rem;
 	text-align: right;
 	border-bottom: 1px solid var(--trait);
@@ -270,3 +271,26 @@ h3 {
 		border: 1px solid CanvasText;
 	}
 }
+
+/* Largeurs de barres par pas de 5 % (pas de style inline : CSP) */
+.l0 { width: 0%; }
+.l5 { width: 5%; }
+.l10 { width: 10%; }
+.l15 { width: 15%; }
+.l20 { width: 20%; }
+.l25 { width: 25%; }
+.l30 { width: 30%; }
+.l35 { width: 35%; }
+.l40 { width: 40%; }
+.l45 { width: 45%; }
+.l50 { width: 50%; }
+.l55 { width: 55%; }
+.l60 { width: 60%; }
+.l65 { width: 65%; }
+.l70 { width: 70%; }
+.l75 { width: 75%; }
+.l80 { width: 80%; }
+.l85 { width: 85%; }
+.l90 { width: 90%; }
+.l95 { width: 95%; }
+.l100 { width: 100%; }

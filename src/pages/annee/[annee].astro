@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import VueAnnee from '../../components/VueAnnee.astro';
+import { annees } from '../../lib/site.ts';
+
+export function getStaticPaths() {
+	return annees().map((a) => ({ params: { annee: String(a) } }));
+}
+const annee = Number(Astro.params.annee);
+---
+<Base titre={`Saison ${annee}`} rubrique="accueil">
+	<VueAnnee annee={annee} />
+</Base>

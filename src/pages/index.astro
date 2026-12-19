@@ -1,11 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
-import Badge from '../components/Badge.astro';
+import VueAnnee from '../components/VueAnnee.astro';
+import { annees } from '../lib/site.ts';
+// L'accueil montre l'année la plus récente qui a des matchs (ou l'année en cours).
 ---
 <Base titre="Accueil" rubrique="accueil">
-	<div class="entete"><div><p class="sur-titre">Gentle Mates Stats</p><h1>Aperçu du design</h1></div></div>
-	<div class="grille">
-		<section class="relief carte"><h3>Carte en relief</h3><p class="discret">Texte secondaire bien lisible.</p><Badge type="V" /> <Badge type="D" /> <Badge type="majeur" /> <Badge type="une-source" /></section>
-		<section class="creux carte"><h3>Zone en creux</h3><p class="chiffres">12 V – 7 D · 63 %</p></section>
-	</div>
+	<VueAnnee annee={annees()[0]} />
 </Base>

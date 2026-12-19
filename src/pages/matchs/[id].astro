@@ -1,0 +1,128 @@
+---
+import Base from '../../layouts/Base.astro';
+import Badge from '../../components/Badge.astro';
+import { JEUX } from '../../lib/jeux.ts';
+import type { Participation } from '../../lib/schema.ts';
+import { dateHeure, donnees, equipe, evenement, joueur, matchMajeur, nomEquipe } from '../../lib/site.ts';
+import { resultat } from '../../lib/stats.ts';
+
+export function getStaticPaths() {
+	return donnees().matchs.map((m) => ({ params: { id: m.id }, props: { m } }));
+}
+const { m } = Astro.props;
+const e = equipe(m.equipe);
+const evt = evenement(m.evenement);
+const fiche = JEUX[m.jeu];
+const r = resultat(m);
+const aDesStats = m.games.some((g) => g.gm?.length || g.adv?.length);
+const etat = m.etat === 'annule' ? 'annule' : m.etat.startsWith('forfait') ? 'forfait' : m.etat === 'a-venir' ? 'a-venir' : m.etat === 'en-cours' ? 'en-cours' : null;
+const fmt = (v: number | undefined, d: number) => (typeof v === 'number' ? v.toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d }) : '—');
+const lignes = (ps: Participation[] | undefined) => ps ?? [];
+---
+<Base titre={`Gentle Mates – ${m.adversaire.nom}`} rubrique="jeux">
+	<p class="sur-titre"><a href={`/jeux/${e.id}/${new Date(m.date).getUTCFullYear()}/`}>{nomEquipe(e)}</a> · {evt.nom}{m.phase ? ` · ${m.phase}` : ''}</p>
+	<h1>Gentle Mates – {m.adversaire.nom}</h1>
+	<p class="discret chiffres">{dateHeure(m.date)} · BO{m.bestOf}</p>
+
+	<div class="tableau-score relief carte">
+		<span class="equipe-nom">Gentle Mates</span>
+		<span class="score chiffres">{m.score ? `${m.score[0]} – ${m.score[1]}` : '–'}</span>
+		<span class="equipe-nom adv">{m.adversaire.nom}</span>
+	</div>
+	<p class="badges">
+		{r && <Badge type={r} />}
+		{etat && <Badge type={etat} />}
+		{matchMajeur(m) && <Badge type="majeur" />}
+		{m.etat !== 'a-venir' && <Badge type={m.verification} />}
+	</p>
+
+	{m.games.length > 0 && (
+		<section>
+			<h2>Games</h2>
+			{m.games.map((g) => (
+				<article class="game relief carte">
+					<header class="game-tete">
+						<h3>Game {g.numero}{g.map ? ` · ${g.map}` : ''}</h3>
+						<span class="chiffres">{g.score ? `${g.score[0]} – ${g.score[1]}` : ''}</span>
+						{g.gagnant && <Badge type={g.gagnant === 'gm' ? 'V' : 'D'} />}
+					</header>
+					{[{ titre: 'Gentle Mates', ps: lignes(g.gm) }, { titre: m.adversaire.nom, ps: lignes(g.adv) }].filter((t) => t.ps.length).map((t) => (
+						<div class="defile">
+							<table class="tableau">
+								<caption class="visuellement-cache">{t.titre}, game {g.numero}</caption>
+								<thead>
+									<tr>
+										<th scope="col">{t.titre}</th>
+										{fiche.persoLabel && <th scope="col">{fiche.persoLabel}</th>}
+										{fiche.stats.map((s) => <th scope="col">{s.label}</th>)}
+									</tr>
+								</thead>
+								<tbody>
+									{t.ps.map((p) => {
+										const j = joueur(p.joueur);
+										return (
+											<tr>
+												<td>{j.lien ? <a href={j.lien}>{j.pseudo}</a> : j.pseudo}</td>
+												{fiche.persoLabel && <td>{p.perso ?? '—'}</td>}
+												{fiche.stats.map((s) => <td>{fmt(p.stats[s.cle], s.decimales)}</td>)}
+											</tr>
+										);
+									})}
+								</tbody>
+							</table>
+						</div>
+					))}
+				</article>
+			))}
+		</section>
+	)}
+	{!aDesStats && m.etat !== 'a-venir' && m.etat !== 'annule' && <p class="creux carte">Stats détaillées bientôt disponibles pour ce match (joueurs, {fiche.persoLabel ? `${fiche.persoLabel.toLowerCase()}s, ` : ''}stats individuelles).</p>}
+
+	<h2>Sources</h2>
+	<ul>
+		{m.sources.map((s) => (
+			<li><a href={s.url} rel="noopener noreferrer nofollow" target="_blank">{s.nom}</a> <span class="discret">(lu le {s.lu.split('-').reverse().join('/')})</span></li>
+		))}
+	</ul>
+</Base>
+<style>
+	.tableau-score {
+		display: grid;
+		grid-template-columns: 1fr auto 1fr;
+		align-items: center;
+		gap: 1rem;
+		margin: 1.25rem 0 0.75rem;
+		text-align: center;
+	}
+	.equipe-nom {
+		font: 600 1rem/1.2 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		overflow-wrap: anywhere;
+	}
+	.score {
+		font: 600 2.6rem/1 'Barlow Condensed', sans-serif;
+	}
+	.badges {
+		display: flex;
+		gap: 0.4rem;
+		flex-wrap: wrap;
+	}
+	.game {
+		margin-bottom: 1.25rem;
+	}
+	.game-tete {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		flex-wrap: wrap;
+		margin-bottom: 0.5rem;
+	}
+	.game-tete h3 {
+		flex: 1;
+	}
+	.tableau + .tableau,
+	.defile + .defile {
+		margin-top: 0.75rem;
+	}
+</style>

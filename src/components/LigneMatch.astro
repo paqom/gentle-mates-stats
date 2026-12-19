@@ -1,0 +1,67 @@
+---
+// Une ligne de match cliquable : date, adversaire, score, résultat, badges.
+import Badge from './Badge.astro';
+import type { Match } from '../lib/schema.ts';
+import { dateCourte, dateHeure, evenement, matchMajeur } from '../lib/site.ts';
+import { resultat } from '../lib/stats.ts';
+
+interface Props {
+	m: Match;
+}
+const { m } = Astro.props;
+const r = resultat(m);
+const evt = evenement(m.evenement);
+const etat = m.etat === 'annule' ? 'annule' : m.etat.startsWith('forfait') ? 'forfait' : m.etat === 'a-venir' ? 'a-venir' : m.etat === 'en-cours' ? 'en-cours' : null;
+---
+<li>
+	<a class="ligne-match relief" href={`/matchs/${m.id}/`}>
+		<span class="lm-date discret chiffres">{m.etat === 'a-venir' ? dateHeure(m.date) : dateCourte(m.date)}</span>
+		<span class="lm-adv">
+			<strong>{m.adversaire.nom}</strong>
+			<span class="lm-evt discret">{evt.nom}{m.phase ? ` · ${m.phase}` : ''}</span>
+		</span>
+		<span class="lm-score chiffres">{m.score ? `${m.score[0]} – ${m.score[1]}` : `BO${m.bestOf}`}</span>
+		<span class="lm-badges">
+			{r && <Badge type={r} />}
+			{etat && <Badge type={etat} />}
+			{matchMajeur(m) && <Badge type="majeur" />}
+			{m.verification !== 'verifie' && m.etat !== 'a-venir' && <Badge type={m.verification} />}
+		</span>
+	</a>
+</li>
+<style>
+	.ligne-match {
+		display: grid;
+		grid-template-columns: 1fr auto;
+		grid-template-areas: 'date score' 'adv score' 'badges badges';
+		gap: 0.15rem 0.75rem;
+		padding: 0.75rem 1rem;
+		text-decoration: none;
+		margin-bottom: 0.9rem;
+	}
+	.lm-date {
+		grid-area: date;
+		font-size: 0.8rem;
+	}
+	.lm-adv {
+		grid-area: adv;
+		display: flex;
+		flex-direction: column;
+		min-width: 0;
+	}
+	.lm-evt {
+		font-size: 0.85rem;
+	}
+	.lm-score {
+		grid-area: score;
+		align-self: center;
+		font: 600 1.4rem/1 'Barlow Condensed', sans-serif;
+	}
+	.lm-badges {
+		grid-area: badges;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.35rem;
+		margin-top: 0.35rem;
+	}
+</style>

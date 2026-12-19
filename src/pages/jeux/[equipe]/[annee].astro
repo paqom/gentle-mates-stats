@@ -1,0 +1,110 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Courbe from '../../../components/Courbe.astro';
+import LigneMatch from '../../../components/LigneMatch.astro';
+import { JEUX } from '../../../lib/jeux.ts';
+import { donnees, equipe, joueur, matchsEquipe, nomEquipe, pourcent } from '../../../lib/site.ts';
+import { annee as anneeDe, bilan, meilleureSerie, parMap, parPerso, serieEnCours } from '../../../lib/stats.ts';
+
+export function getStaticPaths() {
+	return donnees().equipes.flatMap((e) => [...new Set(matchsEquipe(e.id).map(anneeDe))].map((a) => ({ params: { equipe: e.id, annee: String(a) } })));
+}
+const e = equipe(Astro.params.equipe!);
+const annee = Number(Astro.params.annee);
+const fiche = JEUX[e.jeu];
+const ms = matchsEquipe(e.id, annee);
+const b = bilan(ms);
+const serie = serieEnCours(ms);
+const record = meilleureSerie(ms);
+const maps = fiche.aDesMaps ? parMap(ms) : [];
+const persos = parPerso(ms);
+const autresAnnees = [...new Set(matchsEquipe(e.id).map(anneeDe))].sort((a, b) => b - a);
+---
+<Base titre={`${nomEquipe(e)} ${annee}`} rubrique="jeux">
+	<div class="entete">
+		<div><p class="sur-titre">Saison {annee}</p><h1>{nomEquipe(e)}</h1></div>
+	</div>
+	<nav class="onglets" aria-label="Choisir la saison">
+		{autresAnnees.map((a) => <a class="bouton relief" href={`/jeux/${e.id}/${a}/`} aria-current={a === annee ? 'page' : undefined}>{a}</a>)}
+	</nav>
+
+	<div class="chiffres-cles">
+		<div class="creux carte"><p class="sur-titre">Bilan</p><p class="gros chiffres">{b.v} V – {b.d} D</p></div>
+		<div class="creux carte"><p class="sur-titre">Victoires</p><p class="gros chiffres">{pourcent(b.pct)}</p></div>
+		<div class="creux carte"><p class="sur-titre">Série en cours</p><p class="gros chiffres">{serie ? `${serie.longueur} ${serie.type}` : '—'}</p></div>
+		<div class="creux carte"><p class="sur-titre">Meilleure série</p><p class="gros chiffres">{record ? `${record.longueur} V` : '—'}</p></div>
+	</div>
+
+	<h2>Évolution de la saison</h2>
+	<Courbe matchs={ms} />
+
+	<nav class="onglets" aria-label="Sections">
+		<a class="bouton relief" href="#matchs">Matchs</a>
+		{maps.length > 0 && <a class="bouton relief" href="#maps">Maps</a>}
+		{persos.length > 0 && <a class="bouton relief" href="#persos">{fiche.persoLabel ?? 'Personnage'}s</a>}
+	</nav>
+
+	<h2 id="matchs">Matchs</h2>
+	<ul class="liste">{[...ms].reverse().map((m) => <LigneMatch m={m} />)}</ul>
+
+	{maps.length > 0 && (
+		<section>
+			<h2 id="maps">Maps</h2>
+			<div class="relief carte defile">
+				<table class="tableau">
+					<thead><tr><th>Map</th><th>Joués</th><th>V</th><th>D</th><th>% victoires</th></tr></thead>
+					<tbody>{maps.map((x) => <tr><td>{x.map}</td><td>{x.v + x.d}</td><td>{x.v}</td><td>{x.d}</td><td><span class="barre-pct"><span class="barre-fond"><span class:list={['barre', `l${Math.round(x.pct * 20) * 5}`]} /></span>{pourcent(x.pct)}</span></td></tr>)}</tbody>
+				</table>
+			</div>
+		</section>
+	)}
+
+	{persos.length > 0 && (
+		<section>
+			<h2 id="persos">{fiche.persoLabel ?? 'Personnage'}s joués</h2>
+			<div class="relief carte defile">
+				<table class="tableau">
+					<thead><tr><th>Joueur</th><th>{fiche.persoLabel ?? 'Personnage'}</th><th>Games</th><th>% victoires</th></tr></thead>
+					<tbody>{persos.map((p) => { const j = joueur(p.joueur); return <tr><td>{j.lien ? <a href={j.lien}>{j.pseudo}</a> : j.pseudo}</td><td>{p.perso}</td><td>{p.games}</td><td>{pourcent(p.pct)}</td></tr>; })}</tbody>
+				</table>
+			</div>
+		</section>
+	)}
+</Base>
+<style>
+	.chiffres-cles {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+		gap: 1rem;
+	}
+	.chiffres-cles p {
+		margin: 0;
+	}
+	.gros {
+		font: 600 1.6rem/1.2 'Barlow Condensed', sans-serif;
+	}
+	.liste {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+	.barre-pct {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+	}
+	.barre-fond {
+		display: inline-block;
+		width: 4rem;
+		height: 0.5rem;
+		border-radius: 4px;
+		background: var(--trait);
+		overflow: hidden;
+	}
+	.barre {
+		display: block;
+		height: 100%;
+		border-radius: 4px;
+		background: var(--texte);
+	}
+</style>
