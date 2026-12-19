@@ -5,7 +5,8 @@
     "nom": "Esports World Cup 2024",
     "debut": "2024-08-15",
     "fin": "2024-08-18",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s8243",
@@ -13,7 +14,8 @@
     "nom": "Call of Duty League Stage 1 Major Qualifiers 2025",
     "debut": "2024-12-06",
     "fin": "2025-01-27",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s8817",
@@ -21,7 +23,8 @@
     "nom": "Call of Duty League Stage 1 Minor season 6 2025",
     "debut": "2025-01-10",
     "fin": "2025-01-13",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s8975",
@@ -29,7 +32,8 @@
     "nom": "Call of Duty League Stage 1 Major 2025",
     "debut": "2025-01-30",
     "fin": "2025-02-02",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s8976",
@@ -37,7 +41,8 @@
     "nom": "Call of Duty League Stage 2 Major Qualifiers 2025",
     "debut": "2025-02-14",
     "fin": "2025-03-17",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s9084",
@@ -45,7 +50,8 @@
     "nom": "Call of Duty League Stage 2 Minor season 6 2025",
     "debut": "2025-02-28",
     "fin": "2025-03-03",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s9148",
@@ -53,7 +59,8 @@
     "nom": "Call of Duty League Stage 2 Major 2025",
     "debut": "2025-03-20",
     "fin": "2025-03-22",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s9169",
@@ -61,7 +68,8 @@
     "nom": "Call of Duty League Stage 3 Major Qualifiers 2025",
     "debut": "2025-04-04",
     "fin": "2025-04-20",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s9274",
@@ -69,7 +77,8 @@
     "nom": "Call of Duty League Stage 3 Major 2025",
     "debut": "2025-04-23",
     "fin": "2025-04-28",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s9201",
@@ -77,7 +86,8 @@
     "nom": "Call of Duty League Stage 4 Major Qualifiers 2025",
     "debut": "2025-05-02",
     "fin": "2025-05-18",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s9344",
@@ -85,7 +95,8 @@
     "nom": "Call of Duty League Stage 4 Major 2025",
     "debut": "2025-05-22",
     "fin": "2025-05-26",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s9498",
@@ -93,7 +104,8 @@
     "nom": "Esports World Cup 2025",
     "debut": "2025-07-24",
     "fin": "2025-07-27",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s9906",
@@ -101,7 +113,8 @@
     "nom": "Call of Duty League Stage 1 Major Qualifiers 2026",
     "debut": "2025-12-05",
     "fin": "2026-01-26",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10163",
@@ -109,7 +122,8 @@
     "nom": "Call of Duty League Stage 1 Major 2026",
     "debut": "2026-01-29",
     "fin": "2026-02-02",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10197",
@@ -117,7 +131,8 @@
     "nom": "Call of Duty League Stage 2 Major Qualifiers 2026",
     "debut": "2026-02-13",
     "fin": "2026-03-23",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10411",
@@ -125,7 +140,8 @@
     "nom": "Call of Duty League Major 2 2026",
     "debut": "2026-03-27",
     "fin": "2026-03-29",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10473",
@@ -133,7 +149,8 @@
     "nom": "Call of Duty League Stage 3 Major Qualifiers 2026",
     "debut": "2026-04-17",
     "fin": "2026-05-10",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10540",
@@ -141,7 +158,8 @@
     "nom": "Call of Duty League Stage 3 Minor 2026",
     "debut": "2026-04-24",
     "fin": "2026-04-27",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10606",
@@ -149,7 +167,8 @@
     "nom": "Call of Duty League Major 3 2026",
     "debut": "2026-05-15",
     "fin": "2026-05-17",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10618",
@@ -157,7 +176,8 @@
     "nom": "Call of Duty League Stage 4 Major Qualifiers 2026",
     "debut": "2026-05-28",
     "fin": "2026-06-21",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10659",
@@ -165,7 +185,8 @@
     "nom": "Call of Duty League Stage 4 Minor 2026",
     "debut": "2026-06-05",
     "fin": "2026-06-07",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10734",
@@ -173,7 +194,8 @@
     "nom": "Call of Duty League Stage 4 Major 2026",
     "debut": "2026-06-26",
     "fin": "2026-06-28",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s9881",
@@ -181,7 +203,8 @@
     "nom": "Call of Duty League Championship 2026",
     "debut": "2026-07-16",
     "fin": "2026-07-20",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10834",
@@ -189,7 +212,8 @@
     "nom": "Esports World Cup 2026",
     "debut": "2026-08-04",
     "fin": "2026-08-09",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s11150",
@@ -197,7 +221,8 @@
     "nom": "Monster Launch Invitational 2027",
     "debut": "2026-11-05",
     "fin": "2026-11-09",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s11239",
@@ -205,7 +230,8 @@
     "nom": "Call of Duty League Kickoff Classic 2027",
     "debut": "2026-12-03",
     "fin": "2026-12-14",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s11248",
@@ -213,6 +239,7 @@
     "nom": "Call of Duty League Major 1 Qualifiers 2027",
     "debut": "2026-12-15",
     "fin": "2027-02-07",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   }
 ]

@@ -12,6 +12,7 @@ const API = 'https://api.pandascore.co';
 const Equipe_ = z.object({ id: z.number().int(), name: z.string() });
 const Brut = z.object({
 	id: z.number().int().positive(),
+	name: z.string().nullable(),
 	status: z.string(),
 	match_type: z.string(),
 	number_of_games: z.number().int().min(1).max(9),
@@ -30,6 +31,7 @@ const Brut = z.object({
 		}),
 	),
 	league: z.object({ name: z.string() }),
+	tournament: z.object({ tier: z.string().nullable() }).nullable(),
 	serie: z.object({ id: z.number().int(), full_name: z.string(), begin_at: z.string().nullable(), end_at: z.string().nullable() }),
 });
 type Brut = z.infer<typeof Brut>;
@@ -70,8 +72,12 @@ export function convertir(brut: unknown, equipe: Equipe, lu: string): { match: M
 		: [];
 
 	const nomSerie = m.serie.full_name.toLowerCase().includes(m.league.name.toLowerCase()) ? m.serie.full_name : `${m.league.name} ${m.serie.full_name}`;
-	const evenement = { id: `ps-s${m.serie.id}`, jeu: equipe.jeu, nom: nomSerie, debut: jour(m.serie.begin_at) ?? jour(date)!, fin: jour(m.serie.end_at), niveau: 'autre' as const };
+	const tier = m.tournament?.tier && /^[sabcd]$/.test(m.tournament.tier) ? m.tournament.tier : undefined;
+	const evenement = { id: `ps-s${m.serie.id}`, jeu: equipe.jeu, nom: nomSerie, debut: jour(m.serie.begin_at) ?? jour(date)!, fin: jour(m.serie.end_at), niveau: 'autre' as const, tier };
 	if (!evenement.fin) delete (evenement as Partial<Evenement>).fin;
+	if (!evenement.tier) delete (evenement as Partial<Evenement>).tier;
+	// « Grand final: M8 vs TL » → « Grand final » ; « M8 vs TL » → pas de phase.
+	const phase = m.name?.includes(':') ? m.name.split(':')[0].trim().slice(0, 80) : undefined;
 
 	const match = {
 		id: `ps-${m.id}`,
@@ -79,6 +85,7 @@ export function convertir(brut: unknown, equipe: Equipe, lu: string): { match: M
 		equipe: equipe.id,
 		date: new Date(date).toISOString().replace('.000Z', 'Z'),
 		evenement: evenement.id,
+		...(phase ? { phase } : {}),
 		adversaire: { nom: adv.name, idSource: String(adv.id) },
 		bestOf,
 		etat,

@@ -41,6 +41,7 @@ test('5 joueurs de chaque côté, champions et stats calculées', () => {
 	assert.equal(g2.adv!.length, 5);
 	const comp = g2.gm!.find((p) => p.joueur === 'comp')!; // pseudo Leaguepedia relié à l'id du site
 	assert.equal(comp.perso, 'Jinx');
+	assert.equal(comp.role, 'Bot'); // pour comparer au joueur adverse du même poste
 	assert.equal(comp.stats.kills, 11);
 	assert.equal(comp.stats.morts, 2);
 	assert.equal(comp.stats.kda, 9); // (11 + 7) / 2

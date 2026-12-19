@@ -1,19 +1,211 @@
 ---
-// Barre d'onglets principale. « actif » = la rubrique de la page.
+// Barre d'onglets à gauche : étroite (icônes) sur téléphone, avec les noms sur grand écran.
+// « actif » = l'identifiant de la rubrique ou de l'équipe de la page.
+import { equipesMenu } from '../lib/site.ts';
+
 interface Props {
-	actif: 'accueil' | 'jeux' | 'joueurs' | 'comparer' | 'plus';
+	actif: string;
 }
 const { actif } = Astro.props;
-const liens = [
-	{ id: 'accueil', href: '/', label: 'Accueil' },
-	{ id: 'jeux', href: '/jeux/', label: 'Jeux' },
-	{ id: 'joueurs', href: '/joueurs/', label: 'Joueurs' },
-	{ id: 'comparer', href: '/comparer/', label: 'Comparer' },
-	{ id: 'plus', href: '/plus/', label: 'Plus' },
-] as const;
+const equipes = equipesMenu();
+const actives = equipes.filter((e) => !e.archive);
+const archives = equipes.filter((e) => e.archive);
+const outils = [
+	{ id: 'joueurs', href: '/joueurs/', label: 'Joueurs', court: 'Joueurs', icone: 'joueur' },
+	{ id: 'comparer', href: '/comparer/', label: 'Comparer', court: 'Comparer', icone: 'comparer' },
+	{ id: 'calendrier', href: '/plus/calendrier/', label: 'Calendrier', court: 'Agenda', icone: 'calendrier' },
+	{ id: 'adversaires', href: '/plus/adversaires/', label: 'Adversaires', court: 'Rivaux', icone: 'rivaux' },
+	{ id: 'records', href: '/plus/records/', label: 'Records', court: 'Records', icone: 'trophee' },
+	{ id: 'plus', href: '/plus/', label: 'Plus', court: 'Plus', icone: 'plus' },
+];
+const ICONES: Record<string, string> = {
+	accueil: 'M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z',
+	joueur: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 3.6-7 8-7s8 3 8 7',
+	comparer: 'M6 20V10M12 20V4M18 20v-7',
+	calendrier: 'M4 6h16v14H4zM4 10h16M9 3v5M15 3v5',
+	rivaux: 'M5 19 19 5M14 5h5v5M5 5l5 5M14 14l5 5M5 14v5h5',
+	trophee: 'M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8',
+	plus: 'M5 12h.01M12 12h.01M19 12h.01',
+};
 ---
-<nav class="nav" aria-label="Navigation principale">
-	{liens.map((l) => (
-		<a class="bouton relief" href={l.href} aria-current={l.id === actif ? 'page' : undefined}>{l.label}</a>
+<nav class="nav verre" aria-label="Navigation principale">
+	<a class="nav-logo" href="/" aria-label="Accueil Gentle Mates Stats">
+		<span class="logo-gm">GM</span><span class="logo-stats">Stats</span>
+	</a>
+	<a class="nav-lien" href="/" aria-current={actif === 'accueil' ? 'page' : undefined}>
+		<svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d={ICONES.accueil} /></svg>
+		<span class="nav-txt">Vue d'ensemble</span><span class="nav-court" aria-hidden="true">Accueil</span>
+	</a>
+
+	<p class="nav-section">Équipes</p>
+	{actives.map((e) => (
+		<a class:list={['nav-lien', `eq-${e.id}`]} href={e.href} aria-current={actif === e.id ? 'page' : undefined}>
+			<span class="nav-eq" aria-hidden="true">{e.abrege}</span>
+			<span class="nav-txt">{e.nom}</span>
+		</a>
+	))}
+	{archives.length > 0 && <p class="nav-section">Archives</p>}
+	{archives.map((e) => (
+		<a class:list={['nav-lien', 'nav-archive', `eq-${e.id}`]} href={e.href} aria-current={actif === e.id ? 'page' : undefined}>
+			<span class="nav-eq" aria-hidden="true">{e.abrege}</span>
+			<span class="nav-txt">{e.nom}</span>
+		</a>
+	))}
+
+	<p class="nav-section">Analyse</p>
+	{outils.map((o) => (
+		<a class="nav-lien" href={o.href} aria-current={actif === o.id ? 'page' : undefined}>
+			<svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d={ICONES[o.icone]} /></svg>
+			<span class="nav-txt">{o.label}</span><span class="nav-court" aria-hidden="true">{o.court}</span>
+		</a>
 	))}
 </nav>
+<style>
+	.nav {
+		position: fixed;
+		z-index: 10;
+		top: 0;
+		bottom: 0;
+		left: 0;
+		width: var(--largeur-nav);
+		display: flex;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 0.2rem;
+		padding: calc(0.75rem + env(safe-area-inset-top)) 0.4rem calc(0.75rem + env(safe-area-inset-bottom)) calc(0.4rem + env(safe-area-inset-left));
+		overflow-y: auto;
+		border-radius: 0 1.6rem 1.6rem 0;
+		border-left: 0;
+	}
+	.nav-logo {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		text-decoration: none;
+		margin-bottom: 0.6rem;
+		line-height: 0.85;
+	}
+	.logo-gm {
+		font: italic 800 1.7rem/0.9 'Barlow Condensed', sans-serif;
+		color: var(--accent);
+	}
+	.logo-stats {
+		font: 800 0.8rem/1 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
+		letter-spacing: 0.2em;
+	}
+	.nav-section {
+		display: none;
+		margin: 1rem 0 0.3rem 0.8rem;
+		font-size: 0.68rem;
+		font-weight: 600;
+		letter-spacing: 0.18em;
+		text-transform: uppercase;
+		color: var(--texte-2);
+	}
+	.nav-lien {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 0.2rem;
+		padding: 0.5rem 0.1rem;
+		border-radius: 0.9rem;
+		text-decoration: none;
+		color: var(--texte-2);
+		min-height: 3.2rem;
+		justify-content: center;
+	}
+	.nav-lien:hover {
+		color: var(--texte);
+		background: #ffffff0d;
+	}
+	.nav-lien[aria-current='page'] {
+		color: var(--texte);
+		background: #ffffff1a;
+	}
+	.nav-lien[aria-current='page']::before {
+		content: '';
+		position: absolute;
+		left: -0.4rem;
+		top: 22%;
+		bottom: 22%;
+		width: 4px;
+		border-radius: 0 4px 4px 0;
+		background: var(--eq, var(--accent));
+	}
+	.nav-ico {
+		width: 1.5rem;
+		height: 1.5rem;
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 2;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+	.nav-eq {
+		display: grid;
+		place-items: center;
+		min-width: 2.6rem;
+		height: 1.9rem;
+		padding: 0 0.3rem;
+		border-radius: 0.6rem;
+		border: 2px solid var(--eq);
+		color: var(--eq);
+		font: italic 800 0.9rem/1 'Barlow Condensed', sans-serif;
+		text-transform: uppercase;
+	}
+	.nav-lien[aria-current='page'] .nav-eq {
+		background: var(--eq);
+		color: var(--fond);
+	}
+	.nav-archive .nav-eq {
+		border-style: dashed;
+	}
+	.nav-txt {
+		display: none;
+	}
+	.nav-court {
+		font-size: 0.6rem;
+		font-weight: 600;
+		letter-spacing: 0.02em;
+	}
+	@media (min-width: 900px) {
+		.nav {
+			padding: 1.5rem 0.9rem;
+		}
+		.nav-logo {
+			flex-direction: row;
+			align-items: baseline;
+			gap: 0.4rem;
+			padding: 0 0.6rem;
+			margin-bottom: 1rem;
+		}
+		.logo-gm {
+			font-size: 2.2rem;
+		}
+		.logo-stats {
+			font-size: 1.1rem;
+		}
+		.nav-section {
+			display: block;
+		}
+		.nav-lien {
+			flex-direction: row;
+			justify-content: flex-start;
+			gap: 0.75rem;
+			padding: 0.45rem 0.7rem;
+			min-height: 2.75rem;
+			font-weight: 600;
+		}
+		.nav-lien[aria-current='page']::before {
+			left: -0.9rem;
+		}
+		.nav-txt {
+			display: inline;
+		}
+		.nav-court {
+			display: none;
+		}
+	}
+</style>

@@ -13,7 +13,8 @@
 		"astro": "astro",
 		"test": "GM_DATA=tests/fixtures/donnees-exemple astro build --outDir dist-test --silent && node --test --test-reporter=dot \"tests/**/*.test.ts\"",
 		"robot": "node robot/main.ts",
-		"icones": "node scripts/icones.mjs"
+		"icones": "node scripts/icones.mjs",
+		"effectifs": "node robot/effectifs-main.ts"
 	},
 	"dependencies": {
 		"@fontsource/barlow": "^5.3.1",

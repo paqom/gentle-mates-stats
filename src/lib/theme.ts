@@ -1,69 +1,39 @@
-// Couleurs du site (source unique). Inspirées de gentlemates.com (relevé du
-// 19/12/2026 : noir, blanc cassé, ardoise, accent rose-violet), les couleurs
-// de données sont validées pour le daltonisme (skill dataviz).
-export type Theme = {
-	fond: string; // fond neumorphique (les surfaces ont la même couleur, le relief vient des ombres)
-	ombreClaire: string;
-	ombreSombre: string;
-	texte: string;
-	texte2: string;
-	trait: string; // grilles, séparateurs (discrets)
-	accent: string; // boutons actifs
-	surTexteAccent: string;
-	victoire: string;
-	defaite: string;
-	serieA: string;
-	serieB: string;
-	majeurVoile: string; // bande « majeur » sur les graphiques
-	majeurTexte: string;
-};
+// Couleurs du site (source unique). Inspirées de l'appli Gentle Mates :
+// noir profond, halos magenta, verre dépoli, une couleur par jeu.
+// Toutes passent le contraste AA sur le fond (tests/theme.test.ts).
+export const THEME = {
+	fond: '#0a0a0d',
+	verreOpaque: '#1c1b22', // teinte moyenne d'une carte en verre sur le fond (pour les tests de contraste)
+	texte: '#ffffff',
+	texte2: '#c4c5d0',
+	trait: '#ffffff1f',
+	accent: '#ff3d9a', // magenta Gentle Mates
+	surAccent: '#0a0a0d',
+	victoire: '#34d39b',
+	defaite: '#ff6268',
+	majeur: '#ffcf4a', // or : événements majeurs
+	alerteOrange: '#ffa64d',
+	serieA: '#ff3d9a',
+	serieB: '#5fb8ff',
+	majeurVoile: '#ffcf4a',
+	majeurTexte: '#ffcf4a',
+} as const;
 
-export const THEMES: Record<'clair' | 'sombre', Theme> = {
-	clair: {
-		fond: '#e8ebea',
-		ombreClaire: '#ffffff',
-		ombreSombre: '#c3c8c7',
-		texte: '#0b0b0c',
-		texte2: '#4f5562',
-		trait: '#c9ced3',
-		accent: '#0b0b0c',
-		surTexteAccent: '#f1f3f2',
-		victoire: '#00876f',
-		defaite: '#cf3a3f',
-		serieA: '#a23db5',
-		serieB: '#c4620f',
-		majeurVoile: '#ec81f2',
-		majeurTexte: '#8a2c9c',
-	},
-	sombre: {
-		fond: '#1a1c20',
-		ombreClaire: '#262930',
-		ombreSombre: '#0e0f12',
-		texte: '#f1f3f2',
-		texte2: '#a9afba',
-		trait: '#34383f',
-		accent: '#f1f3f2',
-		surTexteAccent: '#0b0b0c',
-		victoire: '#1aa78a',
-		defaite: '#e5585d',
-		serieA: '#b763cc',
-		serieB: '#e07a2e',
-		majeurVoile: '#ec81f2',
-		majeurTexte: '#efb8fa',
-	},
+// Une couleur par équipe (reprend l'esprit des couleurs de jeu de l'appli officielle).
+export const COULEUR_EQUIPE: Record<string, string> = {
+	'gm-val': '#ff5a74',
+	'gm-val-gc': '#ff8ccf',
+	'gm-rl': '#5fb8ff',
+	'gm-cod': '#b893ff',
+	'gm-cod-la': '#9fa3ff',
+	'gm-cod-ewc': '#d0a8ff',
+	'gm-lol': '#3ed6c8',
 };
+export const couleurEquipe = (id: string): string => COULEUR_EQUIPE[id] ?? THEME.accent;
 
 const nomVar = (k: string) => '--' + k.replace(/[A-Z0-9]/g, (c) => '-' + c.toLowerCase());
-const bloc = (t: Theme) =>
-	Object.entries(t)
-		.map(([k, v]) => `\t${nomVar(k)}: ${v};`)
-		.join('\n');
 
 export function cssVariables(): string {
-	return [
-		`:root {\n\tcolor-scheme: light;\n${bloc(THEMES.clair)}\n}`,
-		`@media (prefers-color-scheme: dark) {\n\t:root:where(:not([data-theme='clair'])) {\n\tcolor-scheme: dark;\n${bloc(THEMES.sombre)}\n\t}\n}`,
-		`:root[data-theme='sombre'] {\n\tcolor-scheme: dark;\n${bloc(THEMES.sombre)}\n}`,
-		'',
-	].join('\n');
+	const lignes = [...Object.entries(THEME).map(([k, v]) => `\t${nomVar(k)}: ${v};`), ...Object.entries(COULEUR_EQUIPE).map(([k, v]) => `\t--eq-${k}: ${v};`)];
+	return `:root {\n\tcolor-scheme: dark;\n${lignes.join('\n')}\n}\n`;
 }

@@ -1,22 +1,25 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { THEMES, cssVariables } from '../src/lib/theme.ts';
+import { COULEUR_EQUIPE, THEME, cssVariables } from '../src/lib/theme.ts';
 import { ratioContraste as r } from '../src/lib/contraste.ts';
 
-for (const [nom, t] of Object.entries(THEMES)) {
-	test(`thème ${nom} : contrastes suffisants`, () => {
-		assert.ok(r(t.texte, t.fond) >= 7, `texte ${r(t.texte, t.fond)}`);
-		assert.ok(r(t.texte2, t.fond) >= 4.5, `texte-2 ${r(t.texte2, t.fond)}`);
-		assert.ok(r(t.majeurTexte, t.fond) >= 4.5, `majeur-texte ${r(t.majeurTexte, t.fond)}`);
-		for (const k of ['victoire', 'defaite', 'serieA', 'serieB'] as const) assert.ok(r(t[k], t.fond) >= 3, `${k} ${r(t[k], t.fond)}`);
-		assert.ok(r(t.surTexteAccent, t.accent) >= 4.5, 'texte sur bouton');
-	});
-}
+test('thème sombre Gentle Mates : contrastes forts sur le fond et sur le verre', () => {
+	for (const fond of [THEME.fond, THEME.verreOpaque]) {
+		assert.ok(r(THEME.texte, fond) >= 12, `texte ${r(THEME.texte, fond)}`);
+		assert.ok(r(THEME.texte2, fond) >= 7, `texte-2 ${r(THEME.texte2, fond)}`);
+		for (const k of ['victoire', 'defaite', 'majeur', 'accent', 'serieA', 'serieB', 'alerteOrange'] as const) assert.ok(r(THEME[k], fond) >= 4.5, `${k} ${r(THEME[k], fond)}`);
+	}
+	assert.ok(r(THEME.surAccent, THEME.accent) >= 4.5, 'texte sur bouton magenta');
+});
 
-test('variables CSS générées pour les deux thèmes', () => {
+test('chaque équipe a une couleur lisible sur le fond', () => {
+	for (const [id, c] of Object.entries(COULEUR_EQUIPE)) assert.ok(r(c, THEME.fond) >= 4.5, `${id} ${r(c, THEME.fond)}`);
+});
+
+test('variables CSS : un seul thème sombre, couleurs des équipes incluses', () => {
 	const css = cssVariables();
-	assert.match(css, /:root\s*\{[^}]*--fond:\s*#e8ebea/i);
-	assert.match(css, /prefers-color-scheme:\s*dark/);
-	assert.match(css, /\[data-theme='sombre'\]/);
+	assert.match(css, /color-scheme:\s*dark/);
 	assert.match(css, /--victoire:/);
+	assert.match(css, /--eq-gm-val:/);
+	assert.doesNotMatch(css, /prefers-color-scheme/);
 });

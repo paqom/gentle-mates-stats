@@ -5,7 +5,8 @@
     "nom": "LFL Spring 2024",
     "debut": "2024-01-17",
     "fin": "2024-04-05",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "c"
   },
   {
     "id": "ps-s7420",
@@ -13,7 +14,8 @@
     "nom": "EMEA Masters Spring 2024",
     "debut": "2024-04-15",
     "fin": "2024-04-28",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "c"
   },
   {
     "id": "ps-s7532",
@@ -21,7 +23,8 @@
     "nom": "LFL Summer 2024",
     "debut": "2024-05-22",
     "fin": "2024-08-03",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "c"
   },
   {
     "id": "ps-s7952",
@@ -29,7 +32,8 @@
     "nom": "Coupe de France 2024",
     "debut": "2024-09-16",
     "fin": "2024-10-23",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "d"
   },
   {
     "id": "ps-s8788",
@@ -37,7 +41,8 @@
     "nom": "Red Bull League of Its Own 2024",
     "debut": "2024-12-15",
     "fin": "2024-12-15",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "c"
   },
   {
     "id": "ps-s8829",
@@ -45,7 +50,8 @@
     "nom": "LFL Kickoff 2025",
     "debut": "2025-01-22",
     "fin": "2025-02-27",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "c"
   },
   {
     "id": "ps-s9163",
@@ -53,7 +59,8 @@
     "nom": "LFL Spring 2025",
     "debut": "2025-04-09",
     "fin": "2025-05-29",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "c"
   },
   {
     "id": "ps-s9369",
@@ -61,7 +68,8 @@
     "nom": "EMEA Masters Spring 2025",
     "debut": "2025-06-03",
     "fin": "2025-06-21",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "c"
   },
   {
     "id": "ps-s9531",
@@ -69,7 +77,8 @@
     "nom": "LFL Summer 2025",
     "debut": "2025-07-23",
     "fin": "2025-09-12",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "c"
   },
   {
     "id": "ps-s9696",
@@ -77,6 +86,7 @@
     "nom": "EMEA Masters Summer 2025",
     "debut": "2025-09-23",
     "fin": "2025-11-02",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "c"
   }
 ]

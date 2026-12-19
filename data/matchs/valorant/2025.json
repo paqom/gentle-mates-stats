@@ -34,7 +34,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Upper bracket Round 1 match 4"
   },
   {
     "id": "ps-1089166",
@@ -76,7 +77,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Upper bracket quarterfinal 4"
   },
   {
     "id": "ps-1093179",
@@ -118,7 +120,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Lower bracket round 1 match 1"
   },
   {
     "id": "ps-1093187",
@@ -155,7 +158,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Lower bracket round 2 match 1"
   },
   {
     "id": "ps-1139927",
@@ -392,7 +396,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Upper bracket quarterfinal 3"
   },
   {
     "id": "ps-1180534",
@@ -429,7 +434,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Lower bracket round 1 match 2"
   },
   {
     "id": "ps-1180532",
@@ -471,7 +477,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Lower bracket quarterfinal 2"
   },
   {
     "id": "ps-1180530",
@@ -513,7 +520,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Lower bracket semifinal"
   },
   {
     "id": "ps-1201329",
@@ -555,7 +563,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Semifinal 2"
   },
   {
     "id": "ps-1201330",
@@ -602,7 +611,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Grand final"
   },
   {
     "id": "ps-1201788",
@@ -849,7 +859,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Semifinal 1"
   },
   {
     "id": "ps-1272456",
@@ -881,7 +892,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Round 1"
   },
   {
     "id": "ps-1272518",
@@ -913,7 +925,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Round 2"
   },
   {
     "id": "ps-1272548",
@@ -945,7 +958,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Round 3"
   },
   {
     "id": "ps-1272554",
@@ -982,7 +996,8 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Round 4"
   },
   {
     "id": "ps-1275811",
@@ -1024,6 +1039,7 @@
         "url": "https://pandascore.co/",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Round 1 match 8"
   }
 ]

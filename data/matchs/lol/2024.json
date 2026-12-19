@@ -24,6 +24,7 @@
           {
             "joueur": "bao",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 3,
@@ -37,6 +38,7 @@
           {
             "joueur": "eika",
             "perso": "Kog'Maw",
+            "role": "Mid",
             "stats": {
               "kills": 12,
               "morts": 1,
@@ -50,6 +52,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -63,6 +66,7 @@
           {
             "joueur": "ragner",
             "perso": "Sion",
+            "role": "Top",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -76,6 +80,7 @@
           {
             "joueur": "white",
             "perso": "Trundle",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -91,6 +96,7 @@
           {
             "joueur": "Decay",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 3,
@@ -104,6 +110,7 @@
           {
             "joueur": "Eckas",
             "perso": "Xin Zhao",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -117,6 +124,7 @@
           {
             "joueur": "Innaxe",
             "perso": "Ashe",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -130,6 +138,7 @@
           {
             "joueur": "Kryze",
             "perso": "Ornn",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -143,6 +152,7 @@
           {
             "joueur": "Myrtus",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 5,
@@ -195,6 +205,7 @@
           {
             "joueur": "bao",
             "perso": "Ashe",
+            "role": "Bot",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -208,6 +219,7 @@
           {
             "joueur": "eika",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -221,6 +233,7 @@
           {
             "joueur": "kamilius",
             "perso": "Alistar",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 6,
@@ -234,6 +247,7 @@
           {
             "joueur": "ragner",
             "perso": "Shen",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -247,6 +261,7 @@
           {
             "joueur": "white",
             "perso": "Xin Zhao",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 4,
@@ -262,6 +277,7 @@
           {
             "joueur": "JNX",
             "perso": "Jax",
+            "role": "Top",
             "stats": {
               "kills": 5,
               "morts": 1,
@@ -275,6 +291,7 @@
           {
             "joueur": "Keduii",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 1,
@@ -288,6 +305,7 @@
           {
             "joueur": "Parus",
             "perso": "Blitzcrank",
+            "role": "Support",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -301,6 +319,7 @@
           {
             "joueur": "Reeker",
             "perso": "Corki",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -314,6 +333,7 @@
           {
             "joueur": "SkewMond",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -366,6 +386,7 @@
           {
             "joueur": "bao",
             "perso": "Lucian",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -379,6 +400,7 @@
           {
             "joueur": "eika",
             "perso": "Corki",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 1,
@@ -392,6 +414,7 @@
           {
             "joueur": "kamilius",
             "perso": "Milio",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -405,6 +428,7 @@
           {
             "joueur": "ragner",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -418,6 +442,7 @@
           {
             "joueur": "white",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -433,6 +458,7 @@
           {
             "joueur": "Matias",
             "perso": "Draven",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -446,6 +472,7 @@
           {
             "joueur": "Peng (Pengcheng Shen)",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -459,6 +486,7 @@
           {
             "joueur": "Pride (Mahdi Nasserzadeh)",
             "perso": "Rumble",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -472,6 +500,7 @@
           {
             "joueur": "Steeelback",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -483,8 +512,9 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Poppy",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 5,
@@ -537,6 +567,7 @@
           {
             "joueur": "bao",
             "perso": "Miss Fortune",
+            "role": "Bot",
             "stats": {
               "kills": 12,
               "morts": 1,
@@ -550,6 +581,7 @@
           {
             "joueur": "eika",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 8,
               "morts": 3,
@@ -563,6 +595,7 @@
           {
             "joueur": "kamilius",
             "perso": "Blitzcrank",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -576,6 +609,7 @@
           {
             "joueur": "ragner",
             "perso": "Gwen",
+            "role": "Top",
             "stats": {
               "kills": 6,
               "morts": 3,
@@ -589,6 +623,7 @@
           {
             "joueur": "white",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -604,6 +639,7 @@
           {
             "joueur": "113",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 11,
@@ -617,6 +653,7 @@
           {
             "joueur": "Czekolad",
             "perso": "Corki",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 6,
@@ -630,6 +667,7 @@
           {
             "joueur": "Hans SamD",
             "perso": "Caitlyn",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -643,6 +681,7 @@
           {
             "joueur": "Hantera",
             "perso": "Ashe",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 8,
@@ -656,6 +695,7 @@
           {
             "joueur": "Howling",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 3,
@@ -708,6 +748,7 @@
           {
             "joueur": "bao",
             "perso": "Kalista",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -721,6 +762,7 @@
           {
             "joueur": "eika",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 0,
@@ -734,6 +776,7 @@
           {
             "joueur": "kamilius",
             "perso": "Soraka",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -747,6 +790,7 @@
           {
             "joueur": "ragner",
             "perso": "Karma",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -760,6 +804,7 @@
           {
             "joueur": "white",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -775,6 +820,7 @@
           {
             "joueur": "Coldraa",
             "perso": "Xayah",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -788,6 +834,7 @@
           {
             "joueur": "FEBIVEN",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -801,6 +848,7 @@
           {
             "joueur": "HONOR",
             "perso": "Renata Glasc",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -814,6 +862,7 @@
           {
             "joueur": "SLT",
             "perso": "Rumble",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 0,
@@ -827,6 +876,7 @@
           {
             "joueur": "TynX",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -879,6 +929,7 @@
           {
             "joueur": "bao",
             "perso": "Aphelios",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -892,6 +943,7 @@
           {
             "joueur": "eika",
             "perso": "Orianna",
+            "role": "Mid",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -905,6 +957,7 @@
           {
             "joueur": "kamilius",
             "perso": "Milio",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -918,6 +971,7 @@
           {
             "joueur": "ragner",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -931,6 +985,7 @@
           {
             "joueur": "white",
             "perso": "Wukong",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -946,6 +1001,7 @@
           {
             "joueur": "Czajek",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -959,6 +1015,7 @@
           {
             "joueur": "Jopa",
             "perso": "Ashe",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -972,6 +1029,7 @@
           {
             "joueur": "Naak Nako",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 0,
@@ -985,6 +1043,7 @@
           {
             "joueur": "Selfmade",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -998,6 +1057,7 @@
           {
             "joueur": "Stend",
             "perso": "Renata Glasc",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 0,
@@ -1050,6 +1110,7 @@
           {
             "joueur": "bao",
             "perso": "Kalista",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 2,
@@ -1063,6 +1124,7 @@
           {
             "joueur": "eika",
             "perso": "Hwei",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 0,
@@ -1076,6 +1138,7 @@
           {
             "joueur": "kamilius",
             "perso": "Ashe",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -1089,6 +1152,7 @@
           {
             "joueur": "ragner",
             "perso": "Sion",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 0,
@@ -1102,6 +1166,7 @@
           {
             "joueur": "white",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -1117,6 +1182,7 @@
           {
             "joueur": "Agresivoo",
             "perso": "Ornn",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -1130,6 +1196,7 @@
           {
             "joueur": "Hid0",
             "perso": "Lucian",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -1143,6 +1210,7 @@
           {
             "joueur": "Nafkelah",
             "perso": "Orianna",
+            "role": "Mid",
             "stats": {
               "kills": 0,
               "morts": 4,
@@ -1156,6 +1224,7 @@
           {
             "joueur": "Ryuzaki",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -1169,6 +1238,7 @@
           {
             "joueur": "Veignorem",
             "perso": "Milio",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -1221,6 +1291,7 @@
           {
             "joueur": "bao",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 1,
@@ -1234,6 +1305,7 @@
           {
             "joueur": "eika",
             "perso": "Hwei",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 1,
@@ -1247,6 +1319,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 4,
               "morts": 0,
@@ -1260,6 +1333,7 @@
           {
             "joueur": "ragner",
             "perso": "Fiora",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -1273,6 +1347,7 @@
           {
             "joueur": "white",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 0,
@@ -1288,6 +1363,7 @@
           {
             "joueur": "Caliste",
             "perso": "Miss Fortune",
+            "role": "Bot",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -1301,6 +1377,7 @@
           {
             "joueur": "Fleshy",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 8,
@@ -1314,6 +1391,7 @@
           {
             "joueur": "Lyncas",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 6,
@@ -1327,6 +1405,7 @@
           {
             "joueur": "Maynter",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -1340,6 +1419,7 @@
           {
             "joueur": "Vladi",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -1392,6 +1472,7 @@
           {
             "joueur": "bao",
             "perso": "Jhin",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -1405,6 +1486,7 @@
           {
             "joueur": "eika",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -1418,6 +1500,7 @@
           {
             "joueur": "kamilius",
             "perso": "Alistar",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 4,
@@ -1431,6 +1514,7 @@
           {
             "joueur": "ragner",
             "perso": "Yasuo",
+            "role": "Top",
             "stats": {
               "kills": 6,
               "morts": 2,
@@ -1444,6 +1528,7 @@
           {
             "joueur": "white",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -1459,6 +1544,7 @@
           {
             "joueur": "Boukada",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -1472,6 +1558,7 @@
           {
             "joueur": "Jezu",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 0,
@@ -1485,6 +1572,7 @@
           {
             "joueur": "Lot",
             "perso": "Rumble",
+            "role": "Top",
             "stats": {
               "kills": 6,
               "morts": 4,
@@ -1498,6 +1586,7 @@
           {
             "joueur": "Prime (Olivier Payet)",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -1511,6 +1600,7 @@
           {
             "joueur": "Six10",
             "perso": "Yone",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -1563,6 +1653,7 @@
           {
             "joueur": "bao",
             "perso": "Senna",
+            "role": "Bot",
             "stats": {
               "kills": 13,
               "morts": 1,
@@ -1576,6 +1667,7 @@
           {
             "joueur": "eika",
             "perso": "Orianna",
+            "role": "Mid",
             "stats": {
               "kills": 6,
               "morts": 4,
@@ -1589,6 +1681,7 @@
           {
             "joueur": "kamilius",
             "perso": "Braum",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -1602,6 +1695,7 @@
           {
             "joueur": "ragner",
             "perso": "Twisted Fate",
+            "role": "Top",
             "stats": {
               "kills": 5,
               "morts": 5,
@@ -1615,6 +1709,7 @@
           {
             "joueur": "white",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -1630,6 +1725,7 @@
           {
             "joueur": "Decay",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 8,
@@ -1643,6 +1739,7 @@
           {
             "joueur": "Eckas",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 5,
@@ -1656,6 +1753,7 @@
           {
             "joueur": "Innaxe",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -1669,6 +1767,7 @@
           {
             "joueur": "Kryze",
             "perso": "Rumble",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -1682,6 +1781,7 @@
           {
             "joueur": "Myrtus",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 9,
@@ -1734,6 +1834,7 @@
           {
             "joueur": "bao",
             "perso": "Aphelios",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 2,
@@ -1747,6 +1848,7 @@
           {
             "joueur": "eika",
             "perso": "Hwei",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -1760,6 +1862,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 6,
@@ -1773,6 +1876,7 @@
           {
             "joueur": "ragner",
             "perso": "Poppy",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -1786,6 +1890,7 @@
           {
             "joueur": "white",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -1801,6 +1906,7 @@
           {
             "joueur": "JNX",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 6,
               "morts": 1,
@@ -1814,6 +1920,7 @@
           {
             "joueur": "Keduii",
             "perso": "Kalista",
+            "role": "Bot",
             "stats": {
               "kills": 6,
               "morts": 2,
@@ -1827,6 +1934,7 @@
           {
             "joueur": "Parus",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -1840,6 +1948,7 @@
           {
             "joueur": "Reeker",
             "perso": "Yasuo",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -1853,6 +1962,7 @@
           {
             "joueur": "SkewMond",
             "perso": "Taliyah",
+            "role": "Jungle",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -1905,6 +2015,7 @@
           {
             "joueur": "bao",
             "perso": "Senna",
+            "role": "Bot",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -1918,6 +2029,7 @@
           {
             "joueur": "eika",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -1931,6 +2043,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -1944,6 +2057,7 @@
           {
             "joueur": "ragner",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -1957,6 +2071,7 @@
           {
             "joueur": "white",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -1972,6 +2087,7 @@
           {
             "joueur": "Matias",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 7,
               "morts": 3,
@@ -1985,6 +2101,7 @@
           {
             "joueur": "Peng (Pengcheng Shen)",
             "perso": "Hwei",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 0,
@@ -1998,6 +2115,7 @@
           {
             "joueur": "Pride (Mahdi Nasserzadeh)",
             "perso": "Gnar",
+            "role": "Top",
             "stats": {
               "kills": 3,
               "morts": 0,
@@ -2011,6 +2129,7 @@
           {
             "joueur": "Steeelback",
             "perso": "Blitzcrank",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -2022,8 +2141,9 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -2076,6 +2196,7 @@
           {
             "joueur": "bao",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 6,
@@ -2089,6 +2210,7 @@
           {
             "joueur": "eika",
             "perso": "Taliyah",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 7,
@@ -2102,6 +2224,7 @@
           {
             "joueur": "kamilius",
             "perso": "Ashe",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 8,
@@ -2115,6 +2238,7 @@
           {
             "joueur": "ragner",
             "perso": "Sion",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -2128,6 +2252,7 @@
           {
             "joueur": "white",
             "perso": "Lee Sin",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 7,
@@ -2143,6 +2268,7 @@
           {
             "joueur": "113",
             "perso": "Viego",
+            "role": "Jungle",
             "stats": {
               "kills": 10,
               "morts": 5,
@@ -2156,6 +2282,7 @@
           {
             "joueur": "Czekolad",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 8,
               "morts": 3,
@@ -2169,6 +2296,7 @@
           {
             "joueur": "Hans SamD",
             "perso": "Smolder",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 3,
@@ -2182,6 +2310,7 @@
           {
             "joueur": "Hantera",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -2195,6 +2324,7 @@
           {
             "joueur": "Howling",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 3,
@@ -2247,6 +2377,7 @@
           {
             "joueur": "bao",
             "perso": "Smolder",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -2260,6 +2391,7 @@
           {
             "joueur": "eika",
             "perso": "Hwei",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -2273,6 +2405,7 @@
           {
             "joueur": "kamilius",
             "perso": "Alistar",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -2286,6 +2419,7 @@
           {
             "joueur": "ragner",
             "perso": "Rumble",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 6,
@@ -2299,6 +2433,7 @@
           {
             "joueur": "white",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -2314,6 +2449,7 @@
           {
             "joueur": "Coldraa",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 6,
               "morts": 1,
@@ -2327,6 +2463,7 @@
           {
             "joueur": "FEBIVEN",
             "perso": "Orianna",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -2340,6 +2477,7 @@
           {
             "joueur": "HONOR",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -2353,6 +2491,7 @@
           {
             "joueur": "SLT",
             "perso": "Aatrox",
+            "role": "Top",
             "stats": {
               "kills": 8,
               "morts": 3,
@@ -2366,6 +2505,7 @@
           {
             "joueur": "TynX",
             "perso": "Ivern",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -2418,6 +2558,7 @@
           {
             "joueur": "bao",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -2431,6 +2572,7 @@
           {
             "joueur": "eika",
             "perso": "Orianna",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -2444,6 +2586,7 @@
           {
             "joueur": "kamilius",
             "perso": "Braum",
+            "role": "Support",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -2457,6 +2600,7 @@
           {
             "joueur": "ragner",
             "perso": "Twisted Fate",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -2470,6 +2614,7 @@
           {
             "joueur": "white",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -2485,6 +2630,7 @@
           {
             "joueur": "Czajek",
             "perso": "Corki",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -2498,6 +2644,7 @@
           {
             "joueur": "Jopa",
             "perso": "Smolder",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 1,
@@ -2511,6 +2658,7 @@
           {
             "joueur": "Naak Nako",
             "perso": "Aatrox",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 0,
@@ -2524,6 +2672,7 @@
           {
             "joueur": "Selfmade",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 5,
@@ -2537,6 +2686,7 @@
           {
             "joueur": "Stend",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -2589,6 +2739,7 @@
           {
             "joueur": "bao",
             "perso": "Xayah",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -2602,6 +2753,7 @@
           {
             "joueur": "eika",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -2615,6 +2767,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 0,
@@ -2628,6 +2781,7 @@
           {
             "joueur": "ragner",
             "perso": "Gragas",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -2641,6 +2795,7 @@
           {
             "joueur": "white",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -2656,6 +2811,7 @@
           {
             "joueur": "Agresivoo",
             "perso": "Rumble",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -2669,6 +2825,7 @@
           {
             "joueur": "Hid0",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -2682,6 +2839,7 @@
           {
             "joueur": "Nafkelah",
             "perso": "Jayce",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -2695,6 +2853,7 @@
           {
             "joueur": "Ryuzaki",
             "perso": "Taliyah",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -2708,6 +2867,7 @@
           {
             "joueur": "Veignorem",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -2760,6 +2920,7 @@
           {
             "joueur": "bao",
             "perso": "Smolder",
+            "role": "Bot",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -2773,6 +2934,7 @@
           {
             "joueur": "eika",
             "perso": "Orianna",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -2786,6 +2948,7 @@
           {
             "joueur": "kamilius",
             "perso": "Alistar",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -2799,6 +2962,7 @@
           {
             "joueur": "ragner",
             "perso": "Aatrox",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 0,
@@ -2812,6 +2976,7 @@
           {
             "joueur": "white",
             "perso": "Trundle",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -2827,6 +2992,7 @@
           {
             "joueur": "Caliste",
             "perso": "Kai'Sa",
+            "role": "Bot",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -2840,6 +3006,7 @@
           {
             "joueur": "Fleshy",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -2853,6 +3020,7 @@
           {
             "joueur": "Lyncas",
             "perso": "Volibear",
+            "role": "Jungle",
             "stats": {
               "kills": 4,
               "morts": 0,
@@ -2866,6 +3034,7 @@
           {
             "joueur": "Maynter",
             "perso": "Jax",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 0,
@@ -2879,6 +3048,7 @@
           {
             "joueur": "Vladi",
             "perso": "Karma",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 2,
@@ -2931,6 +3101,7 @@
           {
             "joueur": "bao",
             "perso": "Xayah",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 1,
@@ -2944,6 +3115,7 @@
           {
             "joueur": "eika",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 8,
               "morts": 1,
@@ -2957,6 +3129,7 @@
           {
             "joueur": "kamilius",
             "perso": "Braum",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -2970,6 +3143,7 @@
           {
             "joueur": "ragner",
             "perso": "Rumble",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -2983,6 +3157,7 @@
           {
             "joueur": "white",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -2998,6 +3173,7 @@
           {
             "joueur": "Boukada",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -3011,6 +3187,7 @@
           {
             "joueur": "Jezu",
             "perso": "Kalista",
+            "role": "Bot",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -3024,6 +3201,7 @@
           {
             "joueur": "Lot",
             "perso": "Aatrox",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -3037,6 +3215,7 @@
           {
             "joueur": "Prime (Olivier Payet)",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 5,
@@ -3050,6 +3229,7 @@
           {
             "joueur": "Six10",
             "perso": "Ahri",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 3,
@@ -3102,6 +3282,7 @@
           {
             "joueur": "bao",
             "perso": "Smolder",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 3,
@@ -3115,6 +3296,7 @@
           {
             "joueur": "eika",
             "perso": "Cassiopeia",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 9,
@@ -3128,6 +3310,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 6,
@@ -3141,6 +3324,7 @@
           {
             "joueur": "ragner",
             "perso": "Fiora",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 5,
@@ -3154,6 +3338,7 @@
           {
             "joueur": "white",
             "perso": "Volibear",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 6,
@@ -3169,6 +3354,7 @@
           {
             "joueur": "113",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 6,
               "morts": 5,
@@ -3182,6 +3368,7 @@
           {
             "joueur": "Czekolad",
             "perso": "Ahri",
+            "role": "Mid",
             "stats": {
               "kills": 11,
               "morts": 1,
@@ -3195,6 +3382,7 @@
           {
             "joueur": "Hans SamD",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 7,
               "morts": 1,
@@ -3208,6 +3396,7 @@
           {
             "joueur": "Hantera",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -3221,6 +3410,7 @@
           {
             "joueur": "Howling",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 0,
@@ -3241,6 +3431,7 @@
           {
             "joueur": "bao",
             "perso": "Jinx",
+            "role": "Bot",
             "stats": {
               "kills": 7,
               "morts": 1,
@@ -3254,6 +3445,7 @@
           {
             "joueur": "eika",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 7,
               "morts": 3,
@@ -3267,6 +3459,7 @@
           {
             "joueur": "kamilius",
             "perso": "Tahm Kench",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -3280,6 +3473,7 @@
           {
             "joueur": "ragner",
             "perso": "Rumble",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -3293,6 +3487,7 @@
           {
             "joueur": "white",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -3308,6 +3503,7 @@
           {
             "joueur": "113",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 7,
@@ -3321,6 +3517,7 @@
           {
             "joueur": "Czekolad",
             "perso": "Taliyah",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 3,
@@ -3334,6 +3531,7 @@
           {
             "joueur": "Hans SamD",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -3347,6 +3545,7 @@
           {
             "joueur": "Hantera",
             "perso": "Lulu",
+            "role": "Support",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -3360,6 +3559,7 @@
           {
             "joueur": "Howling",
             "perso": "Aatrox",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -3380,6 +3580,7 @@
           {
             "joueur": "bao",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 11,
               "morts": 3,
@@ -3393,6 +3594,7 @@
           {
             "joueur": "eika",
             "perso": "Karma",
+            "role": "Mid",
             "stats": {
               "kills": 15,
               "morts": 3,
@@ -3406,6 +3608,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 2,
               "morts": 6,
@@ -3419,6 +3622,7 @@
           {
             "joueur": "ragner",
             "perso": "Jax",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 5,
@@ -3432,6 +3636,7 @@
           {
             "joueur": "white",
             "perso": "Volibear",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 4,
@@ -3447,6 +3652,7 @@
           {
             "joueur": "113",
             "perso": "Viego",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 8,
@@ -3460,6 +3666,7 @@
           {
             "joueur": "Czekolad",
             "perso": "Ahri",
+            "role": "Mid",
             "stats": {
               "kills": 6,
               "morts": 9,
@@ -3473,6 +3680,7 @@
           {
             "joueur": "Hans SamD",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 9,
               "morts": 2,
@@ -3486,6 +3694,7 @@
           {
             "joueur": "Hantera",
             "perso": "Alistar",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 7,
@@ -3499,6 +3708,7 @@
           {
             "joueur": "Howling",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 9,
@@ -3519,6 +3729,7 @@
           {
             "joueur": "bao",
             "perso": "Smolder",
+            "role": "Bot",
             "stats": {
               "kills": 18,
               "morts": 4,
@@ -3532,6 +3743,7 @@
           {
             "joueur": "eika",
             "perso": "Taliyah",
+            "role": "Mid",
             "stats": {
               "kills": 7,
               "morts": 3,
@@ -3545,6 +3757,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 5,
@@ -3558,6 +3771,7 @@
           {
             "joueur": "ragner",
             "perso": "Twisted Fate",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -3571,6 +3785,7 @@
           {
             "joueur": "white",
             "perso": "Volibear",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 8,
@@ -3586,6 +3801,7 @@
           {
             "joueur": "113",
             "perso": "Viego",
+            "role": "Jungle",
             "stats": {
               "kills": 5,
               "morts": 9,
@@ -3599,6 +3815,7 @@
           {
             "joueur": "Czekolad",
             "perso": "Neeko",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 7,
@@ -3612,6 +3829,7 @@
           {
             "joueur": "Hans SamD",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 15,
               "morts": 1,
@@ -3625,6 +3843,7 @@
           {
             "joueur": "Hantera",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 8,
@@ -3638,6 +3857,7 @@
           {
             "joueur": "Howling",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -3663,7 +3883,8 @@
         "url": "https://lol.fandom.com/wiki/LFL/2024_Season/Spring_Playoffs",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Round 1 match 1"
   },
   {
     "id": "ps-937055",
@@ -3690,6 +3911,7 @@
           {
             "joueur": "bao",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 6,
               "morts": 0,
@@ -3703,6 +3925,7 @@
           {
             "joueur": "eika",
             "perso": "Karma",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 0,
@@ -3716,6 +3939,7 @@
           {
             "joueur": "kamilius",
             "perso": "Lulu",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -3729,6 +3953,7 @@
           {
             "joueur": "ragner",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 3,
               "morts": 0,
@@ -3742,6 +3967,7 @@
           {
             "joueur": "white",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -3757,6 +3983,7 @@
           {
             "joueur": "Czajek",
             "perso": "Ahri",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -3770,6 +3997,7 @@
           {
             "joueur": "Jopa",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -3783,6 +4011,7 @@
           {
             "joueur": "Naak Nako",
             "perso": "Gragas",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -3796,6 +4025,7 @@
           {
             "joueur": "Selfmade",
             "perso": "Xin Zhao",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -3809,6 +4039,7 @@
           {
             "joueur": "Stend",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -3829,6 +4060,7 @@
           {
             "joueur": "bao",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 11,
               "morts": 0,
@@ -3842,6 +4074,7 @@
           {
             "joueur": "eika",
             "perso": "Taliyah",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -3855,6 +4088,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -3868,6 +4102,7 @@
           {
             "joueur": "ragner",
             "perso": "Gnar",
+            "role": "Top",
             "stats": {
               "kills": 6,
               "morts": 2,
@@ -3881,6 +4116,7 @@
           {
             "joueur": "white",
             "perso": "Volibear",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -3896,6 +4132,7 @@
           {
             "joueur": "Czajek",
             "perso": "Hwei",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 3,
@@ -3909,6 +4146,7 @@
           {
             "joueur": "Jopa",
             "perso": "Nilah",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 4,
@@ -3922,6 +4160,7 @@
           {
             "joueur": "Naak Nako",
             "perso": "Aatrox",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -3935,6 +4174,7 @@
           {
             "joueur": "Selfmade",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 4,
@@ -3948,6 +4188,7 @@
           {
             "joueur": "Stend",
             "perso": "Blitzcrank",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -3968,6 +4209,7 @@
           {
             "joueur": "bao",
             "perso": "Jinx",
+            "role": "Bot",
             "stats": {
               "kills": 9,
               "morts": 1,
@@ -3981,6 +4223,7 @@
           {
             "joueur": "eika",
             "perso": "Taliyah",
+            "role": "Mid",
             "stats": {
               "kills": 10,
               "morts": 2,
@@ -3994,6 +4237,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -4007,6 +4251,7 @@
           {
             "joueur": "ragner",
             "perso": "Yone",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -4020,6 +4265,7 @@
           {
             "joueur": "white",
             "perso": "Xin Zhao",
+            "role": "Jungle",
             "stats": {
               "kills": 5,
               "morts": 2,
@@ -4035,6 +4281,7 @@
           {
             "joueur": "Czajek",
             "perso": "Ahri",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 3,
@@ -4048,6 +4295,7 @@
           {
             "joueur": "Jopa",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 6,
@@ -4061,6 +4309,7 @@
           {
             "joueur": "Naak Nako",
             "perso": "Aatrox",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 6,
@@ -4074,6 +4323,7 @@
           {
             "joueur": "Selfmade",
             "perso": "Volibear",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 8,
@@ -4087,6 +4337,7 @@
           {
             "joueur": "Stend",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -4112,7 +4363,8 @@
         "url": "https://lol.fandom.com/wiki/LFL/2024_Season/Spring_Playoffs",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Lower bracket semifinal"
   },
   {
     "id": "ps-937057",
@@ -4139,6 +4391,7 @@
           {
             "joueur": "bao",
             "perso": "Kai'Sa",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 2,
@@ -4152,6 +4405,7 @@
           {
             "joueur": "eika",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 8,
               "morts": 1,
@@ -4165,6 +4419,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -4178,6 +4433,7 @@
           {
             "joueur": "ragner",
             "perso": "Rumble",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 3,
@@ -4191,6 +4447,7 @@
           {
             "joueur": "white",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -4206,6 +4463,7 @@
           {
             "joueur": "Caliste",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 3,
@@ -4219,6 +4477,7 @@
           {
             "joueur": "Fleshy",
             "perso": "Lulu",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -4232,6 +4491,7 @@
           {
             "joueur": "Lyncas",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 5,
@@ -4245,6 +4505,7 @@
           {
             "joueur": "Maynter",
             "perso": "Ornn",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -4258,6 +4519,7 @@
           {
             "joueur": "Vladi",
             "perso": "Taliyah",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 5,
@@ -4278,6 +4540,7 @@
           {
             "joueur": "bao",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -4291,6 +4554,7 @@
           {
             "joueur": "eika",
             "perso": "Hwei",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -4304,6 +4568,7 @@
           {
             "joueur": "kamilius",
             "perso": "Renata Glasc",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -4317,6 +4582,7 @@
           {
             "joueur": "ragner",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -4330,6 +4596,7 @@
           {
             "joueur": "white",
             "perso": "Volibear",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 4,
@@ -4345,6 +4612,7 @@
           {
             "joueur": "Caliste",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 9,
               "morts": 1,
@@ -4358,6 +4626,7 @@
           {
             "joueur": "Fleshy",
             "perso": "Pyke",
+            "role": "Support",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -4371,6 +4640,7 @@
           {
             "joueur": "Lyncas",
             "perso": "Rell",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 0,
@@ -4384,6 +4654,7 @@
           {
             "joueur": "Maynter",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 0,
@@ -4397,6 +4668,7 @@
           {
             "joueur": "Vladi",
             "perso": "Orianna",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -4417,6 +4689,7 @@
           {
             "joueur": "bao",
             "perso": "Jinx",
+            "role": "Bot",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -4430,6 +4703,7 @@
           {
             "joueur": "eika",
             "perso": "Karma",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -4443,6 +4717,7 @@
           {
             "joueur": "kamilius",
             "perso": "Tahm Kench",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -4456,6 +4731,7 @@
           {
             "joueur": "ragner",
             "perso": "Aatrox",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 6,
@@ -4469,6 +4745,7 @@
           {
             "joueur": "white",
             "perso": "Volibear",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -4484,6 +4761,7 @@
           {
             "joueur": "Caliste",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 9,
               "morts": 0,
@@ -4497,6 +4775,7 @@
           {
             "joueur": "Fleshy",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -4510,6 +4789,7 @@
           {
             "joueur": "Lyncas",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -4523,6 +4803,7 @@
           {
             "joueur": "Maynter",
             "perso": "Jax",
+            "role": "Top",
             "stats": {
               "kills": 6,
               "morts": 0,
@@ -4536,6 +4817,7 @@
           {
             "joueur": "Vladi",
             "perso": "Ahri",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 0,
@@ -4556,6 +4838,7 @@
           {
             "joueur": "bao",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -4569,6 +4852,7 @@
           {
             "joueur": "eika",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -4582,6 +4866,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 4,
@@ -4595,6 +4880,7 @@
           {
             "joueur": "ragner",
             "perso": "Rumble",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -4608,6 +4894,7 @@
           {
             "joueur": "white",
             "perso": "Xin Zhao",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -4623,6 +4910,7 @@
           {
             "joueur": "Caliste",
             "perso": "Kai'Sa",
+            "role": "Bot",
             "stats": {
               "kills": 6,
               "morts": 3,
@@ -4636,6 +4924,7 @@
           {
             "joueur": "Fleshy",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -4649,6 +4938,7 @@
           {
             "joueur": "Lyncas",
             "perso": "Jax",
+            "role": "Jungle",
             "stats": {
               "kills": 6,
               "morts": 0,
@@ -4662,6 +4952,7 @@
           {
             "joueur": "Maynter",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -4675,6 +4966,7 @@
           {
             "joueur": "Vladi",
             "perso": "Orianna",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 0,
@@ -4700,7 +4992,8 @@
         "url": "https://lol.fandom.com/wiki/LFL/2024_Season/Spring_Playoffs",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Lower bracket final"
   },
   {
     "id": "ps-952792",
@@ -4919,6 +5212,7 @@
           {
             "joueur": "bao",
             "perso": "Xayah",
+            "role": "Bot",
             "stats": {
               "kills": 9,
               "morts": 3,
@@ -4932,6 +5226,7 @@
           {
             "joueur": "eika",
             "perso": "Taliyah",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 5,
@@ -4945,6 +5240,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -4958,6 +5254,7 @@
           {
             "joueur": "ragner",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -4971,6 +5268,7 @@
           {
             "joueur": "white",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -4986,6 +5284,7 @@
           {
             "joueur": "denyk",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 4,
               "morts": 3,
@@ -4999,6 +5298,7 @@
           {
             "joueur": "many (Jakub Tylman)",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 5,
@@ -5012,6 +5312,7 @@
           {
             "joueur": "Robocop",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -5025,6 +5326,7 @@
           {
             "joueur": "SPOOKY (Miroslav Gochev)",
             "perso": "Xin Zhao",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 5,
@@ -5038,6 +5340,7 @@
           {
             "joueur": "Strode",
             "perso": "Aphelios",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 6,
@@ -5058,6 +5361,7 @@
           {
             "joueur": "bao",
             "perso": "Aphelios",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 3,
@@ -5071,6 +5375,7 @@
           {
             "joueur": "eika",
             "perso": "Aurelion Sol",
+            "role": "Mid",
             "stats": {
               "kills": 6,
               "morts": 2,
@@ -5084,6 +5389,7 @@
           {
             "joueur": "kamilius",
             "perso": "Lulu",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -5097,6 +5403,7 @@
           {
             "joueur": "ragner",
             "perso": "Sion",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -5110,6 +5417,7 @@
           {
             "joueur": "white",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 4,
@@ -5125,6 +5433,7 @@
           {
             "joueur": "denyk",
             "perso": "Ashe",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -5138,6 +5447,7 @@
           {
             "joueur": "many (Jakub Tylman)",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -5151,6 +5461,7 @@
           {
             "joueur": "Robocop",
             "perso": "Gragas",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -5164,6 +5475,7 @@
           {
             "joueur": "SPOOKY (Miroslav Gochev)",
             "perso": "Xin Zhao",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 6,
@@ -5177,6 +5489,7 @@
           {
             "joueur": "Strode",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 1,
@@ -5197,6 +5510,7 @@
           {
             "joueur": "bao",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 7,
               "morts": 0,
@@ -5210,6 +5524,7 @@
           {
             "joueur": "eika",
             "perso": "Orianna",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -5223,6 +5538,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -5236,6 +5552,7 @@
           {
             "joueur": "ragner",
             "perso": "Twisted Fate",
+            "role": "Top",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -5249,6 +5566,7 @@
           {
             "joueur": "white",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -5264,6 +5582,7 @@
           {
             "joueur": "denyk",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -5277,6 +5596,7 @@
           {
             "joueur": "many (Jakub Tylman)",
             "perso": "Taliyah",
+            "role": "Mid",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -5290,6 +5610,7 @@
           {
             "joueur": "Robocop",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -5303,6 +5624,7 @@
           {
             "joueur": "SPOOKY (Miroslav Gochev)",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 4,
@@ -5316,6 +5638,7 @@
           {
             "joueur": "Strode",
             "perso": "Xayah",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -5560,6 +5883,7 @@
           {
             "joueur": "bao",
             "perso": "Senna",
+            "role": "Bot",
             "stats": {
               "kills": 6,
               "morts": 0,
@@ -5573,6 +5897,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -5586,6 +5911,7 @@
           {
             "joueur": "mireu",
             "perso": "Aurelion Sol",
+            "role": "Mid",
             "stats": {
               "kills": 6,
               "morts": 1,
@@ -5599,6 +5925,7 @@
           {
             "joueur": "ragner",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 3,
               "morts": 0,
@@ -5612,6 +5939,7 @@
           {
             "joueur": "white",
             "perso": "Jarvan IV",
+            "role": "Jungle",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -5627,6 +5955,7 @@
           {
             "joueur": "Matias",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -5640,6 +5969,7 @@
           {
             "joueur": "Peng (Pengcheng Shen)",
             "perso": "Ahri",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -5653,6 +5983,7 @@
           {
             "joueur": "Pride (Mahdi Nasserzadeh)",
             "perso": "Zac",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -5666,6 +5997,7 @@
           {
             "joueur": "Steeelback",
             "perso": "Ashe",
+            "role": "Support",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -5677,8 +6009,9 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Xin Zhao",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -5731,6 +6064,7 @@
           {
             "joueur": "bao",
             "perso": "Jinx",
+            "role": "Bot",
             "stats": {
               "kills": 6,
               "morts": 2,
@@ -5744,6 +6078,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -5757,6 +6092,7 @@
           {
             "joueur": "mireu",
             "perso": "Taliyah",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 5,
@@ -5770,6 +6106,7 @@
           {
             "joueur": "ragner",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -5783,6 +6120,7 @@
           {
             "joueur": "white",
             "perso": "Poppy",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -5798,6 +6136,7 @@
           {
             "joueur": "Boukada",
             "perso": "Ivern",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -5811,6 +6150,7 @@
           {
             "joueur": "Dajor",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 9,
               "morts": 2,
@@ -5824,6 +6164,7 @@
           {
             "joueur": "Jezu",
             "perso": "Kalista",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 0,
@@ -5837,6 +6178,7 @@
           {
             "joueur": "Lot",
             "perso": "Gwen",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -5850,6 +6192,7 @@
           {
             "joueur": "Prime (Olivier Payet)",
             "perso": "Blitzcrank",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -5902,6 +6245,7 @@
           {
             "joueur": "bao",
             "perso": "Lucian",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 7,
@@ -5915,6 +6259,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nami",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -5928,6 +6273,7 @@
           {
             "joueur": "mireu",
             "perso": "Corki",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 5,
@@ -5941,6 +6287,7 @@
           {
             "joueur": "ragner",
             "perso": "Twisted Fate",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 4,
@@ -5954,6 +6301,7 @@
           {
             "joueur": "white",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -5969,6 +6317,7 @@
           {
             "joueur": "Czajek",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 0,
@@ -5982,6 +6331,7 @@
           {
             "joueur": "Daglas",
             "perso": "Brand",
+            "role": "Jungle",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -5995,6 +6345,7 @@
           {
             "joueur": "Jopa",
             "perso": "Jinx",
+            "role": "Bot",
             "stats": {
               "kills": 10,
               "morts": 2,
@@ -6008,6 +6359,7 @@
           {
             "joueur": "Naak Nako",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -6021,6 +6373,7 @@
           {
             "joueur": "Stend",
             "perso": "Thresh",
+            "role": "Support",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -6073,6 +6426,7 @@
           {
             "joueur": "bao",
             "perso": "Lucian",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -6086,6 +6440,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nami",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 7,
@@ -6099,6 +6454,7 @@
           {
             "joueur": "mireu",
             "perso": "Sylas",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 5,
@@ -6112,6 +6468,7 @@
           {
             "joueur": "ragner",
             "perso": "Rumble",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -6125,6 +6482,7 @@
           {
             "joueur": "white",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 4,
               "morts": 6,
@@ -6140,6 +6498,7 @@
           {
             "joueur": "Czekolad",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -6153,6 +6512,7 @@
           {
             "joueur": "Hans SamD",
             "perso": "Kalista",
+            "role": "Bot",
             "stats": {
               "kills": 13,
               "morts": 1,
@@ -6166,6 +6526,7 @@
           {
             "joueur": "Hantera",
             "perso": "Renata Glasc",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -6179,6 +6540,7 @@
           {
             "joueur": "Howling",
             "perso": "Ornn",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 0,
@@ -6192,6 +6554,7 @@
           {
             "joueur": "Rhilech",
             "perso": "Skarner",
+            "role": "Jungle",
             "stats": {
               "kills": 5,
               "morts": 1,
@@ -6244,6 +6607,7 @@
           {
             "joueur": "bao",
             "perso": "Jinx",
+            "role": "Bot",
             "stats": {
               "kills": 6,
               "morts": 0,
@@ -6257,6 +6621,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -6270,6 +6635,7 @@
           {
             "joueur": "mireu",
             "perso": "Aurelion Sol",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 0,
@@ -6283,6 +6649,7 @@
           {
             "joueur": "ragner",
             "perso": "Zac",
+            "role": "Top",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -6296,6 +6663,7 @@
           {
             "joueur": "white",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -6311,6 +6679,7 @@
           {
             "joueur": "FEBIVEN",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -6324,6 +6693,7 @@
           {
             "joueur": "Innaxe",
             "perso": "Aphelios",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -6337,6 +6707,7 @@
           {
             "joueur": "marlon (Igor Tomczyk)",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -6350,6 +6721,7 @@
           {
             "joueur": "SLT",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -6363,6 +6735,7 @@
           {
             "joueur": "TynX",
             "perso": "Ivern",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -6415,6 +6788,7 @@
           {
             "joueur": "bao",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -6428,6 +6802,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -6441,6 +6816,7 @@
           {
             "joueur": "mireu",
             "perso": "Corki",
+            "role": "Mid",
             "stats": {
               "kills": 8,
               "morts": 2,
@@ -6454,6 +6830,7 @@
           {
             "joueur": "ragner",
             "perso": "Gragas",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -6467,6 +6844,7 @@
           {
             "joueur": "white",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -6482,6 +6860,7 @@
           {
             "joueur": "Decay",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -6495,6 +6874,7 @@
           {
             "joueur": "Eckas",
             "perso": "Volibear",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -6508,6 +6888,7 @@
           {
             "joueur": "Kryze",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -6521,6 +6902,7 @@
           {
             "joueur": "Myrtus",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 6,
@@ -6534,6 +6916,7 @@
           {
             "joueur": "TakeSet",
             "perso": "Jinx",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 2,
@@ -6586,6 +6969,7 @@
           {
             "joueur": "bao",
             "perso": "Jinx",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -6599,6 +6983,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 4,
@@ -6612,6 +6997,7 @@
           {
             "joueur": "mireu",
             "perso": "Hwei",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -6625,6 +7011,7 @@
           {
             "joueur": "ragner",
             "perso": "Gragas",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -6638,6 +7025,7 @@
           {
             "joueur": "white",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 5,
@@ -6653,6 +7041,7 @@
           {
             "joueur": "113",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -6666,6 +7055,7 @@
           {
             "joueur": "Abbedagge",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 0,
@@ -6679,6 +7069,7 @@
           {
             "joueur": "Caliste",
             "perso": "Caitlyn",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 0,
@@ -6692,6 +7083,7 @@
           {
             "joueur": "Fleshy",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -6705,6 +7097,7 @@
           {
             "joueur": "Maynter",
             "perso": "Aatrox",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -6757,6 +7150,7 @@
           {
             "joueur": "bao",
             "perso": "Corki",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 0,
@@ -6770,6 +7164,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -6783,6 +7178,7 @@
           {
             "joueur": "mireu",
             "perso": "Hwei",
+            "role": "Mid",
             "stats": {
               "kills": 11,
               "morts": 0,
@@ -6796,6 +7192,7 @@
           {
             "joueur": "ragner",
             "perso": "Sejuani",
+            "role": "Top",
             "stats": {
               "kills": 6,
               "morts": 0,
@@ -6809,6 +7206,7 @@
           {
             "joueur": "white",
             "perso": "Viego",
+            "role": "Jungle",
             "stats": {
               "kills": 5,
               "morts": 1,
@@ -6824,6 +7222,7 @@
           {
             "joueur": "Badlulu",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 6,
@@ -6837,6 +7236,7 @@
           {
             "joueur": "BEAN (Louis Schmitz)",
             "perso": "Senna",
+            "role": "Bot",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -6850,6 +7250,7 @@
           {
             "joueur": "Citrus",
             "perso": "Brand",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 6,
@@ -6863,6 +7264,7 @@
           {
             "joueur": "Naehyun",
             "perso": "Akshan",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -6876,6 +7278,7 @@
           {
             "joueur": "Veignorem",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -6928,6 +7331,7 @@
           {
             "joueur": "bao",
             "perso": "Jhin",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -6941,6 +7345,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 7,
@@ -6954,6 +7359,7 @@
           {
             "joueur": "mireu",
             "perso": "Corki",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -6967,6 +7373,7 @@
           {
             "joueur": "ragner",
             "perso": "Ornn",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -6980,6 +7387,7 @@
           {
             "joueur": "white",
             "perso": "Ivern",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -6995,6 +7403,7 @@
           {
             "joueur": "JNX",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -7008,6 +7417,7 @@
           {
             "joueur": "Keduii",
             "perso": "Jinx",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -7021,6 +7431,7 @@
           {
             "joueur": "Parus",
             "perso": "Leona",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -7034,6 +7445,7 @@
           {
             "joueur": "Reeker",
             "perso": "Lucian",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -7047,6 +7459,7 @@
           {
             "joueur": "SkewMond",
             "perso": "Taliyah",
+            "role": "Jungle",
             "stats": {
               "kills": 6,
               "morts": 1,
@@ -7099,6 +7512,7 @@
           {
             "joueur": "bao",
             "perso": "Varus",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 4,
@@ -7112,6 +7526,7 @@
           {
             "joueur": "kamilius",
             "perso": "Alistar",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 7,
@@ -7125,6 +7540,7 @@
           {
             "joueur": "mireu",
             "perso": "Yone",
+            "role": "Mid",
             "stats": {
               "kills": 7,
               "morts": 6,
@@ -7138,6 +7554,7 @@
           {
             "joueur": "ragner",
             "perso": "Gragas",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -7151,6 +7568,7 @@
           {
             "joueur": "white",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -7166,6 +7584,7 @@
           {
             "joueur": "Matias",
             "perso": "Kai'Sa",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 1,
@@ -7179,6 +7598,7 @@
           {
             "joueur": "Peng (Pengcheng Shen)",
             "perso": "Aurelion Sol",
+            "role": "Mid",
             "stats": {
               "kills": 7,
               "morts": 5,
@@ -7192,6 +7612,7 @@
           {
             "joueur": "Pride (Mahdi Nasserzadeh)",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 2,
@@ -7205,6 +7626,7 @@
           {
             "joueur": "Steeelback",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -7216,8 +7638,9 @@
             }
           },
           {
-            "joueur": "Zicssi",
+            "joueur": "zicssi",
             "perso": "Poppy",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -7270,6 +7693,7 @@
           {
             "joueur": "bao",
             "perso": "Jinx",
+            "role": "Bot",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -7283,6 +7707,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 0,
@@ -7296,6 +7721,7 @@
           {
             "joueur": "mireu",
             "perso": "Hwei",
+            "role": "Mid",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -7309,6 +7735,7 @@
           {
             "joueur": "ragner",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -7322,6 +7749,7 @@
           {
             "joueur": "white",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 4,
@@ -7337,6 +7765,7 @@
           {
             "joueur": "Boukada",
             "perso": "Morgana",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 0,
@@ -7350,6 +7779,7 @@
           {
             "joueur": "Dajor",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -7363,6 +7793,7 @@
           {
             "joueur": "Jezu",
             "perso": "Kai'Sa",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 1,
@@ -7376,6 +7807,7 @@
           {
             "joueur": "Lot",
             "perso": "Gnar",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -7389,6 +7821,7 @@
           {
             "joueur": "Prime (Olivier Payet)",
             "perso": "Leona",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -7441,6 +7874,7 @@
           {
             "joueur": "bao",
             "perso": "Ezreal",
+            "role": "Bot",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -7454,6 +7888,7 @@
           {
             "joueur": "kamilius",
             "perso": "Leona",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 5,
@@ -7467,6 +7902,7 @@
           {
             "joueur": "mireu",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 4,
@@ -7480,6 +7916,7 @@
           {
             "joueur": "ragner",
             "perso": "Skarner",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -7493,6 +7930,7 @@
           {
             "joueur": "white",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 4,
@@ -7508,6 +7946,7 @@
           {
             "joueur": "Czajek",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 1,
@@ -7521,6 +7960,7 @@
           {
             "joueur": "Daglas",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -7534,6 +7974,7 @@
           {
             "joueur": "Jopa",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 11,
               "morts": 0,
@@ -7547,6 +7988,7 @@
           {
             "joueur": "Naak Nako",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 0,
@@ -7560,6 +8002,7 @@
           {
             "joueur": "Stend",
             "perso": "Renata Glasc",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -7612,6 +8055,7 @@
           {
             "joueur": "bao",
             "perso": "Jinx",
+            "role": "Bot",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -7625,6 +8069,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 4,
@@ -7638,6 +8083,7 @@
           {
             "joueur": "mireu",
             "perso": "Azir",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 5,
@@ -7651,6 +8097,7 @@
           {
             "joueur": "ragner",
             "perso": "Sejuani",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -7664,6 +8111,7 @@
           {
             "joueur": "white",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -7679,6 +8127,7 @@
           {
             "joueur": "Czekolad",
             "perso": "Ziggs",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 3,
@@ -7692,6 +8141,7 @@
           {
             "joueur": "Hans SamD",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 0,
@@ -7705,6 +8155,7 @@
           {
             "joueur": "Hantera",
             "perso": "Leona",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -7718,6 +8169,7 @@
           {
             "joueur": "Howling",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 3,
               "morts": 3,
@@ -7731,6 +8183,7 @@
           {
             "joueur": "Rhilech",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -7783,6 +8236,7 @@
           {
             "joueur": "bao",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 0,
@@ -7796,6 +8250,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -7809,6 +8264,7 @@
           {
             "joueur": "mireu",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 6,
               "morts": 1,
@@ -7822,6 +8278,7 @@
           {
             "joueur": "ragner",
             "perso": "Gnar",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 1,
@@ -7835,6 +8292,7 @@
           {
             "joueur": "white",
             "perso": "Zyra",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -7850,6 +8308,7 @@
           {
             "joueur": "FEBIVEN",
             "perso": "Corki",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 2,
@@ -7863,6 +8322,7 @@
           {
             "joueur": "Innaxe",
             "perso": "Kai'Sa",
+            "role": "Bot",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -7876,6 +8336,7 @@
           {
             "joueur": "marlon (Igor Tomczyk)",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -7889,6 +8350,7 @@
           {
             "joueur": "SLT",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -7902,6 +8364,7 @@
           {
             "joueur": "TynX",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 5,
@@ -7954,6 +8417,7 @@
           {
             "joueur": "bao",
             "perso": "Kai'Sa",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -7967,6 +8431,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -7980,6 +8445,7 @@
           {
             "joueur": "mireu",
             "perso": "Corki",
+            "role": "Mid",
             "stats": {
               "kills": 0,
               "morts": 2,
@@ -7993,6 +8459,7 @@
           {
             "joueur": "ragner",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -8006,6 +8473,7 @@
           {
             "joueur": "white",
             "perso": "Zyra",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -8021,6 +8489,7 @@
           {
             "joueur": "Decay",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 1,
@@ -8034,6 +8503,7 @@
           {
             "joueur": "Eckas",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -8047,6 +8517,7 @@
           {
             "joueur": "Kryze",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 1,
@@ -8060,6 +8531,7 @@
           {
             "joueur": "Myrtus",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -8073,6 +8545,7 @@
           {
             "joueur": "TakeSet",
             "perso": "Zeri",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 1,
@@ -8125,6 +8598,7 @@
           {
             "joueur": "bao",
             "perso": "Miss Fortune",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 1,
@@ -8138,6 +8612,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 4,
@@ -8151,6 +8626,7 @@
           {
             "joueur": "mireu",
             "perso": "Kai'Sa",
+            "role": "Mid",
             "stats": {
               "kills": 8,
               "morts": 6,
@@ -8164,6 +8640,7 @@
           {
             "joueur": "ragner",
             "perso": "Gnar",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -8177,6 +8654,7 @@
           {
             "joueur": "white",
             "perso": "Xin Zhao",
+            "role": "Jungle",
             "stats": {
               "kills": 5,
               "morts": 9,
@@ -8192,6 +8670,7 @@
           {
             "joueur": "113",
             "perso": "Brand",
+            "role": "Jungle",
             "stats": {
               "kills": 5,
               "morts": 8,
@@ -8205,6 +8684,7 @@
           {
             "joueur": "Abbedagge",
             "perso": "Corki",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 3,
@@ -8218,6 +8698,7 @@
           {
             "joueur": "Caliste",
             "perso": "Ezreal",
+            "role": "Bot",
             "stats": {
               "kills": 7,
               "morts": 5,
@@ -8231,6 +8712,7 @@
           {
             "joueur": "Fleshy",
             "perso": "Leona",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 4,
@@ -8244,6 +8726,7 @@
           {
             "joueur": "Maynter",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 3,
               "morts": 3,
@@ -8296,6 +8779,7 @@
           {
             "joueur": "bao",
             "perso": "Kai'Sa",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -8309,6 +8793,7 @@
           {
             "joueur": "kamilius",
             "perso": "Leona",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -8322,6 +8807,7 @@
           {
             "joueur": "mireu",
             "perso": "Aurelion Sol",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 6,
@@ -8335,6 +8821,7 @@
           {
             "joueur": "ragner",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -8348,6 +8835,7 @@
           {
             "joueur": "white",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -8363,6 +8851,7 @@
           {
             "joueur": "Badlulu",
             "perso": "Dr. Mundo",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -8376,6 +8865,7 @@
           {
             "joueur": "BEAN (Louis Schmitz)",
             "perso": "Ezreal",
+            "role": "Bot",
             "stats": {
               "kills": 9,
               "morts": 1,
@@ -8389,6 +8879,7 @@
           {
             "joueur": "Citrus",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 1,
@@ -8402,6 +8893,7 @@
           {
             "joueur": "Nafkelah",
             "perso": "Tristana",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -8415,6 +8907,7 @@
           {
             "joueur": "Veignorem",
             "perso": "Alistar",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -8467,6 +8960,7 @@
           {
             "joueur": "bao",
             "perso": "Miss Fortune",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 4,
@@ -8480,6 +8974,7 @@
           {
             "joueur": "kamilius",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 9,
@@ -8493,6 +8988,7 @@
           {
             "joueur": "mireu",
             "perso": "Yone",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 5,
@@ -8506,6 +9002,7 @@
           {
             "joueur": "ragner",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 2,
               "morts": 3,
@@ -8519,6 +9016,7 @@
           {
             "joueur": "white",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -8534,6 +9032,7 @@
           {
             "joueur": "JNX",
             "perso": "Gnar",
+            "role": "Top",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -8547,6 +9046,7 @@
           {
             "joueur": "Keduii",
             "perso": "Kai'Sa",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 2,
@@ -8560,6 +9060,7 @@
           {
             "joueur": "Parus",
             "perso": "Pyke",
+            "role": "Support",
             "stats": {
               "kills": 5,
               "morts": 3,
@@ -8573,6 +9074,7 @@
           {
             "joueur": "Reeker",
             "perso": "Zeri",
+            "role": "Mid",
             "stats": {
               "kills": 8,
               "morts": 2,
@@ -8586,6 +9088,7 @@
           {
             "joueur": "SkewMond",
             "perso": "Nunu & Willump",
+            "role": "Jungle",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -8638,6 +9141,7 @@
           {
             "joueur": "bao",
             "perso": "Ziggs",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 3,
@@ -8651,6 +9155,7 @@
           {
             "joueur": "eika",
             "perso": "Cassiopeia",
+            "role": "Mid",
             "stats": {
               "kills": 8,
               "morts": 4,
@@ -8664,6 +9169,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 3,
@@ -8677,6 +9183,7 @@
           {
             "joueur": "ragner",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 7,
               "morts": 7,
@@ -8690,6 +9197,7 @@
           {
             "joueur": "white",
             "perso": "Skarner",
+            "role": "Jungle",
             "stats": {
               "kills": 7,
               "morts": 1,
@@ -8705,6 +9213,7 @@
           {
             "joueur": "Deadly",
             "perso": "Lucian",
+            "role": "Bot",
             "stats": {
               "kills": 6,
               "morts": 8,
@@ -8718,6 +9227,7 @@
           {
             "joueur": "Hadess",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 4,
               "morts": 6,
@@ -8731,6 +9241,7 @@
           {
             "joueur": "OMON",
             "perso": "Yone",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 8,
@@ -8744,6 +9255,7 @@
           {
             "joueur": "PatkicaA",
             "perso": "Volibear",
+            "role": "Top",
             "stats": {
               "kills": 6,
               "morts": 6,
@@ -8757,6 +9269,7 @@
           {
             "joueur": "Raito",
             "perso": "Nami",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 5,
@@ -8777,6 +9290,7 @@
           {
             "joueur": "bao",
             "perso": "Ashe",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 3,
@@ -8790,6 +9304,7 @@
           {
             "joueur": "eika",
             "perso": "Orianna",
+            "role": "Mid",
             "stats": {
               "kills": 9,
               "morts": 4,
@@ -8803,6 +9318,7 @@
           {
             "joueur": "kamilius",
             "perso": "Leona",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -8816,6 +9332,7 @@
           {
             "joueur": "ragner",
             "perso": "Gnar",
+            "role": "Top",
             "stats": {
               "kills": 7,
               "morts": 0,
@@ -8829,6 +9346,7 @@
           {
             "joueur": "white",
             "perso": "Nocturne",
+            "role": "Jungle",
             "stats": {
               "kills": 8,
               "morts": 1,
@@ -8844,6 +9362,7 @@
           {
             "joueur": "Deadly",
             "perso": "Kai'Sa",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 3,
@@ -8857,6 +9376,7 @@
           {
             "joueur": "Hadess",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 1,
               "morts": 7,
@@ -8870,6 +9390,7 @@
           {
             "joueur": "OMON",
             "perso": "LeBlanc",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 8,
@@ -8883,6 +9404,7 @@
           {
             "joueur": "PatkicaA",
             "perso": "K'Sante",
+            "role": "Top",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -8896,6 +9418,7 @@
           {
             "joueur": "Raito",
             "perso": "Rakan",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 10,
@@ -8916,6 +9439,7 @@
           {
             "joueur": "bao",
             "perso": "Miss Fortune",
+            "role": "Bot",
             "stats": {
               "kills": 9,
               "morts": 3,
@@ -8929,6 +9453,7 @@
           {
             "joueur": "eika",
             "perso": "Xerath",
+            "role": "Mid",
             "stats": {
               "kills": 10,
               "morts": 3,
@@ -8942,6 +9467,7 @@
           {
             "joueur": "kamilius",
             "perso": "Alistar",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 3,
@@ -8955,6 +9481,7 @@
           {
             "joueur": "ragner",
             "perso": "Kennen",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -8968,6 +9495,7 @@
           {
             "joueur": "white",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 13,
               "morts": 5,
@@ -8983,6 +9511,7 @@
           {
             "joueur": "Deadly",
             "perso": "Draven",
+            "role": "Bot",
             "stats": {
               "kills": 9,
               "morts": 5,
@@ -8996,6 +9525,7 @@
           {
             "joueur": "Hadess",
             "perso": "Viego",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 8,
@@ -9009,6 +9539,7 @@
           {
             "joueur": "OMON",
             "perso": "Syndra",
+            "role": "Mid",
             "stats": {
               "kills": 5,
               "morts": 10,
@@ -9022,6 +9553,7 @@
           {
             "joueur": "PatkicaA",
             "perso": "Dr. Mundo",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -9035,6 +9567,7 @@
           {
             "joueur": "Raito",
             "perso": "Leona",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 7,
@@ -9060,7 +9593,8 @@
         "url": "https://lol.fandom.com/wiki/Coupe_de_France_2024",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Round 2 match 8"
   },
   {
     "id": "ps-1041378",
@@ -9087,6 +9621,7 @@
           {
             "joueur": "bao",
             "perso": "Miss Fortune",
+            "role": "Bot",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -9100,6 +9635,7 @@
           {
             "joueur": "eika",
             "perso": "Varus",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 4,
@@ -9113,6 +9649,7 @@
           {
             "joueur": "kamilius",
             "perso": "Rell",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 8,
@@ -9126,6 +9663,7 @@
           {
             "joueur": "ragner",
             "perso": "Cassiopeia",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -9139,6 +9677,7 @@
           {
             "joueur": "white",
             "perso": "Maokai",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 5,
@@ -9154,6 +9693,7 @@
           {
             "joueur": "Czajek",
             "perso": "Viktor",
+            "role": "Mid",
             "stats": {
               "kills": 4,
               "morts": 1,
@@ -9167,6 +9707,7 @@
           {
             "joueur": "Daglas",
             "perso": "Skarner",
+            "role": "Jungle",
             "stats": {
               "kills": 3,
               "morts": 0,
@@ -9180,6 +9721,7 @@
           {
             "joueur": "Jopa",
             "perso": "Ashe",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 0,
@@ -9193,6 +9735,7 @@
           {
             "joueur": "Naak Nako",
             "perso": "Yone",
+            "role": "Top",
             "stats": {
               "kills": 8,
               "morts": 0,
@@ -9206,6 +9749,7 @@
           {
             "joueur": "Stend",
             "perso": "Alistar",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -9226,6 +9770,7 @@
           {
             "joueur": "bao",
             "perso": "Ziggs",
+            "role": "Bot",
             "stats": {
               "kills": 8,
               "morts": 2,
@@ -9239,6 +9784,7 @@
           {
             "joueur": "eika",
             "perso": "Orianna",
+            "role": "Mid",
             "stats": {
               "kills": 0,
               "morts": 8,
@@ -9252,6 +9798,7 @@
           {
             "joueur": "kamilius",
             "perso": "Leona",
+            "role": "Support",
             "stats": {
               "kills": 1,
               "morts": 9,
@@ -9265,6 +9812,7 @@
           {
             "joueur": "ragner",
             "perso": "Renekton",
+            "role": "Top",
             "stats": {
               "kills": 1,
               "morts": 4,
@@ -9278,6 +9826,7 @@
           {
             "joueur": "white",
             "perso": "Viego",
+            "role": "Jungle",
             "stats": {
               "kills": 6,
               "morts": 7,
@@ -9293,6 +9842,7 @@
           {
             "joueur": "Czajek",
             "perso": "Kog'Maw",
+            "role": "Mid",
             "stats": {
               "kills": 3,
               "morts": 4,
@@ -9306,6 +9856,7 @@
           {
             "joueur": "Daglas",
             "perso": "Jarvan IV",
+            "role": "Jungle",
             "stats": {
               "kills": 7,
               "morts": 3,
@@ -9319,6 +9870,7 @@
           {
             "joueur": "Jopa",
             "perso": "Kai'Sa",
+            "role": "Bot",
             "stats": {
               "kills": 10,
               "morts": 1,
@@ -9332,6 +9884,7 @@
           {
             "joueur": "Naak Nako",
             "perso": "Aurora",
+            "role": "Top",
             "stats": {
               "kills": 7,
               "morts": 6,
@@ -9345,6 +9898,7 @@
           {
             "joueur": "Stend",
             "perso": "Nautilus",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 2,
@@ -9365,6 +9919,7 @@
           {
             "joueur": "bao",
             "perso": "Hwei",
+            "role": "Bot",
             "stats": {
               "kills": 4,
               "morts": 4,
@@ -9378,6 +9933,7 @@
           {
             "joueur": "eika",
             "perso": "Yone",
+            "role": "Mid",
             "stats": {
               "kills": 2,
               "morts": 5,
@@ -9391,6 +9947,7 @@
           {
             "joueur": "kamilius",
             "perso": "Alistar",
+            "role": "Support",
             "stats": {
               "kills": 0,
               "morts": 3,
@@ -9404,6 +9961,7 @@
           {
             "joueur": "ragner",
             "perso": "Gangplank",
+            "role": "Top",
             "stats": {
               "kills": 4,
               "morts": 5,
@@ -9417,6 +9975,7 @@
           {
             "joueur": "white",
             "perso": "Sejuani",
+            "role": "Jungle",
             "stats": {
               "kills": 0,
               "morts": 7,
@@ -9432,6 +9991,7 @@
           {
             "joueur": "Czajek",
             "perso": "Vex",
+            "role": "Mid",
             "stats": {
               "kills": 1,
               "morts": 2,
@@ -9445,6 +10005,7 @@
           {
             "joueur": "Daglas",
             "perso": "Vi",
+            "role": "Jungle",
             "stats": {
               "kills": 6,
               "morts": 1,
@@ -9458,6 +10019,7 @@
           {
             "joueur": "Jopa",
             "perso": "Nilah",
+            "role": "Bot",
             "stats": {
               "kills": 5,
               "morts": 2,
@@ -9471,6 +10033,7 @@
           {
             "joueur": "Naak Nako",
             "perso": "Jax",
+            "role": "Top",
             "stats": {
               "kills": 9,
               "morts": 4,
@@ -9484,6 +10047,7 @@
           {
             "joueur": "Stend",
             "perso": "Senna",
+            "role": "Support",
             "stats": {
               "kills": 3,
               "morts": 1,
@@ -9509,7 +10073,8 @@
         "url": "https://lol.fandom.com/wiki/Coupe_de_France_2024",
         "lu": "2026-12-19"
       }
-    ]
+    ],
+    "phase": "Quarterfinal 4"
   },
   {
     "id": "ps-1087174",

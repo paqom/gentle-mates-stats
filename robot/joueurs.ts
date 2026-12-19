@@ -3,7 +3,7 @@
 import type { Joueur, Match } from '../src/lib/schema.ts';
 
 const pseudoDe = (lien: string) => lien.replace(/\s*\(.*\)\s*$/, '').trim(); // « BAO (Jeong Hyeon-woo) » → « BAO »
-const slug = (t: string) =>
+export const slug = (t: string) =>
 	t
 		.normalize('NFD')
 		.replace(/[\u0300-\u036f]/g, '')

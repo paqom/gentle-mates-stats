@@ -64,10 +64,10 @@ export async function executer(o: {
 			journal.push(`${equipe.id} : lecture des résultats impossible (${(e as Error).message})`);
 			continue;
 		}
-		// Un événement déjà connu n'est jamais réécrit (son niveau est choisi à la main).
+		// Un événement déjà connu n'est jamais réécrit (nom, niveau choisis à la main) : seules ses infos manquantes sont complétées.
 		// Seulement les événements où un match gardé a eu lieu.
 		const utiles = new Set(collecte.matchs.map((m) => m.evenement));
-		for (const evt of collecte.evenements) if (utiles.has(evt.id) && !evenements.has(evt.id)) evenements.set(evt.id, evt);
+		for (const evt of collecte.evenements) if (utiles.has(evt.id)) evenements.set(evt.id, { ...evt, ...evenements.get(evt.id) });
 
 		let autres: Match[] = [];
 		if (equipe.jeu === 'lol' && equipe.ids.leaguepedia) {

@@ -20,6 +20,32 @@ export function nomEquipe(e: Equipe): string {
 	return e.division ? `${JEUX[e.jeu].nom} · ${e.division}` : JEUX[e.jeu].nom;
 }
 
+const NOMS_COURTS: Record<string, [string, string]> = {
+	'gm-val': ['VALORANT', 'VAL'],
+	'gm-val-gc': ['Game Changers', 'GC'],
+	'gm-rl': ['Rocket League', 'RL'],
+	'gm-cod': ['Call of Duty', 'CoD'],
+	'gm-cod-la': ['CoD · LA Guerrillas M8', 'LA'],
+	'gm-cod-ewc': ['CoD · Esports World Cup', 'EWC'],
+	'gm-lol': ['League of Legends', 'LoL'],
+};
+export const nomCourt = (e: Equipe): string => NOMS_COURTS[e.id]?.[0] ?? nomEquipe(e);
+export const abrege = (e: Equipe): string => NOMS_COURTS[e.id]?.[1] ?? JEUX[e.jeu].court;
+export const estArchive = (e: Equipe): boolean => !!e.fin && e.fin < new Date().toISOString().slice(0, 10);
+
+/** Dernière saison jouée par l'équipe (sa page par défaut). */
+export function derniereSaison(id: string): number | null {
+	const ans = matchsEquipe(id).map(annee);
+	return ans.length ? Math.max(...ans) : null;
+}
+
+/** Équipes du menu : celles qui ont au moins un match, actives d'abord. */
+export function equipesMenu() {
+	return donnees()
+		.equipes.filter((e) => derniereSaison(e.id) !== null)
+		.map((e) => ({ id: e.id, nom: nomCourt(e), abrege: abrege(e), archive: estArchive(e), href: `/jeux/${e.id}/${derniereSaison(e.id)}/` }));
+}
+
 export function joueur(idOuPseudo: string): { pseudo: string; lien?: string } {
 	const j = donnees().joueurs.find((x) => x.id === idOuPseudo);
 	return j ? { pseudo: j.pseudo, lien: `/joueurs/${j.id}/` } : { pseudo: idOuPseudo };

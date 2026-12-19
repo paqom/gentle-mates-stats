@@ -50,12 +50,14 @@ test('nouvel événement ajouté, événement existant jamais réécrit', async 
 	const d = copie();
 	try {
 		const evt = { id: 'val-champions-2025', jeu: 'valorant' as const, nom: 'Champions 2025', debut: '2025-08-01', niveau: 'autre' as const };
-		const modifie = { id: 'val-masters-2025', jeu: 'valorant' as const, nom: 'Nom changé', debut: '2025-06-01', niveau: 'autre' as const };
+		const modifie = { id: 'val-masters-2025', jeu: 'valorant' as const, nom: 'Nom changé', debut: '2025-06-01', niveau: 'autre' as const, tier: 's' as const };
 		const m: Match = { ...nouveau, id: 'ps-23', date: '2025-08-02T15:00:00Z', evenement: 'val-champions-2025' };
-		await executer({ dossier: d, maintenant: NUIT, resultats: async (e) => (e.id === 'gm-val' ? { matchs: [m, nouveau], evenements: [evt, modifie] } : { matchs: [], evenements: [] }) });
+		const m2: Match = { ...nouveau, id: 'ps-24' };
+		await executer({ dossier: d, maintenant: NUIT, resultats: async (e) => (e.id === 'gm-val' ? { matchs: [m, nouveau, m2], evenements: [evt, modifie] } : { matchs: [], evenements: [] }) });
 		const evts = chargerDonnees(d).evenements;
 		assert.ok(evts.some((e) => e.id === 'val-champions-2025'));
 		assert.equal(evts.find((e) => e.id === 'val-masters-2025')!.nom, 'Masters Test 2025');
+		assert.equal(evts.find((e) => e.id === 'val-masters-2025')!.tier, 's'); // une info manquante est complétée
 	} finally {
 		rmSync(d, { recursive: true });
 	}

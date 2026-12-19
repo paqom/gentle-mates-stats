@@ -5,7 +5,8 @@
     "nom": "RLCS EU Major 1: Open Qualifier 1 2024",
     "debut": "2024-02-09",
     "fin": "2024-02-11",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s7245",
@@ -13,7 +14,8 @@
     "nom": "RLCS EU Major 1: Open Qualifier 2 2024",
     "debut": "2024-02-23",
     "fin": "2024-02-25",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s7291",
@@ -21,7 +23,8 @@
     "nom": "RLCS EU Major 1: Open Qualifier 3 2024",
     "debut": "2024-03-08",
     "fin": "2024-03-10",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s7365",
@@ -29,7 +32,8 @@
     "nom": "RLCS Major Copenhagen season 1 2024",
     "debut": "2024-03-28",
     "fin": "2024-03-31",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s7476",
@@ -37,7 +41,8 @@
     "nom": "RLCS EU Major 2: Open Qualifier 4 2024",
     "debut": "2024-05-03",
     "fin": "2024-05-05",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s7527",
@@ -45,7 +50,8 @@
     "nom": "RLCS EU Major 2: Open Qualifier 5 2024",
     "debut": "2024-05-17",
     "fin": "2024-05-19",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s7568",
@@ -53,7 +59,8 @@
     "nom": "RLCS EU Major 2: Open Qualifier 6 2024",
     "debut": "2024-05-31",
     "fin": "2024-06-02",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s7629",
@@ -61,7 +68,8 @@
     "nom": "RLCS Major London season 2 2024",
     "debut": "2024-06-20",
     "fin": "2024-06-23",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s7829",
@@ -69,7 +77,8 @@
     "nom": "Esports World Cup 2024",
     "debut": "2024-08-22",
     "fin": "2024-08-25",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s7907",
@@ -77,7 +86,8 @@
     "nom": "RLCS World Championship 2024",
     "debut": "2024-09-10",
     "fin": "2024-09-16",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s8874",
@@ -85,7 +95,8 @@
     "nom": "RLCS EU Birmingham Major: Open Qualifier 1 2025",
     "debut": "2025-01-10",
     "fin": "2025-01-12",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s8881",
@@ -93,7 +104,8 @@
     "nom": "RLCS EU Birmingham Major: Open Qualifier 2 2025",
     "debut": "2025-01-31",
     "fin": "2025-02-02",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s9085",
@@ -101,7 +113,8 @@
     "nom": "RLCS EU Birmingham Major: Open Qualifier 3 2025",
     "debut": "2025-02-21",
     "fin": "2025-02-23",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s9300",
@@ -109,7 +122,8 @@
     "nom": "RLCS EU Raleigh Major: Open 4 2025",
     "debut": "2025-05-03",
     "fin": "2025-05-04",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s9322",
@@ -117,7 +131,8 @@
     "nom": "RLCS EU Raleigh Major: Open 5 2025",
     "debut": "2025-05-16",
     "fin": "2025-05-18",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s9356",
@@ -125,7 +140,8 @@
     "nom": "RLCS EU Raleigh Major: Open 6 2025",
     "debut": "2025-05-30",
     "fin": "2025-06-01",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s9420",
@@ -133,7 +149,8 @@
     "nom": "RLCS Major Raleigh 2025",
     "debut": "2025-06-26",
     "fin": "2025-06-29",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s9830",
@@ -141,7 +158,8 @@
     "nom": "Coupe de France Slash Finals 2025",
     "debut": "2025-11-01",
     "fin": "2025-11-01",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "b"
   },
   {
     "id": "ps-s9888",
@@ -149,7 +167,8 @@
     "nom": "RLCS EU Major 1: Open Qualifier 1 2025",
     "debut": "2025-11-21",
     "fin": "2025-12-05",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s10122",
@@ -157,7 +176,8 @@
     "nom": "RLCS EU Boston Major: Open 2 2026",
     "debut": "2026-01-16",
     "fin": "2026-01-18",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s10173",
@@ -165,7 +185,8 @@
     "nom": "RLCS EU Boston Major: Open 3 2026",
     "debut": "2026-01-30",
     "fin": "2026-02-01",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s10221",
@@ -173,7 +194,8 @@
     "nom": "RLCS Major Boston 2026",
     "debut": "2026-02-19",
     "fin": "2026-02-22",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10508",
@@ -181,7 +203,8 @@
     "nom": "RLCS EU Paris: Open 5 2026",
     "debut": "2026-04-09",
     "fin": "2026-04-12",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s10529",
@@ -189,7 +212,8 @@
     "nom": "RLCS EU Paris: Open 6 2026",
     "debut": "2026-04-24",
     "fin": "2026-04-26",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "a"
   },
   {
     "id": "ps-s10608",
@@ -197,7 +221,8 @@
     "nom": "RLCS Major Paris 2026",
     "debut": "2026-05-20",
     "fin": "2026-05-24",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10850",
@@ -205,7 +230,8 @@
     "nom": "Esports World Cup 2026",
     "debut": "2026-08-12",
     "fin": "2026-08-16",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s10903",
@@ -213,7 +239,8 @@
     "nom": "RLCS World Championship 2026",
     "debut": "2026-09-15",
     "fin": "2026-09-20",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   },
   {
     "id": "ps-s11262",
@@ -221,6 +248,7 @@
     "nom": "RLCS Club Championship Kick-Off 2027",
     "debut": "2026-12-09",
     "fin": "2026-12-13",
-    "niveau": "autre"
+    "niveau": "autre",
+    "tier": "s"
   }
 ]

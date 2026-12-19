@@ -1,5 +1,49 @@
 [
   {
+    "id": "04",
+    "pseudo": "04",
+    "pays": "US",
+    "equipe": "gm-cod",
+    "ids": {
+      "pandascore": 53813
+    }
+  },
+  {
+    "id": "abuzah",
+    "pseudo": "Abuzah",
+    "pays": "BE",
+    "equipe": "gm-cod",
+    "photo": {
+      "src": "/joueurs/abuzah.webp",
+      "credit": "PandaScore"
+    },
+    "ids": {
+      "pandascore": 46439
+    }
+  },
+  {
+    "id": "alfajer",
+    "pseudo": "Alfajer",
+    "pays": "TR",
+    "equipe": "gm-val",
+    "ids": {
+      "pandascore": 36044
+    }
+  },
+  {
+    "id": "atow",
+    "pseudo": "Atow.",
+    "pays": "BE",
+    "equipe": "gm-rl",
+    "photo": {
+      "src": "/joueurs/atow.webp",
+      "credit": "PandaScore"
+    },
+    "ids": {
+      "pandascore": 38525
+    }
+  },
+  {
     "id": "bao",
     "pseudo": "BAO",
     "ids": {
@@ -7,10 +51,45 @@
     }
   },
   {
+    "id": "berryx",
+    "pseudo": "berryx",
+    "pays": "TR",
+    "equipe": "gm-val-gc",
+    "ids": {
+      "pandascore": 56125
+    }
+  },
+  {
+    "id": "boaster",
+    "pseudo": "Boaster",
+    "pays": "GB",
+    "equipe": "gm-val",
+    "photo": {
+      "src": "/joueurs/boaster.webp",
+      "credit": "PandaScore"
+    },
+    "ids": {
+      "pandascore": 32688
+    }
+  },
+  {
     "id": "comp",
     "pseudo": "Comp",
     "ids": {
       "leaguepedia": "Comp"
+    }
+  },
+  {
+    "id": "drazah",
+    "pseudo": "Drazah",
+    "pays": "US",
+    "equipe": "gm-cod",
+    "photo": {
+      "src": "/joueurs/drazah.webp",
+      "credit": "PandaScore"
+    },
+    "ids": {
+      "pandascore": 29296
     }
   },
   {
@@ -35,6 +114,19 @@
     }
   },
   {
+    "id": "joedeceives",
+    "pseudo": "JoeDeceives",
+    "pays": "US",
+    "equipe": "gm-cod",
+    "photo": {
+      "src": "/joueurs/joedeceives.webp",
+      "credit": "PandaScore"
+    },
+    "ids": {
+      "pandascore": 46434
+    }
+  },
+  {
     "id": "kamilius",
     "pseudo": "kamilius",
     "ids": {
@@ -42,10 +134,50 @@
     }
   },
   {
+    "id": "kozzy",
+    "pseudo": "kozzy",
+    "pays": "RO",
+    "equipe": "gm-val",
+    "ids": {
+      "pandascore": 64302
+    }
+  },
+  {
+    "id": "magnum",
+    "pseudo": "Magnum",
+    "pays": "CZ",
+    "equipe": "gm-val",
+    "photo": {
+      "src": "/joueurs/magnum.webp",
+      "credit": "PandaScore"
+    },
+    "ids": {
+      "pandascore": 33986
+    }
+  },
+  {
+    "id": "marti",
+    "pseudo": "Marti",
+    "pays": "PL",
+    "equipe": "gm-val-gc",
+    "ids": {
+      "pandascore": 41446
+    }
+  },
+  {
     "id": "mireu",
     "pseudo": "Mireu",
     "ids": {
       "leaguepedia": "Mireu"
+    }
+  },
+  {
+    "id": "nami",
+    "pseudo": "Nami",
+    "pays": "FR",
+    "equipe": "gm-val-gc",
+    "ids": {
+      "pandascore": 44834
     }
   },
   {
@@ -63,10 +195,71 @@
     }
   },
   {
+    "id": "ruxic",
+    "pseudo": "Ruxic",
+    "pays": "TR",
+    "equipe": "gm-val",
+    "photo": {
+      "src": "/joueurs/ruxic.webp",
+      "credit": "PandaScore"
+    },
+    "ids": {
+      "pandascore": 45522
+    }
+  },
+  {
+    "id": "safiaa",
+    "pseudo": "safiaa",
+    "pays": "DZ",
+    "equipe": "gm-val-gc",
+    "ids": {
+      "pandascore": 52811
+    }
+  },
+  {
+    "id": "vatira",
+    "pseudo": "Vatira",
+    "pays": "FR",
+    "equipe": "gm-rl",
+    "photo": {
+      "src": "/joueurs/vatira.webp",
+      "credit": "PandaScore"
+    },
+    "ids": {
+      "pandascore": 37364
+    }
+  },
+  {
+    "id": "wens",
+    "pseudo": "Wens",
+    "pays": "TR",
+    "equipe": "gm-val-gc",
+    "photo": {
+      "src": "/joueurs/wens.webp",
+      "credit": "PandaScore"
+    },
+    "ids": {
+      "pandascore": 44885
+    }
+  },
+  {
     "id": "white",
     "pseudo": "White",
     "ids": {
       "leaguepedia": "White (Aslan Panglose)"
+    }
+  },
+  {
+    "id": "zen",
+    "pseudo": "zen",
+    "pays": "FR",
+    "equipe": "gm-rl",
+    "photo": {
+      "src": "/joueurs/zen.webp",
+      "credit": "PandaScore"
+    },
+    "ids": {
+      "pandascore": 29079
     }
   },
   {

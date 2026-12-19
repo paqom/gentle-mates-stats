@@ -30,7 +30,7 @@ test('map non jouée (2-0 en BO3) : absente', () => {
 test('événement : la série PandaScore, niveau « autre » à choisir à la main', () => {
 	const r = un(101)!;
 	assert.equal(r.match.evenement, 'ps-s7001');
-	assert.deepEqual(r.evenement, { id: 'ps-s7001', jeu: 'valorant', nom: 'Circuit Fictif Étape 2 2026', debut: '2026-07-01', fin: '2026-08-20', niveau: 'autre' });
+	assert.deepEqual(r.evenement, { id: 'ps-s7001', jeu: 'valorant', nom: 'Circuit Fictif Étape 2 2026', debut: '2026-07-01', fin: '2026-08-20', niveau: 'autre', tier: 'a' });
 	assert.equal(un(102)!.evenement.nom, 'Circuit Fictif Ligue Fictive 2026'); // nom de la ligue ajouté s'il manque
 });
 
@@ -79,4 +79,10 @@ test('plus de 100 matchs : toutes les pages sont lues', async () => {
 	const c = await lireResultatsPandaScore(equipe, '2023-04-01', 'X', fetchFn as typeof fetch, new Date('2026-12-19T00:00:00Z'));
 	assert.deepEqual(pages, ['1', '2']);
 	assert.equal(c.matchs.length, 101);
+});
+
+test('phase du match et niveau du tournoi conservés', () => {
+	assert.equal(un(101)!.match.phase, 'Grand final');
+	assert.equal(un(102)!.match.phase, undefined); // « GM vs FIC » : pas de phase
+	assert.equal(un(101)!.evenement.tier, 'a');
 });

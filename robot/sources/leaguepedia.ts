@@ -85,7 +85,7 @@ function participation(l: Ligne, minutes: number, joueurs: Joueur[]): Participat
 	}
 	for (const [k, v] of Object.entries(stats)) if (!Number.isFinite(v)) delete stats[k];
 	const connu = joueurs.find((j) => j.ids.leaguepedia === l.Link);
-	return { joueur: connu?.id ?? l.Link, perso: l.Champion || undefined, stats };
+	return { joueur: connu?.id ?? l.Link, perso: l.Champion || undefined, ...(l.Role ? { role: l.Role } : {}), stats };
 }
 
 /** Le match tel que Leaguepedia le décrit, seulement si la série y est complète. */

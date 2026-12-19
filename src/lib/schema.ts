@@ -47,6 +47,7 @@ const stats = z.record(z.string().regex(/^[a-z_]+$/), z.number().finite());
 export const ParticipationSchema = z.object({
 	joueur: texte,
 	perso: texte.optional(),
+	role: texte.optional(),
 	stats,
 });
 export type Participation = z.infer<typeof ParticipationSchema>;
@@ -102,6 +103,7 @@ export const EvenementSchema = z.object({
 	debut: date,
 	fin: date.optional(),
 	niveau: z.enum(['majeur', 'regional', 'qualif', 'autre']),
+	tier: z.enum(['s', 'a', 'b', 'c', 'd']).optional(), // niveau du tournoi selon PandaScore (s = le plus haut)
 	gains: z
 		.object({
 			montant: z.number().min(0),
@@ -130,7 +132,10 @@ export const JoueurSchema = z.object({
 	id,
 	pseudo: texte,
 	nom: texte.optional(),
-	pays: texte.optional(),
+	pays: z.string().regex(/^[A-Z]{2}$/).optional(),
+	equipe: id.optional(), // équipe Gentle Mates actuelle
+	role: texte.optional(),
+	photo: z.object({ src: z.string().regex(/^\/joueurs\/[a-z0-9-]+\.webp$/), credit: texte }).optional(),
 	ids: idsSources,
 });
 export type Joueur = z.infer<typeof JoueurSchema>;
