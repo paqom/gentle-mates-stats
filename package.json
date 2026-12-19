@@ -1,0 +1,22 @@
+{
+	"name": "gentle-mates-stats",
+	"type": "module",
+	"version": "0.1.0",
+	"private": true,
+	"engines": {
+		"node": ">=26"
+	},
+	"scripts": {
+		"dev": "astro dev",
+		"build": "astro build",
+		"preview": "astro preview",
+		"astro": "astro",
+		"test": "node --test --test-reporter=dot \"tests/**/*.test.ts\"",
+		"robot": "node robot/main.ts"
+	},
+	"dependencies": {
+		"@fontsource/barlow": "^5.3.1",
+		"@fontsource/barlow-condensed": "^5.3.1",
+		"astro": "^7.5.2"
+	}
+}
