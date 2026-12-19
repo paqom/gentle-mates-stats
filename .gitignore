@@ -5,3 +5,6 @@ dist/
 robot-journal.txt
 .env*
 dist-test/
+
+# Documents de travail (conception, plan) : gardés en local, pas publiés
+docs/superpowers/
