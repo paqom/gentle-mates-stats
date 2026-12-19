@@ -8,6 +8,8 @@ Relevé le 19 décembre 2026. À relire si une source change ses conditions.
 - Offre « Fixture » gratuite, attribuée par défaut à la création du compte : calendrier et résultats des matchs. Les détails (maps, stats joueurs) sont dans les offres payantes (Historical et plus).
 - **§ 6.3** : PandaScore autorise à reproduire les données **sur son propre site, à titre d'information**, sans les commercialiser. Il est **interdit de donner un accès direct** à leur base, à leur API, ou à une partie du site pandascore.co (en particulier les adresses de leur application) → sur notre site, « PandaScore » est cité **sans lien**.
 - **§ 6.4** : interdit de transmettre les données brutes telles quelles à un tiers, gratuitement ou non → on ne publie que nos fichiers normalisés (date, adversaire, score, gagnant de chaque map), jamais les réponses brutes de l'API. ⚠️ Point à trancher avec le propriétaire du site avant de rendre le dépôt public (voir le plan, Task 13).
+- Constaté le 19/12/2026 avec l'offre gratuite : date, adversaire, score, gagnant et durée de chaque map ; **pas le nom des maps** ni les stats joueurs. Limite : 1 000 requêtes par heure.
+- Les données de test (`tests/fixtures/pandascore/`) ont la forme des vraies réponses mais des valeurs inventées : aucune réponse brute de PandaScore n'est dans le dépôt.
 - Le jeton d'accès est personnel : secret GitHub `PANDASCORE_TOKEN`, jamais dans le dépôt.
 - Rythme : le robot fait quelques requêtes par passage, 1 par seconde au plus.
 

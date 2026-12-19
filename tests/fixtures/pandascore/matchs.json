@@ -1,0 +1,850 @@
+[
+ {
+  "id": 101,
+  "name": "GM vs FIC",
+  "status": "finished",
+  "match_type": "best_of",
+  "number_of_games": 3,
+  "begin_at": "2026-07-29T17:16:06Z",
+  "scheduled_at": "2026-07-29T17:16:06Z",
+  "end_at": null,
+  "original_scheduled_at": "2026-07-29T17:16:06Z",
+  "forfeit": false,
+  "draw": false,
+  "rescheduled": false,
+  "live": {
+   "supported": false
+  },
+  "winner_id": 900001,
+  "winner_type": "Team",
+  "opponents": [
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 1,
+     "name": "Gentle Mates",
+     "acronym": "M8",
+     "location": "FR"
+    }
+   },
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 900001,
+     "name": "Équipe Fictive",
+     "acronym": "FIC",
+     "location": "EU"
+    }
+   }
+  ],
+  "results": [
+   {
+    "team_id": 1,
+    "score": 1
+   },
+   {
+    "team_id": 900001,
+    "score": 2
+   }
+  ],
+  "games": [
+   {
+    "id": 1011,
+    "position": 1,
+    "status": "finished",
+    "finished": true,
+    "complete": true,
+    "forfeit": false,
+    "length": 4336,
+    "winner": {
+     "id": 1,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 101
+   },
+   {
+    "id": 1012,
+    "position": 2,
+    "status": "finished",
+    "finished": true,
+    "complete": true,
+    "forfeit": false,
+    "length": 2360,
+    "winner": {
+     "id": 900001,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 101
+   },
+   {
+    "id": 1013,
+    "position": 3,
+    "status": "finished",
+    "finished": true,
+    "complete": true,
+    "forfeit": false,
+    "length": 2625,
+    "winner": {
+     "id": 900001,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 101
+   }
+  ],
+  "league": {
+   "id": 501,
+   "name": "Circuit Fictif",
+   "slug": "circuit-fictif"
+  },
+  "serie": {
+   "id": 7001,
+   "name": "Saison",
+   "full_name": "Circuit Fictif Étape 2 2026",
+   "year": 2026,
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-08-20T21:00:00Z",
+   "season": null
+  },
+  "tournament": {
+   "id": 8001,
+   "name": "Group Stage",
+   "tier": "a",
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-07-20T21:00:00Z",
+   "prizepool": null
+  },
+  "videogame": {
+   "id": 26,
+   "name": "Valorant",
+   "slug": "valorant"
+  }
+ },
+ {
+  "id": 102,
+  "name": "GM vs FIC",
+  "status": "finished",
+  "match_type": "best_of",
+  "number_of_games": 3,
+  "begin_at": "2026-07-31T15:05:30Z",
+  "scheduled_at": "2026-07-31T15:05:30Z",
+  "end_at": null,
+  "original_scheduled_at": "2026-07-31T15:05:30Z",
+  "forfeit": false,
+  "draw": false,
+  "rescheduled": false,
+  "live": {
+   "supported": false
+  },
+  "winner_id": 1,
+  "winner_type": "Team",
+  "opponents": [
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 1,
+     "name": "Gentle Mates",
+     "acronym": "M8",
+     "location": "FR"
+    }
+   },
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 900001,
+     "name": "Équipe Fictive",
+     "acronym": "FIC",
+     "location": "EU"
+    }
+   }
+  ],
+  "results": [
+   {
+    "team_id": 1,
+    "score": 2
+   },
+   {
+    "team_id": 900001,
+    "score": 0
+   }
+  ],
+  "games": [
+   {
+    "id": 1021,
+    "position": 1,
+    "status": "finished",
+    "finished": true,
+    "complete": true,
+    "forfeit": false,
+    "length": 2467,
+    "winner": {
+     "id": 1,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 102
+   },
+   {
+    "id": 1022,
+    "position": 2,
+    "status": "finished",
+    "finished": true,
+    "complete": true,
+    "forfeit": false,
+    "length": 2240,
+    "winner": {
+     "id": 1,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 102
+   },
+   {
+    "id": 1023,
+    "position": 3,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 102
+   }
+  ],
+  "league": {
+   "id": 501,
+   "name": "Circuit Fictif",
+   "slug": "circuit-fictif"
+  },
+  "serie": {
+   "id": 7001,
+   "name": "Saison",
+   "full_name": "Ligue Fictive 2026",
+   "year": 2026,
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-08-20T21:00:00Z",
+   "season": null
+  },
+  "tournament": {
+   "id": 8001,
+   "name": "Group Stage",
+   "tier": "a",
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-07-20T21:00:00Z",
+   "prizepool": null
+  },
+  "videogame": {
+   "id": 26,
+   "name": "Valorant",
+   "slug": "valorant"
+  }
+ },
+ {
+  "id": 103,
+  "name": "GM vs FIC",
+  "status": "not_started",
+  "match_type": "best_of",
+  "number_of_games": 3,
+  "begin_at": "2026-12-19T16:00:00Z",
+  "scheduled_at": "2026-12-19T16:00:00Z",
+  "end_at": null,
+  "original_scheduled_at": "2026-12-19T16:00:00Z",
+  "forfeit": false,
+  "draw": false,
+  "rescheduled": false,
+  "live": {
+   "supported": false
+  },
+  "winner_id": null,
+  "winner_type": "Team",
+  "opponents": [
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 1,
+     "name": "Gentle Mates",
+     "acronym": "M8",
+     "location": "FR"
+    }
+   },
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 900001,
+     "name": "Équipe Fictive",
+     "acronym": "FIC",
+     "location": "EU"
+    }
+   }
+  ],
+  "results": [
+   {
+    "team_id": 1,
+    "score": 0
+   },
+   {
+    "team_id": 900001,
+    "score": 0
+   }
+  ],
+  "games": [
+   {
+    "id": 1031,
+    "position": 1,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 103
+   },
+   {
+    "id": 1032,
+    "position": 2,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 103
+   },
+   {
+    "id": 1033,
+    "position": 3,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 103
+   }
+  ],
+  "league": {
+   "id": 501,
+   "name": "Circuit Fictif",
+   "slug": "circuit-fictif"
+  },
+  "serie": {
+   "id": 7001,
+   "name": "Saison",
+   "full_name": "Ligue Fictive 2026",
+   "year": 2026,
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-08-20T21:00:00Z",
+   "season": null
+  },
+  "tournament": {
+   "id": 8001,
+   "name": "Group Stage",
+   "tier": "a",
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-07-20T21:00:00Z",
+   "prizepool": null
+  },
+  "videogame": {
+   "id": 26,
+   "name": "Valorant",
+   "slug": "valorant"
+  }
+ },
+ {
+  "id": 104,
+  "name": "GM vs FIC",
+  "status": "canceled",
+  "match_type": "best_of",
+  "number_of_games": 3,
+  "begin_at": null,
+  "scheduled_at": null,
+  "end_at": null,
+  "original_scheduled_at": null,
+  "forfeit": false,
+  "draw": false,
+  "rescheduled": false,
+  "live": {
+   "supported": false
+  },
+  "winner_id": null,
+  "winner_type": "Team",
+  "opponents": [
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 1,
+     "name": "Gentle Mates",
+     "acronym": "M8",
+     "location": "FR"
+    }
+   },
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 900001,
+     "name": "Équipe Fictive",
+     "acronym": "FIC",
+     "location": "EU"
+    }
+   }
+  ],
+  "results": [
+   {
+    "team_id": 1,
+    "score": 0
+   },
+   {
+    "team_id": 900001,
+    "score": 0
+   }
+  ],
+  "games": [
+   {
+    "id": 1041,
+    "position": 1,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 104
+   },
+   {
+    "id": 1042,
+    "position": 2,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 104
+   },
+   {
+    "id": 1043,
+    "position": 3,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 104
+   }
+  ],
+  "league": {
+   "id": 501,
+   "name": "Circuit Fictif",
+   "slug": "circuit-fictif"
+  },
+  "serie": {
+   "id": 7001,
+   "name": "Saison",
+   "full_name": "Ligue Fictive 2026",
+   "year": 2026,
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-08-20T21:00:00Z",
+   "season": null
+  },
+  "tournament": {
+   "id": 8001,
+   "name": "Group Stage",
+   "tier": "a",
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-07-20T21:00:00Z",
+   "prizepool": null
+  },
+  "videogame": {
+   "id": 26,
+   "name": "Valorant",
+   "slug": "valorant"
+  }
+ },
+ {
+  "id": 105,
+  "name": "GM vs FIC",
+  "status": "running",
+  "match_type": "best_of",
+  "number_of_games": 3,
+  "begin_at": "2026-12-19T12:00:00Z",
+  "scheduled_at": "2026-12-19T12:00:00Z",
+  "end_at": null,
+  "original_scheduled_at": "2026-12-19T12:00:00Z",
+  "forfeit": false,
+  "draw": false,
+  "rescheduled": false,
+  "live": {
+   "supported": false
+  },
+  "winner_id": null,
+  "winner_type": "Team",
+  "opponents": [
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 1,
+     "name": "Gentle Mates",
+     "acronym": "M8",
+     "location": "FR"
+    }
+   },
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 900001,
+     "name": "Équipe Fictive",
+     "acronym": "FIC",
+     "location": "EU"
+    }
+   }
+  ],
+  "results": [
+   {
+    "team_id": 1,
+    "score": 1
+   },
+   {
+    "team_id": 900001,
+    "score": 0
+   }
+  ],
+  "games": [
+   {
+    "id": 1051,
+    "position": 1,
+    "status": "finished",
+    "finished": true,
+    "complete": true,
+    "forfeit": false,
+    "length": 2000,
+    "winner": {
+     "id": 1,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 105
+   },
+   {
+    "id": 1052,
+    "position": 2,
+    "status": "running",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 105
+   },
+   {
+    "id": 1053,
+    "position": 3,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 105
+   }
+  ],
+  "league": {
+   "id": 501,
+   "name": "Circuit Fictif",
+   "slug": "circuit-fictif"
+  },
+  "serie": {
+   "id": 7001,
+   "name": "Saison",
+   "full_name": "Ligue Fictive 2026",
+   "year": 2026,
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-08-20T21:00:00Z",
+   "season": null
+  },
+  "tournament": {
+   "id": 8001,
+   "name": "Group Stage",
+   "tier": "a",
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-07-20T21:00:00Z",
+   "prizepool": null
+  },
+  "videogame": {
+   "id": 26,
+   "name": "Valorant",
+   "slug": "valorant"
+  }
+ },
+ {
+  "id": 106,
+  "name": "GM vs FIC",
+  "status": "finished",
+  "match_type": "best_of",
+  "number_of_games": 3,
+  "begin_at": "2026-07-30T12:00:00Z",
+  "scheduled_at": "2026-07-30T12:00:00Z",
+  "end_at": null,
+  "original_scheduled_at": "2026-07-30T12:00:00Z",
+  "forfeit": true,
+  "draw": false,
+  "rescheduled": false,
+  "live": {
+   "supported": false
+  },
+  "winner_id": 1,
+  "winner_type": "Team",
+  "opponents": [
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 1,
+     "name": "Gentle Mates",
+     "acronym": "M8",
+     "location": "FR"
+    }
+   },
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 900001,
+     "name": "Équipe Fictive",
+     "acronym": "FIC",
+     "location": "EU"
+    }
+   }
+  ],
+  "results": [
+   {
+    "team_id": 1,
+    "score": 2
+   },
+   {
+    "team_id": 900001,
+    "score": 0
+   }
+  ],
+  "games": [
+   {
+    "id": 1061,
+    "position": 1,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 106
+   },
+   {
+    "id": 1062,
+    "position": 2,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 106
+   },
+   {
+    "id": 1063,
+    "position": 3,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 106
+   }
+  ],
+  "league": {
+   "id": 501,
+   "name": "Circuit Fictif",
+   "slug": "circuit-fictif"
+  },
+  "serie": {
+   "id": 7001,
+   "name": "Saison",
+   "full_name": "Ligue Fictive 2026",
+   "year": 2026,
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-08-20T21:00:00Z",
+   "season": null
+  },
+  "tournament": {
+   "id": 8001,
+   "name": "Group Stage",
+   "tier": "a",
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-07-20T21:00:00Z",
+   "prizepool": null
+  },
+  "videogame": {
+   "id": 26,
+   "name": "Valorant",
+   "slug": "valorant"
+  }
+ },
+ {
+  "id": 107,
+  "name": "GM vs FIC",
+  "status": "not_started",
+  "match_type": "best_of",
+  "number_of_games": 3,
+  "begin_at": "2026-12-25T16:00:00Z",
+  "scheduled_at": "2026-12-25T16:00:00Z",
+  "end_at": null,
+  "original_scheduled_at": "2026-12-25T16:00:00Z",
+  "forfeit": false,
+  "draw": false,
+  "rescheduled": false,
+  "live": {
+   "supported": false
+  },
+  "winner_id": null,
+  "winner_type": "Team",
+  "opponents": [
+   {
+    "type": "Team",
+    "opponent": {
+     "id": 1,
+     "name": "Gentle Mates",
+     "acronym": "M8",
+     "location": "FR"
+    }
+   }
+  ],
+  "results": [
+   {
+    "team_id": 1,
+    "score": 0
+   }
+  ],
+  "games": [
+   {
+    "id": 1071,
+    "position": 1,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 107
+   },
+   {
+    "id": 1072,
+    "position": 2,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 107
+   },
+   {
+    "id": 1073,
+    "position": 3,
+    "status": "not_started",
+    "finished": false,
+    "complete": false,
+    "forfeit": false,
+    "length": null,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "winner_type": "Team",
+    "match_id": 107
+   }
+  ],
+  "league": {
+   "id": 501,
+   "name": "Circuit Fictif",
+   "slug": "circuit-fictif"
+  },
+  "serie": {
+   "id": 7001,
+   "name": "Saison",
+   "full_name": "Ligue Fictive 2026",
+   "year": 2026,
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-08-20T21:00:00Z",
+   "season": null
+  },
+  "tournament": {
+   "id": 8001,
+   "name": "Group Stage",
+   "tier": "a",
+   "begin_at": "2026-07-01T10:00:00Z",
+   "end_at": "2026-07-20T21:00:00Z",
+   "prizepool": null
+  },
+  "videogame": {
+   "id": 26,
+   "name": "Valorant",
+   "slug": "valorant"
+  }
+ }
+]
