@@ -1,0 +1,44 @@
+---
+import Base from '../../layouts/Base.astro';
+import { JEUX } from '../../lib/jeux.ts';
+import { donnees } from '../../lib/site.ts';
+
+const { joueurs, matchs } = donnees();
+// Jeux et nombre de games de chaque joueur (d'après les feuilles de match).
+const infos = joueurs.map((j) => {
+	const jeux = new Map<string, number>();
+	for (const m of matchs) for (const g of m.games) if (g.gm?.some((p) => p.joueur === j.id)) jeux.set(m.jeu, (jeux.get(m.jeu) ?? 0) + 1);
+	return { j, jeux: [...jeux] };
+});
+---
+<Base titre="Joueurs" rubrique="joueurs">
+	<div class="entete"><div><p class="sur-titre">Toutes les années</p><h1>Joueurs</h1></div><a class="bouton relief" href="/comparer/">Comparer deux joueurs</a></div>
+	{infos.length === 0 && <p class="creux carte">Les joueurs apparaîtront ici avec les premières feuilles de match détaillées.</p>}
+	<ul class="grille liste">
+		{infos.map(({ j, jeux }) => (
+			<li>
+				<a class="relief carte joueur" href={`/joueurs/${j.id}/`}>
+					<strong class="titre">{j.pseudo}</strong>
+					{j.nom && <span class="discret">{j.nom}</span>}
+					<span class="discret">{jeux.length ? jeux.map(([jeu, n]) => `${JEUX[jeu as keyof typeof JEUX].nom} · ${n} games`).join(' — ') : 'Pas encore de stats détaillées'}</span>
+				</a>
+			</li>
+		))}
+	</ul>
+</Base>
+<style>
+	.liste {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+	.joueur {
+		display: flex;
+		flex-direction: column;
+		gap: 0.2rem;
+		text-decoration: none;
+	}
+	.joueur .titre {
+		font-size: 1.3rem;
+	}
+</style>

@@ -1,0 +1,109 @@
+---
+import Base from '../layouts/Base.astro';
+import { JEUX } from '../lib/jeux.ts';
+import { JEUX_IDS } from '../lib/schema.ts';
+import { joueursDuJeu } from './donnees/joueurs-[jeu].json.ts';
+
+const jeux = JEUX_IDS.filter((j) => joueursDuJeu(j).length > 0);
+---
+<Base titre="Comparer" rubrique="comparer">
+	<div class="entete"><div><p class="sur-titre">Deux joueurs, même jeu</p><h1>Comparer</h1></div></div>
+	{jeux.length === 0 ? (
+		<p class="creux carte">Le comparateur s'ouvrira dès que des stats détaillées de joueurs seront disponibles.</p>
+	) : (
+		<div data-comparateur>
+			<div class="choix relief carte">
+				<label>Jeu<select class="creux" data-choix="jeu">{jeux.map((j) => <option value={j}>{JEUX[j].nom}</option>)}</select></label>
+				<label><span><span class="pastille-a" aria-hidden="true"></span>Joueur A</span><select class="creux" data-choix="a"></select></label>
+				<label><span><span class="pastille-b" aria-hidden="true"></span>Joueur B</span><select class="creux" data-choix="b"></select></label>
+			</div>
+			<p class="discret" data-etat aria-live="polite">Chargement…</p>
+			<figure class="relief carte radar-fig">
+				<svg data-radar viewBox="-170 -150 340 300" role="img" aria-label="Radar de comparaison"></svg>
+				<figcaption class="discret">Moyenne par game sur toute la carrière chez Gentle Mates. Chaque axe va de 0 à la meilleure des deux valeurs.</figcaption>
+			</figure>
+			<div class="relief carte defile">
+				<table class="tableau" data-tableau>
+					<thead><tr><th scope="col">Stat</th><th scope="col" data-nom="a">A</th><th scope="col" data-nom="b">B</th></tr></thead>
+					<tbody></tbody>
+				</table>
+			</div>
+			<p class="discret" data-manquants></p>
+			<button class="bouton relief" type="button" data-partage="comparaison">Partager en image</button>
+		</div>
+	)}
+	<noscript><p class="creux carte">Le comparateur a besoin de JavaScript.</p></noscript>
+</Base>
+<script>
+	import '../scripts/comparer.ts';
+</script>
+<style>
+	.choix {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+		gap: 1rem;
+	}
+	label {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		font-weight: 600;
+		font-size: 0.85rem;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+	}
+	select {
+		min-height: 2.75rem;
+		padding: 0 0.8rem;
+		border: 0;
+		border-radius: 0.8rem;
+		font: 500 1rem 'Barlow', sans-serif;
+		color: var(--texte);
+	}
+	.pastille-a,
+	.pastille-b {
+		display: inline-block;
+		width: 0.8rem;
+		height: 0.8rem;
+		border-radius: 50%;
+		margin-right: 0.4rem;
+	}
+	.pastille-a {
+		background: var(--serie-a);
+	}
+	.pastille-b {
+		background: var(--serie-b);
+	}
+	.radar-fig {
+		margin: 1.25rem 0;
+	}
+	[data-radar] {
+		width: 100%;
+		max-width: 30rem;
+		display: block;
+		margin: 0 auto;
+	}
+	:global(.radar-grille) {
+		fill: none;
+		stroke: var(--trait);
+	}
+	:global(.radar-label) {
+		fill: var(--texte-2);
+		font: 13px 'Barlow', sans-serif;
+	}
+	:global(.radar-a) {
+		fill: var(--serie-a);
+		fill-opacity: 0.18;
+		stroke: var(--serie-a);
+		stroke-width: 2;
+	}
+	:global(.radar-b) {
+		fill: var(--serie-b);
+		fill-opacity: 0.18;
+		stroke: var(--serie-b);
+		stroke-width: 2;
+	}
+	:global(.meilleur) {
+		font-weight: 600;
+	}
+</style>

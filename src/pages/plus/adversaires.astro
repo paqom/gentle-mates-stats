@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { dateCourte, donnees, matchsEquipe, nomEquipe, pourcent } from '../../lib/site.ts';
+import { faceAFace } from '../../lib/stats.ts';
+
+const blocs = donnees().equipes.map((e) => ({ e, lignes: faceAFace(matchsEquipe(e.id)) })).filter((b) => b.lignes.length);
+---
+<Base titre="Face-à-face" rubrique="plus">
+	<div class="entete"><div><p class="sur-titre">Toutes les saisons</p><h1>Face-à-face</h1></div></div>
+	{blocs.length === 0 && <p class="creux carte">Les face-à-face apparaîtront avec les premiers résultats.</p>}
+	{blocs.map(({ e, lignes }) => (
+		<section>
+			<h2>{nomEquipe(e)}</h2>
+			<div class="relief carte defile">
+				<table class="tableau">
+					<thead><tr><th scope="col">Adversaire</th><th scope="col">V</th><th scope="col">D</th><th scope="col">% victoires</th><th scope="col">Dernier match</th></tr></thead>
+					<tbody>{lignes.map((l) => <tr><td>{l.nom}</td><td>{l.v}</td><td>{l.d}</td><td>{pourcent(l.v / (l.v + l.d))}</td><td>{dateCourte(l.dernier)}</td></tr>)}</tbody>
+				</table>
+			</div>
+		</section>
+	))}
+</Base>

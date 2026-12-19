@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import { JEUX } from '../../lib/jeux.ts';
+import { donnees, joueur, matchsEquipe, nomEquipe } from '../../lib/site.ts';
+import { records } from '../../lib/stats.ts';
+
+const blocs = donnees().equipes.map((e) => ({ e, rs: records(matchsEquipe(e.id), e.jeu) })).filter((b) => b.rs.length);
+const fmt = (v: number) => v.toLocaleString('fr-FR', { maximumFractionDigits: 2 });
+---
+<Base titre="Records" rubrique="plus">
+	<div class="entete"><div><p class="sur-titre">Toutes les saisons</p><h1>Records</h1></div></div>
+	{blocs.length === 0 && <p class="creux carte">Les records apparaîtront avec les premiers résultats.</p>}
+	{blocs.map(({ e, rs }) => (
+		<section>
+			<h2>{nomEquipe(e)}</h2>
+			<ul class="grille liste">
+				{rs.map((r) => {
+					const j = r.joueur ? joueur(r.joueur) : null;
+					return (
+						<li class="relief carte">
+							<p class="sur-titre">{r.titre}</p>
+							<p class="gros chiffres">{fmt(r.valeur)}{r.titre === 'Plus long match' ? ` ${JEUX[e.jeu].aDesMaps ? 'maps' : 'games'}` : ''}{r.titre === 'Plus large victoire' ? ' d’écart' : ''}</p>
+							<p>{j && (j.lien ? <a href={j.lien}>{j.pseudo}</a> : j.pseudo)}{j ? ' · ' : ''}<a href={`/matchs/${r.match}/`}>voir le match</a></p>
+						</li>
+					);
+				})}
+			</ul>
+		</section>
+	))}
+</Base>
+<style>
+	.liste {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+	li p {
+		margin: 0.2rem 0;
+	}
+	.gros {
+		font: 600 1.8rem/1.1 'Barlow Condensed', sans-serif;
+	}
+</style>

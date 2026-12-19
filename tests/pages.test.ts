@@ -53,3 +53,28 @@ test('match : maps, scores, joueurs, persos et sources', () => {
 test('match sans stats détaillées : mention « bientôt »', () => {
 	assert.match(page('matchs/ps-1'), /Stats détaillées bientôt disponibles/);
 });
+
+test('fiche de chaque joueur', () => {
+	assert.match(page('joueurs/alpha'), /Alpha/);
+	assert.match(page('joueurs/bravo'), /Ahri/);
+	assert.match(page('joueurs'), /href="\/joueurs\/alpha\/"/);
+});
+
+test('données du comparateur publiées', () => {
+	const j = JSON.parse(lire(`${d}/donnees/joueurs-valorant.json`));
+	assert.equal(j.joueurs[0].id, 'alpha');
+	assert.equal(j.joueurs[0].saisons[0].moyennes.acs, 250);
+});
+
+test('pages « Plus »', () => {
+	const s = page('plus/sources');
+	assert.match(s, /PandaScore/);
+	assert.match(s, /Leaguepedia/);
+	assert.match(page('plus/adversaires'), /Équipe Test/);
+	assert.match(page('plus/calendrier'), /Équipe Future/);
+	assert.match(page('plus/records'), /Meilleur ACS sur une game/);
+	assert.match(page('plus/effectifs'), /Alpha/);
+	assert.match(page('plus/gains'), /bientôt|Gains/);
+	assert.match(page('plus'), /href="\/plus\/records\/"/);
+	assert.match(page('comparer'), /data-comparateur/);
+});

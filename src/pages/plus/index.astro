@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+const liens = [
+	['adversaires', 'Face-à-face', 'Le bilan contre chaque adversaire'],
+	['effectifs', 'Effectifs', 'Qui a joué quand : arrivées et départs'],
+	['records', 'Records', 'Les plus grosses performances'],
+	['gains', 'Gains', 'Les gains en tournoi par année et par jeu'],
+	['calendrier', 'Calendrier', 'Les prochains matchs connus'],
+	['sources', 'Sources et méthode', 'D’où viennent les données, comment elles sont vérifiées'],
+];
+---
+<Base titre="Plus" rubrique="plus">
+	<div class="entete"><div><p class="sur-titre">Analyses</p><h1>Plus</h1></div></div>
+	<ul class="grille liste">
+		{liens.map(([id, titre, texte]) => (
+			<li><a class="relief carte lien" href={`/plus/${id}/`}><strong class="titre">{titre}</strong><span class="discret">{texte}</span></a></li>
+		))}
+	</ul>
+</Base>
+<style>
+	.liste {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+	.lien {
+		display: flex;
+		flex-direction: column;
+		gap: 0.3rem;
+		text-decoration: none;
+	}
+	.lien .titre {
+		font-size: 1.2rem;
+	}
+</style>

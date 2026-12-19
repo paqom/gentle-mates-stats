@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import { JEUX } from '../../lib/jeux.ts';
+import { donnees } from '../../lib/site.ts';
+import { gains } from '../../lib/stats.ts';
+
+const lignes = gains(donnees().evenements);
+const fmt = (v: number, devise: string) => v.toLocaleString('fr-FR', { style: 'currency', currency: devise, maximumFractionDigits: 0 });
+---
+<Base titre="Gains" rubrique="plus">
+	<div class="entete"><div><p class="sur-titre">Par année et par jeu</p><h1>Gains en tournoi</h1></div></div>
+	{lignes.length === 0 ? (
+		<p class="creux carte">Les gains seront bientôt disponibles : ils viendront de Liquipedia dès que l'accès sera accordé.</p>
+	) : (
+		<div class="relief carte defile">
+			<table class="tableau">
+				<thead><tr><th scope="col">Année</th><th scope="col">Jeu</th><th scope="col">Total</th></tr></thead>
+				<tbody>{lignes.map((l) => <tr><td>{l.annee}</td><td>{JEUX[l.jeu].nom}</td><td>{fmt(l.total, l.devise)}</td></tr>)}</tbody>
+			</table>
+			<p class="discret">Montants dans la devise du tournoi, sans conversion.</p>
+		</div>
+	)}
+</Base>

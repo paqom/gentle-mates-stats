@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import { JEUX } from '../../lib/jeux.ts';
+import { JEUX_IDS } from '../../lib/schema.ts';
+import { donnees, equipe, nomEquipe, pourcent } from '../../lib/site.ts';
+import { parPerso, statsJoueur } from '../../lib/stats.ts';
+
+export function getStaticPaths() {
+	return donnees().joueurs.map((j) => ({ params: { id: j.id }, props: { j } }));
+}
+const { j } = Astro.props;
+const { matchs, mouvements } = donnees();
+const parcours = mouvements.filter((m) => m.joueur === j.id).sort((a, b) => a.date.localeCompare(b.date));
+const jeux = JEUX_IDS.map((jeu) => ({ jeu, saisons: statsJoueur(matchs, j.id, jeu), persos: parPerso(matchs.filter((m) => m.jeu === jeu), j.id).slice(0, 5) })).filter((x) => x.saisons.length);
+const fmt = (v: number | null, d: number) => (v === null ? '—' : v.toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d }));
+---
+<Base titre={j.pseudo} rubrique="joueurs">
+	<div class="entete">
+		<div><p class="sur-titre">Joueur{j.pays ? ` · ${j.pays}` : ''}</p><h1>{j.pseudo}</h1>{j.nom && <p class="discret">{j.nom}</p>}</div>
+		{jeux[0] && <a class="bouton relief" href={`/comparer/?jeu=${jeux[0].jeu}&a=${j.id}`}>Comparer</a>}
+	</div>
+
+	{parcours.length > 0 && (
+		<section>
+			<h2>Parcours chez Gentle Mates</h2>
+			<ul>{parcours.map((p) => <li>{p.date.split('-').reverse().join('/')} · {p.type === 'arrivee' ? 'Arrivée' : 'Départ'} · {nomEquipe(equipe(p.equipe))}{p.role ? ` (${p.role})` : ''}</li>)}</ul>
+		</section>
+	)}
+
+	{jeux.length === 0 && <p class="creux carte">Stats détaillées bientôt disponibles pour ce joueur.</p>}
+	{jeux.map(({ jeu, saisons, persos }) => (
+		<section>
+			<h2>{JEUX[jeu].nom}</h2>
+			<div class="relief carte defile">
+				<table class="tableau">
+					<caption class="visuellement-cache">Moyennes par game, par saison</caption>
+					<thead><tr><th scope="col">Saison</th><th scope="col">Games</th>{JEUX[jeu].stats.map((s) => <th scope="col">{s.label}</th>)}</tr></thead>
+					<tbody>{saisons.map((s) => <tr><td>{s.saison}</td><td>{s.games}</td>{JEUX[jeu].stats.map((d) => <td>{fmt(s.moyennes[d.cle], d.decimales)}</td>)}</tr>)}</tbody>
+				</table>
+			</div>
+			{persos.length > 0 && (
+				<>
+					<h3 class="sous">{JEUX[jeu].persoLabel ?? 'Personnage'}s les plus joués</h3>
+					<div class="relief carte defile">
+						<table class="tableau">
+							<thead><tr><th scope="col">{JEUX[jeu].persoLabel ?? 'Personnage'}</th><th scope="col">Games</th><th scope="col">% victoires</th></tr></thead>
+							<tbody>{persos.map((p) => <tr><td>{p.perso}</td><td>{p.games}</td><td>{pourcent(p.pct)}</td></tr>)}</tbody>
+						</table>
+					</div>
+				</>
+			)}
+		</section>
+	))}
+</Base>
+<style>
+	.sous {
+		margin: 1.25rem 0 0.6rem;
+	}
+</style>

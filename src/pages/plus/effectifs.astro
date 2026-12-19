@@ -1,0 +1,85 @@
+---
+// Frise des effectifs : une barre par joueur, de son arrivée à son départ.
+import Base from '../../layouts/Base.astro';
+import { donnees, joueur, nomEquipe } from '../../lib/site.ts';
+import { echelle } from '../../lib/graphe.ts';
+
+const { equipes, mouvements } = donnees();
+const aujourdHui = new Date().toISOString().slice(0, 10);
+const t = (d: string) => new Date(d + 'T00:00:00Z').getTime();
+const frises = equipes
+	.map((e) => {
+		const periodes: { joueur: string; debut: string; fin: string | null }[] = [];
+		for (const mv of mouvements.filter((m) => m.equipe === e.id).sort((a, b) => a.date.localeCompare(b.date))) {
+			if (mv.type === 'arrivee') periodes.push({ joueur: mv.joueur, debut: mv.date, fin: null });
+			else {
+				const p = periodes.findLast((x) => x.joueur === mv.joueur && x.fin === null);
+				if (p) p.fin = mv.date;
+			}
+		}
+		const debut = e.debut;
+		const fin = e.fin ?? aujourdHui;
+		const L = 700;
+		const G = 120;
+		const x = echelle([t(debut), t(fin)], [G, L - 10]);
+		const annees: { x: number; label: string }[] = [];
+		for (let a = Number(debut.slice(0, 4)) + 1; a <= Number(fin.slice(0, 4)); a++) annees.push({ x: x(t(`${a}-01-01`)), label: String(a) });
+		return {
+			e,
+			L,
+			H: 30 + periodes.length * 28,
+			annees,
+			barres: periodes.map((p, i) => ({ nom: joueur(p.joueur).pseudo, y: 20 + i * 28, x: x(t(p.debut)), l: Math.max(4, x(t(p.fin ?? fin)) - x(t(p.debut))), enCours: p.fin === null, debut: p.debut, fin: p.fin })),
+		};
+	})
+	.filter((f) => f.barres.length);
+---
+<Base titre="Effectifs" rubrique="plus">
+	<div class="entete"><div><p class="sur-titre">Arrivées et départs</p><h1>Effectifs</h1></div></div>
+	{frises.length === 0 && <p class="creux carte">Les effectifs seront ajoutés avec leurs sources (annonces officielles).</p>}
+	{frises.map((f) => (
+		<section>
+			<h2>{nomEquipe(f.e)}</h2>
+			<figure class="relief carte defile">
+				<svg class="frise" viewBox={`0 0 ${f.L} ${f.H}`} role="img" aria-label={`Effectif de ${nomEquipe(f.e)} au fil du temps`}>
+					{f.annees.map((a) => <g><line class="f-grille" x1={a.x} x2={a.x} y1="0" y2={f.H} /><text class="f-axe" x={a.x + 3} y="11">{a.label}</text></g>)}
+					{f.barres.map((b) => (
+						<g>
+							<title>{`${b.nom} : ${b.debut.split('-').reverse().join('/')} → ${b.fin ? b.fin.split('-').reverse().join('/') : 'aujourd’hui'}`}</title>
+							<text class="f-nom" x="0" y={b.y + 13}>{b.nom}</text>
+							<rect class:list={['f-barre', b.enCours && 'f-en-cours']} x={b.x} y={b.y} width={b.l} height="18" rx="4" />
+						</g>
+					))}
+				</svg>
+			</figure>
+			<ul class="visuellement-cache">{f.barres.map((b) => <li>{b.nom} : du {b.debut} {b.fin ? `au ${b.fin}` : 'à aujourd’hui'}</li>)}</ul>
+		</section>
+	))}
+</Base>
+<style>
+	figure {
+		margin: 0;
+	}
+	.frise {
+		width: 100%;
+		min-width: 34rem;
+		height: auto;
+	}
+	.f-grille {
+		stroke: var(--trait);
+	}
+	.f-axe {
+		fill: var(--texte-2);
+		font: 12px 'Barlow', sans-serif;
+	}
+	.f-nom {
+		fill: var(--texte);
+		font: 600 13px 'Barlow', sans-serif;
+	}
+	.f-barre {
+		fill: var(--texte-2);
+	}
+	.f-en-cours {
+		fill: var(--texte);
+	}
+</style>
