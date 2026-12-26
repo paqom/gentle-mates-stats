@@ -19,7 +19,7 @@
 	"dependencies": {
 		"@fontsource/barlow": "^5.3.1",
 		"@fontsource/barlow-condensed": "^5.3.1",
-		"astro": "^7.5.2"
+		"astro": "^7.5.3"
 	},
 	"devDependencies": {
 		"sharp": "^0.35.6"
